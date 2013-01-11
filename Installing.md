@@ -10,6 +10,7 @@
 * Install ffmpeg
 * Install fits
 * Install FTP server
+* Install Redis
 * Install Apache & Passenger 
 * Configure rails application
   * Secret token
