@@ -16,3 +16,5 @@
   * fits path
   * ffmpeg path
   * ftp download path
+* Log rotation
+* Firewall to secure Solr and Fedora
