@@ -48,14 +48,13 @@
     * For convenience, we add the 'archivist' user to the sudoers list (this may be frowned upon by your local ops staff - if so, follow local convention and/or revoke this setting once the install is complete)
     * `$ su
        # visudo`
-    * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting '_ESC_:wq'
-    * '# exit' to return to the archivist user content
+    * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting _ESC_ :wq
+    * `# exit` to return to the archivist user content
 18. Enable the NTP Service
 19. Update the system software
     * Centos: `sudo yum update`
     * Ubuntu: `sudo apt-get update; sudo apt-get upgrade`
 
 ...Saving here and taking a break while 489 upgrades install...
-
 
 
