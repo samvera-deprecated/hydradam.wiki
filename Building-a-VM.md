@@ -54,7 +54,26 @@
 19. Update the system software
     * Centos: `sudo yum update`
     * Ubuntu: `sudo apt-get update; sudo apt-get upgrade`
+20. Add the epel6 repository 
+    * Centos `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm' `
+21. Install VirtualBox Guest Addition prerequisites
+    * Centos: `sudo yum install gcc dkms kernel-devel`
+22. Install VirtualBox Guest Additions 
+(Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
+23. Install and configure Avahi to enable dynamic name resolution on the local area network
+    * Centos 
+`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools
+sudo yum install kdelibs`
+Verify your nsswitch.conf file is ready for Avahi:
+`grep '^hosts:' /etc/nsswitch.conf`
+Should return `hosts:      files mdns4_minimal [NOTFOUND=return] dns mdns`
+Verify the service is set to start on boot
+`sudo chkconfig --list avahi-daemon
+sudo service avahi-daemon status`
+24. Enable Multicast DNS in your firewall (udp port 5353) - use `system-config-firewall` for systems with a gui head; 
+otherwise add the following line to /etc/sysconfig/iptables before the REJECT line:
+`-A INPUT-p udp -m udp --dport 5353 -m comment --comment "mDNS" -j ACCEPT`
+25. Make sure sshd is enabled if you need to support ssh connections
 
-...Saving here and taking a break while 489 upgrades install...
-
-
+## Step 3 - Install your hydra head 
+See instructions elsewhere...
