@@ -59,7 +59,7 @@
 (Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
 1. Install and configure Avahi to enable dynamic name resolution on the local area network
     * Centos 
-`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools
+`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools nss-mdns nss-mdns.i?86
 sudo yum install kdelibs`
 Verify your nsswitch.conf file is ready for Avahi:
 `grep '^hosts:' /etc/nsswitch.conf`
