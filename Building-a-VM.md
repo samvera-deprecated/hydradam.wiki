@@ -59,14 +59,14 @@
 (Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
 1. Install and configure Avahi to enable dynamic name resolution on the local area network
     * Centos 
-`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools nss-mdns nss-mdns.i?86
-sudo yum install kdelibs`
-Verify your nsswitch.conf file is ready for Avahi:
-`grep '^hosts:' /etc/nsswitch.conf`
-Should return `hosts:      files mdns4_minimal [NOTFOUND=return] dns mdns`
-Verify the service is set to start on boot
-`sudo chkconfig --list avahi-daemon
-sudo service avahi-daemon status`
+`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools nss-mdns nss-mdns.i?86`   
+`sudo yum install kdelibs`  
+Verify your nsswitch.conf file is ready for Avahi:  
+`grep '^hosts:' /etc/nsswitch.conf`  
+Should return `hosts:      files mdns4_minimal [NOTFOUND=return] dns mdns`  
+Verify the service is set to start on boot  
+`sudo chkconfig --list avahi-daemon`  
+`sudo service avahi-daemon status`
 1. Enable Multicast DNS in your firewall (udp port 5353) - use `system-config-firewall` for systems with a gui head; 
 otherwise add the following line to /etc/sysconfig/iptables before the REJECT line:
 `-A INPUT-p udp -m udp --dport 5353 -m comment --comment "mDNS" -j ACCEPT`
