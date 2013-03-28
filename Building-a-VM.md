@@ -43,22 +43,24 @@
 1. Start the system again
 1. Create a default user named 'archivist'
     * For convenience, we add the 'archivist' user to the sudoers list (this may be frowned upon by your local ops staff - if so, follow local convention and/or revoke this setting once the install is complete)
-    * `$ su
-       # visudo`
+    * `$ su`  
+      `# visudo`
     * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting _ESC_ :wq
     * `# exit` to return to the archivist user content
 1. Enable the NTP Service
 1. Update the system software
     * Centos: `sudo yum update`
     * Ubuntu: `sudo apt-get update; sudo apt-get upgrade`
-1. Add the epel6 repository 
-    * Centos `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm' `
 1. Install VirtualBox Guest Addition prerequisites
-    * Centos: `sudo yum install gcc dkms kernel-devel`
+    * Centos:
+        1. Add the epel6 repository `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm' `
+        1. `sudo yum install gcc dkms kernel-devel`
+    * Ubuntu: included in distro, no action necessary
 1. Install VirtualBox Guest Additions 
 (Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
 1. Install and configure Avahi to enable dynamic name resolution on the local area network
-    * Centos 
+    * Ubuntu: installed and configured as part of default installation
+    * Centos: 
 `sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools nss-mdns nss-mdns.i?86`   
 `sudo yum install kdelibs`  
 Verify your nsswitch.conf file is ready for Avahi:  
