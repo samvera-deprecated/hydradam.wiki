@@ -1,8 +1,8 @@
-* Install Dependencies (development tools & libraries)
+* Install [Dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies) (development tools & libraries)
 * Install Ruby 2.0.0 and rubygems 2.x
-* Install git
 * Install java 7
 * Clone the git repo
+* Install a sql database
 * Install Tomcat
   * configure
 * Install Fedora
