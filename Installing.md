@@ -1,3 +1,4 @@
+* Install Dependencies (development tools & libraries)
 * Install Ruby 2.0.0 and rubygems 2.x
 * Install git
 * Install java 7
