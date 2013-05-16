@@ -1,11 +1,12 @@
-* Install Ruby 1.9.3
+* Install Ruby 2.0.0 and rubygems 2.x
 * Install git
+* Install java 7
 * Clone the git repo
 * Install Tomcat
   * configure
 * Install Fedora
   * configure
-* Install Solr
+* Install Solr 4.x
   * configure
 * Install ffmpeg
 * Install fits
