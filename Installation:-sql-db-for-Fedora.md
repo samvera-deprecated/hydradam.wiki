@@ -41,6 +41,6 @@ Query OK, 1 row affected (0.00 sec)`
 `mysql> GRANT ALL ON fedora3.* TO fedoraAdmin@localhost IDENTIFIED BY 'testfedora';  
 Query OK, 0 rows affected (0.00 sec)`  
 `mysql> GRANT ALL ON fedora3.* TO fedoraAdmin@'%' IDENTIFIED BY 'testfedora';  
-Query OK, 0 rows affected (0.00 sec)`
+Query OK, 0 rows affected (0.00 sec)`  
 `mysql> exit  
 Bye`
