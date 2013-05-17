@@ -1,0 +1,35 @@
+1. Create the .yml files for mysql, fedora, and redis. In the/opt/projectname/config directory, copy database.yml.sample, fedora.yml.sample, and redis.yml.sample to create database.yml, fedora.yml, redis.yml, and solr.yml files.  
+1. Edit the database.yml file and change the production section so it reads:
+`production:`  
+`  adapter: mysql2`  
+`  host: localhost`  
+`  database: yourproductiondb_name`  
+`  username: yourmysqlappusername`  
+`  password: yourmysqlapppw`  
+`  pool: 5`  
+`  timeout: 5000`  
+1. Edit the fedora.yml file and change the production section so it reads:
+`production:`  
+`  user: fedoraAdmin`  
+`  password: testfedora`  
+`  url: http://127.0.0.1:8080/fedora`  
+1. Edit the redis.yml file and add a production section that reads:
+`production:`  
+`  host: localhost`  
+`  port: 6379`  
+1. Edit the solr.yml file and add a production section that reads:
+`production:
+`  url: http://127.0.0.1:8080/projectname/
+1. Configure fits: Edit /opt/projectname/config/initializers/sufia.rb and configure the path to fits:
+  config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh"  
+NB: the temp file for transcoding is also set in config/initializers/sufia.rb
+1. Prepare the databases & assets  
+`$RAILS_ENV=production rake db:migrate`  
+`rake assets:precompile`
+1. Enable the secret token: 
+   1. Generate a string for the secret token with
+`strings /dev/urandom | grep -o '[[:alnum:]]' | head -n 128 | tr -d '\n'; echo`  
+  1. Copy /opt/projectname/config/initializers/secret_token.rb.sample to /opt/projectname/config/initializers/secret_token.rb and replace the sample string with the string you just generated. 
+1. Restart tomcat and check that fedora and solr are running.
+1. Restart apache
+1. Open a browser and navigate to the home page
