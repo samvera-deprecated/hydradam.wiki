@@ -10,3 +10,7 @@ You must install ffmpeg largely from source - the package installation will not 
 1. Compile ffmpeg with these options:
 ./configure --enable-gpl --enable-nonfree --enable-libfdk-aac --enable-libmp3lame --enable-libtheora --enable-libvorbis --enable-libvpx --enable-libx264 --enable-libfaa
 1. Be sure to add all the libraries to your path with `sudo ldconfig` when you're done
+1. Confirm ffmpeg by copying a video onto the system, then executing  
+`ffmpeg  -itsoffset -4  -i videofile.name -vcodec mjpeg -vframes 1 -an -f rawvideo -s 320x240 test.jpg`  
+and you should get a usable jpg file called test.jpg as a result
+
