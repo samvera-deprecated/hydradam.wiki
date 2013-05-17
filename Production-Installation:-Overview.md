@@ -5,6 +5,7 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 1. Install [java 7](https://github.com/curationexperts/bawstun/wiki/Installation:-Java-7)
 1. Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
+1. Handling [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Handling-SELinux)
 1. Install a [sql db for Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora)
 1. Install [Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-Fedora)
 1. Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.x)
@@ -14,16 +15,10 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install [Redis](https://github.com/curationexperts/bawstun/wiki/Installation:-Redis)
 1. [Create the rails app](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-Rails-application)
 1. Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
-1. Configure the rails application
-  1. secret token
-  1. fedora
-  1. solr
-  1. sql database
-  1. fits path
+1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the sql db, fedora, redis, solr, the fits path, & the secret token
   1. ffmpeg path
   1. ftp download path
   1. email
-1. Handling [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Handling-SELinux)
 1. Log rotation
 1. Resque workers
 1. Firewall to secure Solr and Fedora
