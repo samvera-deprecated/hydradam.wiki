@@ -4,24 +4,24 @@ We recommend installing production instances without rvm, so this documentation 
 * Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 * Install [java 7](https://github.com/curationexperts/bawstun/wiki/Installation:-Java-7)
 * Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
-  * configure
 * Install a [sql db for Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora)
-* Install Fedora
-  * configure
+* Install [Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-Fedora)
 * Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.x)
-  * configure
-* Install ffmpeg
-* Install fits 
+* Install [ffmpeg](https://github.com/curationexperts/bawstun/wiki/Installation:-ffmpeg)
+* Install [fits](https://github.com/curationexperts/bawstun/wiki/Installation:-fits) 
 * Install FTP server
 * Install [Redis](https://github.com/curationexperts/bawstun/wiki/Installation:-Redis)
-* Install Apache & Passenger 
-* Clone the git repo
+* [Create the rails app](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-Rails-application)
+* Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
 * Configure the rails application
-  * Secret token
+  * secret token
+  * fedora
+  * solr
+  * sql database
   * fits path
   * ffmpeg path
   * ftp download path
   * email
-* SELinux settings
+* Handling [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Handling-SELinux)
 * Log rotation
 * Firewall to secure Solr and Fedora
