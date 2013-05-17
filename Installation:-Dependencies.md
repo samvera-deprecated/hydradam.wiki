@@ -1,4 +1,4 @@
-Dependencies (development tools & libraries) for the Bawstun project include:
+Install the following development tools & libraries for the Bawstun project using your package manager (apt-get or yum). As of May 2013 the yaml libraries are not available via yum on CentOS; we've included alternate instructions below.
 
 Ubuntu:
 * build-essential 
@@ -52,3 +52,8 @@ CentOS:
 * libxml2-devel
 * libxslt
 * libxslt-devel
+* libyaml and libyaml-devel -- NOT available via yum as of 5/2013. Install with:  
+`wget http://www6.atomicorp.com/channels/atomic/centos/6/x86_64/RPMS/libyaml-0.1.3-2.el6.art.x86_64.rpm`  
+`wget http://www6.atomicorp.com/channels/atomic/centos/6/x86_64/RPMS/libyaml-devel-0.1.3-2.el6.art.x86_64.rpm`  
+`sudo rpm -Uvh libyaml-0.1.3-2.el6.art.x86_64.rpm`  
+`sudo rpm -Uvh libyaml-devel-0.1.3-2.el6.art.x86_64.rpm`
