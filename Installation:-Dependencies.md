@@ -28,6 +28,7 @@ Ubuntu:
 * imagemagick 
 * libcurl4-openssl-dev 
 * apache2-prefork-dev
+* libxvidcore-dev
 
 CentOS:
 * Development Tools (use sudo yum groupinstall)
