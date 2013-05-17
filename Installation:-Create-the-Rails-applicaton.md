@@ -1,0 +1,31 @@
+1. Clone the git repo and change directories  
+`cd /opt`  
+`git clone git://github.com/curationexperts/bawstun.git`
+`cd bawstun`
+1. Check ruby and rubygems  
+`ruby -version` should return 2.0.0  
+`gem -v` should return 2.0.0
+1. On CentOS, install bundler, rails, rake, and passenger as root
+   1. Open a root session `sudo su`
+   1. Install bundler `gem install bundler --no-rdoc --no-ri`
+   1. Install rails and rake `gem install rails rake --no-rdoc --no-ri`
+   1. If bundler prompts you about an rdoc conflict, overwrite the executable  
+     ```Fetching: rdoc-3.12.2.gem (100%)
+rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
+Overwrite the executable? [yN]  y```
+   1. Install passenger & dependencies `gem install daemon_controller`  
+`gem install passenger --pre`
+   1. Type `exit` to exit the root session and return to your regular shell  
+1. Check/update bundler's ruby
+   1. Use `which ruby` and note the location of the ruby 2.0.0 installation
+   1. Check the location of bundler with `which bundle`
+   1. Make sure the bundler script’s first line refers to the system ruby 2.0.0 installation
+1. Change permissions on the gem directory `sudo chown –R youruser:youruser /usr/local/lib/ruby/gems/2.0.0/`
+1. Install project dependencies for deployment with bundler  
+`cd /opt/bawstun`  
+`bundle –deployment`  
+This may take a while, but you should see the message "Your bundle is complete" at the end.
+1. Prepare the database  
+`rake db:migrate`
+1. Precompile the assets  
+`rake assets:precompile`
