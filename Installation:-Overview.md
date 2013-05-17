@@ -3,24 +3,25 @@ We recommend installing production instances without rvm, so this documentation 
 * Install [dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies) (development tools & libraries)
 * Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 * Install [java 7](https://github.com/curationexperts/bawstun/wiki/Installation:-Java-7)
-* Clone the git repo
-* Install a sql database
 * Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
   * configure
+* Install a [sql db for Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora)
 * Install Fedora
   * configure
-* Install Solr 4.x
+* Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.x)
   * configure
 * Install ffmpeg
-* Install fits
+* Install fits 
 * Install FTP server
 * Install [Redis](https://github.com/curationexperts/bawstun/wiki/Installation:-Redis)
 * Install Apache & Passenger 
-* Configure rails application
+* Clone the git repo
+* Configure the rails application
   * Secret token
   * fits path
   * ffmpeg path
   * ftp download path
   * email
+* SELinux settings
 * Log rotation
 * Firewall to secure Solr and Fedora
