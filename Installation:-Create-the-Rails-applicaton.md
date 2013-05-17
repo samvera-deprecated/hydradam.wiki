@@ -25,7 +25,4 @@ Overwrite the executable? [yN]  y```
 `cd /opt/bawstun`  
 `bundle –deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
-1. Prepare the database  
-`rake db:migrate`
-1. Precompile the assets  
-`rake assets:precompile`
+1. Continue by installing apache and passenger, then configuring the rails application.
