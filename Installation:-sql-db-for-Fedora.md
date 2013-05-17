@@ -31,16 +31,16 @@ EOF```
 1. Restart mysql `sudo service mysqld start`  
 1. Create the mysql databases for fedora. Log in to mysql: `mysql –u root –p`  
 Enter mysql root pw, which you set when you configured mysql-server.
-These instructions are shown with the mysql prompt and the expected output. To copy the commands into your shell, copy everything AFTER the > to the end of the first line in each pair, including the semicolon but not the carriage return at the end of the line. You should see the output in the second line of each pair:
-```mysql> CREATE DATABASE wgbh_test;
-Query OK, 1 row affected (0.00 sec)
-mysql> GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON wgbh_test.* TO 'wgbh'@'localhost' IDENTIFIED BY 'b0st0n!';
-Query OK, 0 rows affected (0.00 sec)
-mysql> CREATE DATABASE fedora3;
-Query OK, 1 row affected (0.00 sec)
-mysql> GRANT ALL ON fedora3.* TO fedoraAdmin@localhost IDENTIFIED BY 'testfedora';
-Query OK, 0 rows affected (0.00 sec)
-mysql> GRANT ALL ON fedora3.* TO fedoraAdmin@'%' IDENTIFIED BY 'testfedora';
-Query OK, 0 rows affected (0.00 sec)
-mysql> exit
-Bye```
+These instructions are shown with the mysql prompt and the expected output. To copy the commands into your shell, copy everything AFTER the > to the end of the first line in each pair, including the semicolon but not the carriage return at the end of the line. You should see the output in the second line of each pair:  
+`mysql> CREATE DATABASE wgbh_test;  
+Query OK, 1 row affected (0.00 sec)`  
+`mysql> GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON wgbh_test.* TO 'wgbh'@'localhost' IDENTIFIED BY 'b0st0n!';`  
+`Query OK, 0 rows affected (0.00 sec)`  
+`mysql> CREATE DATABASE fedora3;  
+Query OK, 1 row affected (0.00 sec)`
+`mysql> GRANT ALL ON fedora3.* TO fedoraAdmin@localhost IDENTIFIED BY 'testfedora';  
+Query OK, 0 rows affected (0.00 sec)`  
+`mysql> GRANT ALL ON fedora3.* TO fedoraAdmin@'%' IDENTIFIED BY 'testfedora';  
+Query OK, 0 rows affected (0.00 sec)`
+`mysql> exit  
+Bye`
