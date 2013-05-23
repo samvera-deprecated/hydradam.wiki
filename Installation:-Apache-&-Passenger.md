@@ -1,9 +1,10 @@
 1. Install passenger’s apache module from the gem  
 `/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module`  
 and follow the prompts  
-1. When the installer is done, create two config files
-   1. /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. Add a line at the end configuring the PassengerUploadBufferDir. See the [sample passenger.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
-   1. /etc/httpd/conf.d/projectname.conf with the content that begins <VirtualHost *:80>, suitably edited to reflect your server’s FQDN and the public directory of your code (should be /opt/projectname/public if you’ve followed these directions throughout)  
+1. When the installer is done, configure passenger
+   1. create /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. 
+   1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerUploadBufferDir. See the [sample passenger.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
+   1. create /etc/httpd/conf.d/projectname.conf with the content that begins <VirtualHost *:80>, suitably edited to reflect your server’s FQDN and the public directory of your code (should be /opt/projectname/public if you’ve followed these directions throughout)  
 1. Create the PassengerUploadBufferDir referred to in your passenger config. Set permissions on it to ????
 1. Add mod_xsendfile to apache  
 `git clone http://github.com/nmaier/mod_xsendfile`  
