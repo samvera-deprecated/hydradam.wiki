@@ -14,7 +14,7 @@
 rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
 Overwrite the executable? [yN]  y```
    1. Install passenger & dependencies `gem install daemon_controller`  
-`gem install passenger --pre`
+`gem install passenger`
    1. Type `exit` to exit the root session and return to your regular shell  
 1. Check/update bundler's ruby
    1. Use `which ruby` and note the location of the ruby 2.0.0 installation
