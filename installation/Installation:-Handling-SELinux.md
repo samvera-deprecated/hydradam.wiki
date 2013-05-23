@@ -1,0 +1,19 @@
+If you're using CentOS with SELinux, we recommend turning SELinux off during your installation process, then making all the necessary configuration changes after your system is working. This allows you to diagnose SELinux difficulties separately.
+
+1. Confirm that SELinux is installed and running: `sudo getenforce` will return "enforcing" if SELinux is installed and running
+1. Turn SELinux enforcement off: `sudo setenforce 0`
+1. Follow the rest of the installation instructions until you can upload and transcode a file.
+1. Install the SELinux development tools: `sudo yum install –y policycoreutils-python`
+1. Enable passenger to work with SELinux:
+   1. Restart Apache: `/sbin/service httpd restart`
+   1. Start using your Rails application
+   1. Walk through SELinux log and generate new SELinux policy module  
+`grep httpd /var/log/audit/audit.log | audit2allow -M passenger`
+   1. Install newly created SELinux module `semodule -i passenger.pp`
+   1. Switch SELinux back into enforcing mode `setenforce 1`
+1. Enable apache to work with SELinux: `sudo /usr/sbin/setsebool -P httpd_can_network_connect=1`
+1. Enable mysql to run in the nonstandard directory (/opt/mysql) with SELinux:  
+`sudo semanage fcontext –a –t mysqld_db_t “/opt/mysql(/.*)?”`  
+`sudo restorecon –Rv /opt/mysql`  
+1. Turn SELinux on: `sudo setenforce 1`
+1. Restart mysql, tomcat, and apache, then try again to upload a file
