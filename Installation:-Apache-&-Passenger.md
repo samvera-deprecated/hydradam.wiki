@@ -1,5 +1,5 @@
 1. Install passenger’s apache module from the gem  
-`/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.0.rc4/bin/passenger-install-apache2-module`  
+`/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module`  
 and follow the prompts  
 1. When the installer is done, create two config files
    1. /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. Add a line at the end configuring the PassengerUploadBufferDir. See the [sample passenger.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
