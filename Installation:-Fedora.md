@@ -13,7 +13,7 @@ The installer prompts you to answer questions. The answers you should give are s
 `Context? (default) (fedora)`  
 `API-A? (default) (false)`  
 `SSL availability? false` 
-`SSL required for API-A 
+`SSL required for API-A`  
 `Servlet engine? existingTomcat`  
 `Tomcat home dir? /usr/share/tomcat6`  
 `Tomcat http port? (default) 8080`  
