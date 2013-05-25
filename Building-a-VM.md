@@ -62,8 +62,7 @@
 1. Install and configure Avahi to enable dynamic name resolution on the local area network
     * Ubuntu: installed and configured as part of default installation
     * Centos: 
-`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools nss-mdns nss-mdns.i?86`   
-`sudo yum install kdelibs`  
+`sudo yum install avahi avahi-autoipd avahi-compat-libdns_sd avahi-glib avahi-gobject avahi-tools nss-mdns nss-mdns.i?86 kdelibs`  
 Verify your nsswitch.conf file is ready for Avahi:  
 `grep '^hosts:' /etc/nsswitch.conf`  
 Should return `hosts:      files mdns4_minimal [NOTFOUND=return] dns mdns`  
@@ -72,7 +71,7 @@ Verify the service is set to start on boot
 `sudo service avahi-daemon status`
 1. Enable Multicast DNS in your firewall (udp port 5353) - use `system-config-firewall` for systems with a gui head; 
 otherwise add the following line to /etc/sysconfig/iptables before the REJECT line:
-`-A INPUT-p udp -m udp --dport 5353 -m comment --comment "mDNS" -j ACCEPT`
+`-A INPUT -p udp -m udp --dport 5353 -m comment --comment "mDNS" -j ACCEPT`
 1. Make sure sshd is enabled if you need to support ssh connections
 
 ## Step 3 - Install your hydra head 
