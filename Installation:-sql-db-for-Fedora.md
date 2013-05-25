@@ -31,7 +31,7 @@ default-character-set=utf8
 default-character-set=utf8   
 EOF```  
 1. Restart mysql `sudo service mysqld start`  
-1. Create the mysql databases for fedora. Log in to mysql: `mysql –u root –p`  
+1. Create the mysql databases for fedora. Log in to mysql: `mysql -u root -p`  
 Enter mysql root pw, which you set when you configured mysql-server.
 These instructions are shown with the mysql prompt and the expected output. To copy the commands into your shell, copy everything AFTER the > up to the semicolon; the expected output is the section after the semicolon.  
 `mysql> CREATE DATABASE hydradam_test;  
