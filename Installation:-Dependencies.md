@@ -31,6 +31,10 @@ Ubuntu:
 * libxvidcore-dev
 
 CentOS:
+
+Note: libyaml and libyam-devel are not available through the Centos standard repos, add the epel repo using
+`su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`
+
 * Development Tools (use sudo yum groupinstall)
 * git
 * screen
@@ -53,7 +57,10 @@ CentOS:
 * libxml2-devel
 * libxslt
 * libxslt-devel
-* libyaml and libyaml-devel -- NOT available via yum as of 5/2013. Install with:  
+* libyaml 
+* libyaml-devel 
+
+Alternate libyaml and libyaml-devel install with:  
 `wget http://www6.atomicorp.com/channels/atomic/centos/6/x86_64/RPMS/libyaml-0.1.3-2.el6.art.x86_64.rpm`  
 `wget http://www6.atomicorp.com/channels/atomic/centos/6/x86_64/RPMS/libyaml-devel-0.1.3-2.el6.art.x86_64.rpm`  
 `sudo rpm -Uvh libyaml-0.1.3-2.el6.art.x86_64.rpm`  
