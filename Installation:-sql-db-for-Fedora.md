@@ -6,7 +6,7 @@ We recommend using mysql, so that's what the instructions reflect.
 1. If using CentOS, set mysql to run automatically on startup/reboot `sudo chkconfig mysqld on`
 1. Move mysql, configure data directory	 
 `sudo service mysqld stop`  
-`sudo cp –a /var/lib/mysql/ /opt/`  
+`sudo mv /var/lib/mysql/ /opt/`  
 `sudo mkdir /etc/mysql`  
 `sudo mv /etc/my.cnf /etc/mysql/`  
 1. Edit the my.cnf file and change the data directory  line to read:
