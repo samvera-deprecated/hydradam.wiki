@@ -1,6 +1,6 @@
-### Tomcat
-Ubuntl: (?) `/usr/share/tomcat/logs/`
-Centos: `/usr/share/tomcat6/logs/`
+### Tomcat ###
+Ubuntu: (?) `/usr/share/tomcat/logs/`  
+Centos: `/usr/share/tomcat6/logs/`  
 
 Solr
 
