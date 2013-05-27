@@ -21,11 +21,11 @@ NOTE: if you want to call your project directories something else, substitute th
 ```
 1. Give the tomcat user ownership of /opt/solr  
 Ubuntu: `sudo chown -R tomcat7:tomcat7 /opt/solr`  
-CentoOS: `sudo chown -R tomcat:tomcat /opt/solr`  
+CentOS: `sudo chown -R tomcat:tomcat /opt/solr`  
 1. Link tomcat to the project xml file  
 Ubuntu: `sudo ln -s /opt/solr/$PROJECT_NAME/$PROJECT_NAME.xml /etc/tomcat/Catalina/localhost/$PROJECT_NAME.xml`  
-Centos: `sudo ln -s /opt/solr/$PROJECT_NAME/$PROJECT_NAME.xml /etc/tomcat6/Catalina/localhost/$PROJECT_NAME.xml`  
+CentOS: `sudo ln -s /opt/solr/$PROJECT_NAME/$PROJECT_NAME.xml /etc/tomcat6/Catalina/localhost/$PROJECT_NAME.xml`  
 1. Restart tomcat  
 Ubuntu: `sudo service tomcat restart`  
-Centos: `sudo service tomcat6 restart`  
+CentOS: `sudo service tomcat6 restart`  
 1. Check the solr admin page `curl localhost:8080/$PROJECT_NAME/` - you should see html of the solr home page.
