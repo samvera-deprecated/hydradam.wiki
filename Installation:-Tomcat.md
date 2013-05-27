@@ -9,6 +9,9 @@ CentOS: `sudo usermod -G tomcat -a yourusername`
 Ubuntu: `sudo usermod -G rvm -a tomcat7`  
 Centos: `sudo usermod -G rvm -a tomcat`  
 1. Exit your shell and log back in to make sure the group changes take effect
+1. (Re)Start your tomcat server  
+Ubuntu: `sudo service tomcat restart`  
+Centos: `sudo service tomcat6 restart`  
 1. Test your tomcat installation by browsing to http://localhost:8080 or type `curl localhost:8080`. You should see the default tomcat home page, announcing that "It Works!"
 
 
