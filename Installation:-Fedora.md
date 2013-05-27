@@ -4,7 +4,7 @@ You must have completed the installation of a sql database before you can instal
 1. Set environment variables for fedora	`grep -q '^FEDORA_HOME=' /etc/environment || echo "FEDORA_HOME=/opt/fedora" | sudo tee -a /etc/environment`  
 `echo 'PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin' | sudo tee -a /etc/profile.d/fedora.sh`  
 1. Log out and log back in to reload environment
-1. Run the fedora installer. If you make a mistake, you can exit the installer by typing “CANCEL” at any prompt. Start the installer with the command: `java -jar fcrepo-installer-3.6.2.jar`  
+1. Run the fedora installer. If you make a mistake, you can exit the installer by typing “CANCEL” at any prompt. Start the installer with the command: `su -c 'java -jar fcrepo-installer-3.6.2.jar'`  
 The installer prompts you to answer questions. The answers you should give are shown with abbreviated questions below. When an answer begins with (default), you can just press enter to move on. The actual value of your answer is shown after the (default):
 `installation type? Custom`  
 `Fedora home dir? (default) (/opt/fedora)`  
