@@ -1,16 +1,20 @@
 We recommend using mysql, so that's what the instructions reflect.
 
-1. Install mysql-server	`sudo apt-get install mysql-server` (Ubuntu) `sudo yum install mysql mysql-server mysql-devel` (CentOS)
+1. Install mysql-server  
+Ubuntu:	`sudo apt-get install mysql-server`  
+CentOS: `sudo yum install mysql-server`  
 1. Note the version of mysql-server you installed - it's listed in the download/install output
-1. Secure mysql-server and set a root password. On Ubuntu, the installer will prompt you to set a root password. On CentOS, you must start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_secure_installation` and follow [the prompts to set the password and secure the db.](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora:-securing-mysql-on-CentOS).
-1. If using CentOS, set mysql to run automatically on startup/reboot `sudo chkconfig mysqld on`
+1. Secure mysql-server and set a root password.  
+Ubuntu: the installer will prompt you to set a root password.  
+CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_secure_installation` and follow [the prompts to set the password and secure the db.](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora:-securing-mysql-on-CentOS).
+1. (CentOS only) Set mysql to run automatically on startup/reboot `sudo chkconfig mysqld on`
 1. Move mysql, configure data directory	 
 `sudo service mysqld stop`  
 `sudo cp -a /var/lib/mysql/ /opt/`  
 `sudo mkdir /etc/mysql`  
 `sudo mv /etc/my.cnf /etc/mysql/`  
-1. Edit the my.cnf file and change the data directory  line to read:
-datadir=/opt/mysql
+1. Edit /etc/mysql/my.cnf and change the data directory line to read:  
+`datadir=/opt/mysql`
 1. If using SELinux on CentOS, update SELinux for the new mysql location. See more details [here](http://crashmag.net/change-the-default-mysql-data-directory-with-selinux-enabled).  
 `sudo yum install policycoreutils-python`  
 `sudo semanage fcontext -a -t mysqld_db_t "/opt/mysql(/.*)?"`  
