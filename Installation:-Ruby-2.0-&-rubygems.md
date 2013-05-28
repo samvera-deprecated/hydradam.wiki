@@ -1,5 +1,5 @@
 Ruby:  
-Ruby 2.0 may be preinstalled. To test your ruby version:
+Especially on Ubuntu machines, ruby 2.0 may be preinstalled. To test your ruby version:
 `which ruby` should return "/usr/local/bin/ruby" and `ruby -v` should return "ruby 2.0.0-p0"
 
 To install ruby 2.0 from source:  
