@@ -22,7 +22,7 @@ sudo sed -i -r 's#^(pidfile\s/var/run/).*$#\\1redis_6379.pid#' /etc/redis/6379.c
 sudo sed -i -r 's/^(loglevel\s)verbose.*$/\\1notice/' /etc/redis/6379.conf  
 sudo sed -i -r 's#^(dir\s).*$#\\1/var/redis/6379#' /etc/redis/6379.conf  
 ```
-1. Start redis `Sudo service redis_6379 start`
+1. Start redis `sudo service redis_6379 start`
 1. Confirm functionality and clear the decks for action:  
 Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should see _OK_. Delete the data dump with `sudo rm /var/redis/6379/dump.rb`.
 1. (CentOS only) Add redis to chkconfig so it starts automatically on start/reboot:  
