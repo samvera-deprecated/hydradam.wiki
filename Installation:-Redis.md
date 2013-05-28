@@ -24,10 +24,12 @@ sudo sed 's#^\(dir\ \).*$#\\1/var/redis/6379#' -i /etc/redis/6379.conf
 Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should see _OK_.
 1. (CentOS only) Add redis to chkconfig so it starts automatically on start/reboot:  
 Edit /etc/rc.d/init.d/redis_6379 and under the top line, add  
-`# added for chkconfig compliance`  
-`# chkconfig: 2345 95 20`  
-`# description: redis_6379`  
-`# Starts the redis server`  
-`# processname: redis_6379`  
+```text
+# added for chkconfig compliance
+# chkconfig: 2345 95 20
+# description: redis_6379
+# Starts the redis server
+# processname: redis_6379
+```
 Do not uncomment these lines. Save the file, then add redis to chkconfig with `sudo chkconfig -add redis_6379`.
 
