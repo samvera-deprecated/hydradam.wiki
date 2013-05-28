@@ -2,6 +2,7 @@ HydraDAM (aka bawstun) runs on unix. Our production installation instructions ha
 We recommend installing production instances without rvm, so this documentation doesn't cover rvm directly, but it does include some hints for rvm users.
 
 1. Install [dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies) (development tools & libraries)
+1. (CentOS) [Disable SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Disable-SELinux)
 1. Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 1. Install [java 7](https://github.com/curationexperts/bawstun/wiki/Installation:-Java-7)
 1. Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
@@ -22,3 +23,4 @@ We recommend installing production instances without rvm, so this documentation 
 1. Log rotation
 1. Resque workers
 1. Firewall to secure Solr and Fedora
+1. (CentOS) Incorporating [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Incorporating-SELinux)
