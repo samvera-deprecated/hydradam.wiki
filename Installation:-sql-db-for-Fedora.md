@@ -15,11 +15,6 @@ CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_s
 `sudo mv /etc/my.cnf /etc/mysql/`  
 1. Edit /etc/mysql/my.cnf and change the data directory line to read:  
 `datadir=/opt/mysql`
-1. If using SELinux on CentOS, update SELinux for the new mysql location. See more details [here](http://crashmag.net/change-the-default-mysql-data-directory-with-selinux-enabled).  
-`sudo yum install policycoreutils-python`  
-`sudo semanage fcontext -a -t mysqld_db_t "/opt/mysql(/.*)?"`  
-`sudo restorecon -Rv /opt/mysql`  
-You may need to stop/start SELinux with `sudo setenforce 0`, then restart it with `sudo setenforce 1`.  
 1. Configure mysql for fedora  
      1. set storage to InnoDB  
      `sudo mkdir /etc/mysql/conf.d`  
