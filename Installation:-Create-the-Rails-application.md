@@ -1,10 +1,11 @@
 1. Clone the git repo and change directories  
 `cd /opt`  
-`git clone git://github.com/curationexperts/bawstun.git`
+`git clone git://github.com/curationexperts/bawstun.git`  
 `cd bawstun`
 1. Check ruby and rubygems  
 `ruby -version` should return 2.0.0  
 `gem -v` should return 2.0.0
+If not, return to the [installation instructions for ruby](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 1. On CentOS, install bundler, rails, rake, and passenger as root
    1. Open a root session `sudo su`
    1. Install bundler `gem install bundler --no-rdoc --no-ri`
