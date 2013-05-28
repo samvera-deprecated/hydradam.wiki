@@ -6,7 +6,6 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 1. Install [java 7](https://github.com/curationexperts/bawstun/wiki/Installation:-Java-7)
 1. Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
-1. Handling [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Handling-SELinux)
 1. Install a [sql db for Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora)
 1. Install [Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-Fedora)
 1. Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.x)
