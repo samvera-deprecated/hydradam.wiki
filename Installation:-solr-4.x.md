@@ -1,12 +1,12 @@
 We recommend installing all the components of the project in /opt. These example instructions are all copy/paste.  If you want to name your project something other than 'hydradam' you'll need to make appropriate changes in steps #4 and #12
 
-1. Change directory to your home directory  `cd ~`  
+1. Change directory to the install directory  `mkdir -p /opt/install && cd /opt/install`  
 1. Download solr 4.x  `wget http://www.globalish.com/am/lucene/solr/4.2.0/solr-4.2.0.tgz`
 1. Unpack the tarball  `tar xvzf solr-4.2.0.tgz`
 1. Set the project name for these instructions  `export PROJECT_NAME='hydradam'`  
 NOTE: if you want to call your project directories something else, substitute that for 'hydradam'
-1. Create the solr project directories	`sudo mkdir /opt/solr /opt/solr/$PROJECT_NAME /opt/solr/$PROJECT_NAME/lib`
-1. Put the solr .war file in the main project directory  `sudo cp ./solr-4.2.0/dist/solr-4.2.0.war /opt/solr/$PROJECT_NAME`
+1. Create the solr project directories	`mkdir /opt/solr /opt/solr/$PROJECT_NAME /opt/solr/$PROJECT_NAME/lib`
+1. Put the solr .war file in the main project directory  `cp ./solr-4.2.0/dist/solr-4.2.0.war /opt/solr/$PROJECT_NAME`
 1. Copy necessary java archives to lib  `sudo cp ./solr-4.2.0/dist/*.jar /opt/solr/$PROJECT_NAME/lib`
 1. Copy contrib subdirectory  `sudo cp -r solr-4.2.0/contrib /opt/solr/$PROJECT_NAME/lib`
 1. Double-check the lib directory structure. It should match [projecthydra](https://github.com/projecthydra/hydra-jetty/tree/master/solr/lib)
@@ -26,6 +26,6 @@ CentOS: `sudo chown -R tomcat:tomcat /opt/solr`
 Ubuntu: `sudo ln -s /opt/solr/$PROJECT_NAME/$PROJECT_NAME.xml /etc/tomcat/Catalina/localhost/$PROJECT_NAME.xml`  
 CentOS: `sudo ln -s /opt/solr/$PROJECT_NAME/$PROJECT_NAME.xml /etc/tomcat6/Catalina/localhost/$PROJECT_NAME.xml`  
 1. Restart tomcat  
-Ubuntu: `sudo service tomcat restart`  
+Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`  
 1. Check the solr admin page `curl localhost:8080/$PROJECT_NAME/` - you should see html of the solr home page.
