@@ -1,12 +1,10 @@
-If you're using CentOS with SELinux, we recommend turning SELinux off during your installation process, then making all the necessary configuration changes after your system is working. This allows you to diagnose SELinux difficulties separately.
+If you're using CentOS with SELinux, we recommend turning SELinux off during your installation process. If you've finished the installation and successfully transcoded and downloaded a file, you may want to reinstate SELinux. Here are our notes about how to configure it to work with HydraDAM.
 
-1. Confirm that SELinux is installed and running: `sudo getenforce` will return "enforcing" if SELinux is installed and running
-1. Turn SELinux enforcement off: `sudo setenforce 0`
-1. Follow the rest of the installation instructions until you can upload and transcode a file.
+1. Edit /etc/sysconfig/selinux with `sudo vi /etc/sysconfig/selinux` and set `SELINUX=enforcing`.
+1. Confirm that you can turn SELinux on and off: `sudo getenforce` will return "enforcing" if SELinux is installed and running; `sudo setenforce 0` temporarily turns SELinux off; `sudo setenforce 1` turns it back on.
 1. Install the SELinux development tools: `sudo yum install –y policycoreutils-python`
 1. Enable passenger to work with SELinux:
-   1. Restart Apache: `/sbin/service httpd restart`
-   1. Start using your Rails application
+   1. Switch SELinux off with `sudo setenforce 0`
    1. Walk through SELinux log and generate new SELinux policy module  
 `grep httpd /var/log/audit/audit.log | audit2allow -M passenger`
    1. Install newly created SELinux module `semodule -i passenger.pp`
