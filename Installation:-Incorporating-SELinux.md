@@ -3,6 +3,9 @@ If you're using CentOS with SELinux, we recommend turning SELinux off during you
 1. Edit /etc/sysconfig/selinux with `sudo vi /etc/sysconfig/selinux` and set `SELINUX=enforcing`.
 1. Confirm that you can turn SELinux on and off: `sudo getenforce` will return "enforcing" if SELinux is installed and running; `sudo setenforce 0` temporarily turns SELinux off; `sudo setenforce 1` turns it back on.
 1. Install the SELinux development tools: `sudo yum install –y policycoreutils-python`
+1. Update SELinux for the new mysql location. See more details [here](http://crashmag.net/change-the-default-mysql-data-directory-with-selinux-enabled).  
+`sudo semanage fcontext -a -t mysqld_db_t "/opt/mysql(/.*)?"`  
+`sudo restorecon -Rv /opt/mysql`  
 1. Enable passenger to work with SELinux:
    1. Switch SELinux off with `sudo setenforce 0`
    1. Walk through SELinux log and generate new SELinux policy module  
