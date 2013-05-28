@@ -22,14 +22,16 @@ sudo sed 's#^\(dir\ \).*$#\\1/var/redis/6379#' -i /etc/redis/6379.conf
 1. Start redis `sudo service redis_6379 start`
 1. Confirm functionality and clear the decks for action:  
 Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should see _OK_.
-1. (CentOS only) Add redis to chkconfig so it starts automatically on start/reboot:  
-Edit /etc/rc.d/init.d/redis_6379. Immediately after the initial comments, add  
-```text
+1. (CentOS only) Add redis to chkconfig so it starts automatically on start/reboot:
+    1. Edit /etc/rc.d/init.d/redis_6379. Immediately after the initial comments, add  
+    ```text
 # added for chkconfig compliance
 # chkconfig: 2345 95 20
 # description: redis_6379
 # Starts the redis server
 # processname: redis_6379
-```
-Do not uncomment these lines. Save the file, then add redis to chkconfig with `sudo chkconfig -add redis_6379`.
+    ```
+Do not uncomment these lines.  
+    1. Save the file  
+    1. Add redis to chkconfig with `sudo chkconfig -add redis_6379`.
 
