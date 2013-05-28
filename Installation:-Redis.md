@@ -1,33 +1,31 @@
-To install redis from source:  
-`wget http://download.redis.io/redis-stable.tar.gz`  
-`tar xvzf redis-stable.tar.gz`  
-`cd redis-stable/`  
-`make`  
-
-To test redis:  
-In the redis directory, type `make test`. You should see a lot of output, with the line "All tests passed without errors!" near the end.
-
-To configure redis, move the server and client:  
+1. Change to the install directory `mkdir -p /opt/install && cd /opt/install`  
+1. Download redis `wget http://download.redis.io/redis-stable.tar.gz`  
+1. Untar redis `tar xvzf redis-stable.tar.gz`  
+1. Change to the redis directory `cd redis-stable/`  
+1. Compile redis from source `make`  
+1. Test your redis installation. In the redis directory, type `make test`. You should see a lot of output, with the line "All tests passed without errors!" near the end.
+1. Move back to the main install directory `cd /opt/install`  
+1. To configure redis, move the server and client:  
 `sudo cp src/redis-server /usr/local/bin/`  
 `sudo cp src/redis-cli /usr/local/bin/`  
-make the necessary directories:  
+1. Make the necessary directories:  
 `sudo mkdir /etc/redis`  
 `sudo mkdir /var/redis`  
 `sudo mkdir /var/redis/6379`  
-copy the init script and conf file:  
+1. Copy the init script and conf file:  
 `sudo cp utils/redis_init_script /etc/rc.d/init.d/redis_6379`  
 `sudo cp redis.conf /etc/redis/6379.conf`  
-edit the conf file to daemonize, set the pidfile, configure logging, and set the home directory:  
+1. Edit the conf file to daemonize, set the pidfile, configure logging, and set the home directory:  
 ```text
 sudo sed -i -r 's/^(daemonize\s)no.*$/\\1yes/' /etc/redis/6379.conf  
 sudo sed -i -r 's#^(pidfile\s/var/run/).*$#\\1redis_6379.pid#' /etc/redis/6379.conf  
 sudo sed -i -r 's/^(loglevel\s)verbose.*$/\\1notice/' /etc/redis/6379.conf  
 sudo sed -i -r 's#^(dir\s).*$#\\1/var/redis/6379#' /etc/redis/6379.conf  
 ```
-Start redis, confirm functionality, and clear the decks for action:  
-Type `redis-cli ping` you should see "PONG"; type `redis-cli save` you should see "OK". Delete the data dump with `sudo rm /var/redis/6379/dump.rb`.
-
-If you're using CentOS, add redis to chkconfig so it starts automatically on start/reboot:  
+1. Start redis `Sudo service redis_6379 start`
+1. Confirm functionality and clear the decks for action:  
+Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should see _OK_. Delete the data dump with `sudo rm /var/redis/6379/dump.rb`.
+1. (CentOS only) Add redis to chkconfig so it starts automatically on start/reboot:  
 Edit /etc/rc.d/init.d/redis_6379 and under the top line, add  
 `# added for chkconfig compliance`  
 `# chkconfig: 2345 95 20`  
