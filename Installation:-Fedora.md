@@ -16,13 +16,13 @@ The installer prompts you to answer questions. The answers you should give are s
 `API-A? (default) (false)`  
 `SSL availability? false`  
 `Servlet engine? existingTomcat`  
-`Tomcat home dir? /usr/share/tomcat6`  
+`Tomcat home dir?` (Ubuntu) `/var/lib/tomcat` (CentOS) `/usr/share/tomcat6`  
 `Tomcat http port? (default) 8080`  
 `Tomcat shutdown port? (default) 8005`  
 `Database? Mysql`  
 `JDBC driver? (default) (included)`  
-`Database username? fedoraAdmin`  
-`Database password? yourfedoraadminpw`  
+`Database username? fedoraDBAdmin`  
+`Database password? fedoraAdmin`  
 `JDBC URL? (default) (that long string)`  
 `JDBC driver class? (default) (com.mysql.jdbc.Driver)`  
 `Upstream HTTP auth? (default) (False)`  
@@ -32,6 +32,6 @@ The installer prompts you to answer questions. The answers you should give are s
 `Enable resource index? (default) (false)`  
 `Enable messaging? (default) (false)`  
 `Local services? (default) (true)`  
-1. Make tomcat own fedora `sudo chown -R tomcat:tomcat /opt/fedora`
-1. Restart tomcat `sudo service tomcat6 restart` and give fedora a good minute or two to get started before you . . . 
+1. Make tomcat own fedora (Ubuntu) `sudo chown -R tomcat7:tomcat7 /opt/fedora` (CentOS)`sudo chown -R tomcat:tomcat /opt/fedora`
+1. Restart tomcat (Ubuntu) `sudo service tomcat7 restart` (CentOS) `sudo service tomcat6 restart` and give fedora a good minute or two to get started before you . . . 
 1. Check fedora. Navigate to http://localhost:8080/fedora or type `curl localhost:8080/fedora/describe` - you should see the html for the default fedora page
