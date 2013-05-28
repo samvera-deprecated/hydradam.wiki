@@ -1,5 +1,7 @@
 You must have completed the installation of a sql database before you can install fedora.
 
+1. Make sure permissions on /opt are correctly set before you try to install fedora: ``sudo chown -R `whoami`:`whoami` /opt``  
+1. Change to the install directory `cd /opt/install`  
 1. Get the fedora 3.6.2 installer `wget http://sourceforge.net/projects/fedora-commons/files/fedora/3.6.2/fcrepo-installer-3.6.2.jar`  
 1. Set environment variables for fedora	`grep -q '^FEDORA_HOME=' /etc/environment || echo "FEDORA_HOME=/opt/fedora" | sudo tee -a /etc/environment`  
 `echo 'PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin' | sudo tee -a /etc/profile.d/fedora.sh`  
