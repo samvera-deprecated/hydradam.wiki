@@ -33,5 +33,5 @@ Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should se
     ```
 Do not uncomment these lines.  
     1. Save the file  
-    1. Add redis to chkconfig with `sudo chkconfig -add redis_6379`.
+    1. Add redis to chkconfig with `sudo chkconfig --add redis_6379`.
 
