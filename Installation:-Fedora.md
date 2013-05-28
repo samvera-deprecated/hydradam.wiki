@@ -17,7 +17,7 @@ The installer prompts you to answer questions. The answers you should give are s
 `SSL availability? false`  
 `Servlet engine? existingTomcat`  
 `Tomcat home dir?`  
-(Ubuntu) `/var/lib/tomcat`  
+(Ubuntu) `/var/lib/tomcat7`  
 (CentOS) `/usr/share/tomcat6`  
 `Tomcat http port? (default) 8080`  
 `Tomcat shutdown port? (default) 8005`  
