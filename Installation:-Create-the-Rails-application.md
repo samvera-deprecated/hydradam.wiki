@@ -9,7 +9,8 @@ If not, return to the [installation instructions for ruby](https://github.com/cu
 1. On CentOS, install bundler, rails, rake, and passenger as root
    1. Open a root session `sudo su`
    1. Install bundler `gem install bundler --no-rdoc --no-ri`
-   1. Install rails and rake `gem install rails rake --no-rdoc --no-ri`
+   1. Install rails `gem install rails --no-rdoc --no-ri`
+   1. Install rake `gem install rake --no-rdoc --no-ri`
    1. If bundler prompts you about an rdoc conflict, overwrite the executable  
      ```Fetching: rdoc-3.12.2.gem (100%)
 rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
