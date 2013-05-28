@@ -4,23 +4,20 @@
 1. Change to the redis directory `cd redis-stable/`  
 1. Compile redis from source `make`  
 1. Test your redis installation. In the redis directory, type `make test`. You should see a lot of output, with the line "All tests passed without errors!" near the end.
-1. Move back to the main install directory `cd /opt/install`  
 1. To configure redis, move the server and client:  
 `sudo cp src/redis-server /usr/local/bin/`  
 `sudo cp src/redis-cli /usr/local/bin/`  
 1. Make the necessary directories:  
-`sudo mkdir /etc/redis`  
-`sudo mkdir /var/redis`  
-`sudo mkdir /var/redis/6379`  
+`sudo mkdir /etc/redis /var/redis /var/redis/6379`  
 1. Copy the init script and conf file:  
 `sudo cp utils/redis_init_script /etc/rc.d/init.d/redis_6379`  
 `sudo cp redis.conf /etc/redis/6379.conf`  
 1. Edit the conf file to daemonize, set the pidfile, configure logging, and set the home directory:  
 ```text
-sudo sed -i -r 's/^(daemonize\s)no.*$/\\1yes/' /etc/redis/6379.conf  
-sudo sed -i -r 's#^(pidfile\s/var/run/).*$#\\1redis_6379.pid#' /etc/redis/6379.conf  
-sudo sed -i -r 's/^(loglevel\s)verbose.*$/\\1notice/' /etc/redis/6379.conf  
-sudo sed -i -r 's#^(dir\s).*$#\\1/var/redis/6379#' /etc/redis/6379.conf  
+sudo sed 's/^\(daemonize\ \)no.*$/\1yes/' -i /etc/redis/6379.conf
+sudo sed 's#^\(pidfile\ /var/run/\).*$#\1redis_6379.pid#' -i /etc/redis/6379.conf
+sudo sed 's/^\(loglevel\ \)verbose.*$/\1notice/' -i /etc/redis/6379.conf
+sudo sed 's#^\(dir\ \).*$#\1/var/redis/6379#' -i /etc/redis/6379.conf
 ```
 1. Start redis `sudo service redis_6379 start`
 1. Confirm functionality and clear the decks for action:  
