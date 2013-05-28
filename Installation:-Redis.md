@@ -18,11 +18,12 @@ copy the init script and conf file:
 `sudo cp utils/redis_init_script /etc/rc.d/init.d/redis_6379`  
 `sudo cp redis.conf /etc/redis/6379.conf`  
 edit the conf file to daemonize, set the pidfile, configure logging, and set the home directory:  
-`sudo sed 's/^\(daemonize\ \)no.*$/\1yes/' -i /etc/redis/6379.conf`  
-`sudo sed 's#^\(pidfile\ /var/run/\).*$#\1redis_6379.pid#' -i /etc/redis/6379.conf`  
-`sudo sed 's/^\(loglevel\ \)verbose.*$/\1notice/' -i /etc/redis/6379.conf`  
-`sudo sed 's#^\(dir\ \).*$#\1/var/redis/6379#' -i /etc/redis/6379.conf`  
-
+```
+sudo sed 's/^\\\(daemonize\ \)no.*$/\1yes/' -i /etc/redis/6379.conf  
+sudo sed 's#^\(pidfile\ /var/run/\).*$#\1redis_6379.pid#' -i /etc/redis/6379.conf  
+sudo sed 's/^\(loglevel\ \)verbose.*$/\1notice/' -i /etc/redis/6379.conf  
+sudo sed 's#^\(dir\ \).*$#\1/var/redis/6379#' -i /etc/redis/6379.conf  
+```
 Start redis, confirm functionality, and clear the decks for action:  
 Type `redis-cli ping` you should see "PONG"; type `redis-cli save` you should see "OK". Delete the data dump with `sudo rm /var/redis/6379/dump.rb`.
 
