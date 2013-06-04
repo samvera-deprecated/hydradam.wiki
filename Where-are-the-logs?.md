@@ -1,16 +1,28 @@
+These are the default locations of the logs for the various components of the hydra stack. 
+
 ### Tomcat ###
-Ubuntu: (?) `/usr/share/tomcat/logs/`  
-Centos: `/usr/share/tomcat6/logs/`  
+Ubuntu: `/var/log/tomcat7/catalina.out` is the main tomcat log; other logs in that directory can also be helpful  
+Centos: `/usr/share/tomcat6/logs/catalina.out`  
 
 ### MySQL ###
 Ubuntu/Centos: `/var/log/mysqld.log`
 
-Solr
+### Solr ###
+Solr logging is directed to the tomcat log; see above. Note: if you're using a different servlet (e.g. jetty), your solr messages will show up in that log.
 
-Fedora
+### Fedora ###
+Many fedora messages are directed to the tomcat log (or other servlet log); see above. 
+Fedora also generates a more detailed log in the server/log sub-directory of your fedora directory. If you installed fedora in /opt, you'll find a fedora log at /opt/fedora/server/log/fedora.log.
 
-Passenger
+### Passenger ###
+Passenger messages are directed to the apache log; see below.
 
-Rails Application
+### Apache ###
+Ubuntu: `/var/log/apache2/error.log` or `/var/log/apache2/access.log`
+CentOS: `/var/log/httpd/error.log` or `/var/log/apache2/access.log`
 
-Other
+### Rails Application ###
+By default the application logs to the log sub-directory of your application directory. The filename of the log depends on your rails environment. If you are running in production and your code is in /opt/projectname, then your log will be /opt/projectname/log/production.log.
+
+### Other ###
+redis/resque? 
