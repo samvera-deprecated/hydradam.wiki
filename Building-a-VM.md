@@ -47,6 +47,7 @@
       `# visudo`
     * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting _ESC_ :wq
     * `# exit` to return to the archivist user content
+1. Activate your network connection `sudo ifup eth0`
 1. Enable the NTP Service
 1. Update the system software
     * Centos: `sudo yum update`
