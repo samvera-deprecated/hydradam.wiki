@@ -11,7 +11,7 @@
 1. Edit the fedora.yml file and change the production section so it points to your fedora. If you've followed the Install Fedora instructions here, it should read:  
 `production:`  
 `  user: fedoraAdmin`  
-`  password: testfedora`  
+`  password: fedoraAdmin`  
 `  url: http://127.0.0.1:8080/fedora`  
 1. Edit the redis.yml file and add a production section that points to your redis server. If you've followed the Install Redis instructions here, it should read:  
 `production:`  
