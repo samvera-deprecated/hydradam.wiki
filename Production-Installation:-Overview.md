@@ -8,7 +8,7 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
 1. Install a [sql db for Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora)
 1. Install [Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-Fedora)
-1. Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.x)
+1. Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.2)
 1. Install [ffmpeg](https://github.com/curationexperts/bawstun/wiki/Installation:-ffmpeg)
 1. Install [fits](https://github.com/curationexperts/bawstun/wiki/Installation:-fits) 
 1. Install FTP server
