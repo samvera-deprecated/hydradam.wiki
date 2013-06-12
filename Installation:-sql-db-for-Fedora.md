@@ -38,6 +38,7 @@ default-character-set=utf8
 default-character-set=utf8   
 EOF
         ```  
+1. Confirm permissions for mysql directory and contents: `sudo chown -R mysql:mysql /opt/mysql`
 1. Restart mysql `sudo service mysqld start`  
 1. Create the mysql databases for fedora. Log in to mysql: `mysql -u root -p`  
 Enter mysql root pw, which you set when you configured mysql-server.
