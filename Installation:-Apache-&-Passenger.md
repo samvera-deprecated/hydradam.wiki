@@ -1,4 +1,4 @@
-1. From the directory of your rails app, install the passenger gem `gem install passenger`  
+1. If you're using CentOS, you installed passenger as root when you created the rails app. If you're using Ubuntu, from the directory of your rails app, install the passenger gem `gem install passenger`  
 1. Install passenger’s apache module from the gem  
 `/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module`  
 and follow the prompts  
