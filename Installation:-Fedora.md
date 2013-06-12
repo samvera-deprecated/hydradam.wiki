@@ -34,7 +34,7 @@ The installer prompts you to answer questions. The answers you should give are s
 `Enable resource index? (default) (false)`  
 `Enable messaging? (default) (false)`  
 `Local services? (default) (true)`  
-1. Make tomcat own fedora  
+1. Give the tomcat user ownership of /opt/fedora  
 (Ubuntu) `sudo chown -R tomcat7:tomcat7 /opt/fedora`  
 (CentOS)`sudo chown -R tomcat:tomcat /opt/fedora`
 1. Restart tomcat  
