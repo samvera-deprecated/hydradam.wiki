@@ -1,4 +1,4 @@
 LoadModule passenger_module /usr/local/rvm/gems/ruby-2.0.0-p0/gems/passenger-4.0.2/libout/apache2/mod_passenger.so  
 PassengerRoot /usr/local/rvm/gems/ruby-2.0.0-p0/gems/passenger-4.0.2  
 PassengerDefaultRuby /usr/local/rvm/wrappers/ruby-2.0.0-p0/ruby  
-PassengerTempDir /opt/web_upload_buffer
+PassengerTempDir /opt/passenger_temp
