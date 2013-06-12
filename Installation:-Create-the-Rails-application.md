@@ -26,6 +26,6 @@ Overwrite the executable? [yN]  y```
 1. Change permissions on the gem directory `sudo chown –R youruser:youruser /usr/local/lib/ruby/gems/2.0.0/`
 1. Install project dependencies for deployment with bundler  
 `cd /opt/bawstun`  
-`bundle –deployment`  
+`bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
 1. Continue by installing apache and passenger, then configuring the rails application.
