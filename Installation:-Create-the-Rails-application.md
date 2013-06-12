@@ -12,7 +12,7 @@ If not, return to the [installation instructions for ruby](https://github.com/cu
    1. Install bundler `gem install bundler --no-rdoc --no-ri`
    1. Install rails `gem install rails --no-rdoc --no-ri`
    1. Install rake `gem install rake --no-rdoc --no-ri`
-   1. If bundler prompts you about an rdoc conflict, overwrite the executable  
+   1. If bundler prompts you about rdoc or ri conflict(s), overwrite the executable(s), for example:  
      ```Fetching: rdoc-3.12.2.gem (100%)
 rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
 Overwrite the executable? [yN]  y```
@@ -28,4 +28,3 @@ Overwrite the executable? [yN]  y```
 `cd /opt/bawstun`  
 `bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
-1. Continue by installing apache and passenger, then configuring the rails application.
