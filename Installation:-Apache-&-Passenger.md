@@ -7,11 +7,11 @@ and follow the prompts
    1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerTempDir. See the [sample passenger.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
    1. create /etc/httpd/conf.d/projectname.conf with the content that begins `<VirtualHost *:80>`, suitably edited to reflect your server’s FQDN and the public directory of your code - /opt/projectname/public if you’ve followed these directions throughout - see  the [sample projectname.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-projectname.conf)  
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config. Set permissions on them to ????
-1. Add mod_xsendfile to apache  
+1. Install mod_xsendfile for apache
+`cd /opt/install`  
 `git clone http://github.com/nmaier/mod_xsendfile`  
 `cd mod_xsendfile`  
 `sudo apxs -cia mod_xsendfile.c`  
-`cd ..`
 1. Configure mod_xsendfile by editing /etc/httpd/conf.d/projectname.conf and adding these two lines:  
 `XSendFile on`  
 `XSendFilePath /path/to/storage/dir`  
