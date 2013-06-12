@@ -19,7 +19,7 @@
 1. Choose either 'Dynamically allocated' or 'Fixed Size' depending upon how much free disk space you are willing to tie up (if you will be moving your VM image to other physical systems, you may want to choose dynamic to reduce the file size to be copied)
 1. Use the default name (match the machine name) unless you have a different local convention
 1. Allocate 15GB for the drive
-1. Click 'Create' and VirtualBox Manager will show the new Virtual Machine in it's main window
+1. Click 'Create' and VirtualBox Manager will show the new Virtual Machine in its main window
 
 ## Step 2 - Install the Operating System, updates, and configure basic tools
 
