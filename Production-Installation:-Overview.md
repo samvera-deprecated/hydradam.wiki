@@ -15,7 +15,7 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install [Redis](https://github.com/curationexperts/bawstun/wiki/Installation:-Redis)
 1. [Create the rails app](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-Rails-application)
 1. Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
-1. Create the production sql database
+1. Create the [production sql database](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-production-database)
 1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the sql db, fedora, redis, solr, the fits path, & the secret token
   1. ffmpeg path
   1. ftp download path
