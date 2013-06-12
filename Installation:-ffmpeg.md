@@ -10,7 +10,7 @@ sudo ldconfig
 Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide  
 CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide
 Alternate CentOS Installation: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/
-1. Be sure to install libtheora (listed in the Additional Libraries section of the compilation guide.
+1. Be sure to install libtheora (under Additional Libraries) before configuring/installing ffmpeg.
 
 NOTES:  
 
