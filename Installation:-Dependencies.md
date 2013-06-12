@@ -35,29 +35,21 @@ CentOS:
 Note: libyaml and libyam-devel are not available through the Centos standard repos, add the epel repo using
 `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`
 
-* Development Tools (use sudo yum groupinstall)
-* git
+* Development Tools (use sudo yum groupinstall) (installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages)
 * screen
 * wget
 * curl-devel
 * httpd-devel
-* openssl
 * openssl-devel
 * readline-devel
-* zlib-devel
 * ruby-devel
 * sqlite-devel
 * mysql-devel
 * tcl
-* ImageMagick
 * ImageMagick-devel
-* apr-devel
-* apr-util-devel
 * nasm
 * libxml2-devel
-* libxslt
 * libxslt-devel
-* libyaml 
 * libyaml-devel 
 
 Alternate libyaml and libyaml-devel install with:  
