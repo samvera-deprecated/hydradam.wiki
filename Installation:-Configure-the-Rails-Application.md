@@ -21,11 +21,11 @@
 `production:`  
 `  url: http://127.0.0.1:8080/projectname/`
 1. Set the fits path: Edit /opt/projectname/config/initializers/sufia.rb and configure the path to fits:
-  config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh"  
+  `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh\' : "fits.sh" ` 
 NB: the temp file for transcoding is also set in config/initializers/sufia.rb
 1. Prepare the databases & assets  
 `cd /opt/projectname`  
-`$RAILS_ENV=production rake db:migrate`  
+`RAILS_ENV=production rake db:migrate`  
 `rake assets:precompile`
 1. Enable the secret token: 
    1. Generate a string for the secret token with
