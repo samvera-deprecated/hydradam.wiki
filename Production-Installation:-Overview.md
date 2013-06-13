@@ -12,7 +12,7 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install [ffmpeg](https://github.com/curationexperts/bawstun/wiki/Installation:-ffmpeg)
 1. Install [fits](https://github.com/curationexperts/bawstun/wiki/Installation:-fits) 
 1. Install [Redis](https://github.com/curationexperts/bawstun/wiki/Installation:-Redis)
-1. [Create the rails app](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-Rails-application)
+1. Clone the [git repo & install gems](https://github.com/curationexperts/bawstun/wiki/Installation:-Clone-the-git-repo-&-install-gems)
 1. Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
 1. Create the [production sql database](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-production-database)
 1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the sql db, fedora, redis, solr, the fits path, & the secret token
