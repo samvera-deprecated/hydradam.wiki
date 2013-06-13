@@ -1,0 +1,10 @@
+1. From the home page of your application, click on the "login" link in the top right corner
+1. On the login page, scroll down and click on "Sign up."
+1. Enter an email address and a password, confirm the password, and click the "Sign up" button.
+1. At the command line, navigate to the home directory of the application code: `cd /opt/bawstun`
+1. Open the rails console in production: `rails console production`
+1. Select your user `u=User.first` - you should see the details of the user profile, including the email address you used to sign up
+1. Make your user an admin: `u.admin=true`
+1. Save your user profile: `u.save`
+1. Exit the rails console: `exit` - you will return to the regular bash prompt
+1. You can now administer the site at _http://yourwebsite/admin/dashboard_ and view the resque stats at _http://yourwebsite/admin/queues_
