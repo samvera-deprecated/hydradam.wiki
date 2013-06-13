@@ -25,7 +25,10 @@
 `sudo ln -s /opt/bawstun/solr_conf/conf/solrconfig.xml /opt/solr/$PROJECT_NAME/collection1/conf/solrconfig.xml`
 1. Set the fits path: Edit /opt/projectname/config/initializers/sufia.rb and configure the path to fits:
   `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh\' : "fits.sh" ` 
-NB: the temp file for transcoding is also set in config/initializers/sufia.rb
+1. Create and configure the temporary directory for transcoding - the default setting is /opt/bawstun_tmp, set in /opt/bawstun/config/initializers/sufia.rb `sudo mkdir /opt/bawstun_tmp`
+1. Give the apache user ownership of the temporary transcoding directory: 
+Ubuntu: `sudo chown www-data:www-data /opt/bawstun_tmp`  
+CentOS: `sudo chown apache:apache /opt/bawstun_tmp`
 1. Prepare the databases & assets  
 `cd /opt/projectname`  
 `RAILS_ENV=production rake db:migrate`  
