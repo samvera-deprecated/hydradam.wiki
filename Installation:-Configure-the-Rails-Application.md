@@ -20,6 +20,9 @@
 1. Edit the solr.yml file and add a production section that points to your solr. If you've followed the Install Solr instructions here, it should read:  
 `production:`  
 `  url: http://127.0.0.1:8080/projectname/`
+1. Symlink the solrconfig.xml and schema.xml files from the application into solr:
+`sudo ln -s /opt/bawstun/solr_conf/conf/schema.xml /opt/solr/$PROJECT_NAME/collection1/conf/schema.xml`
+`sudo ln -s /opt/bawstun/solr_conf/conf/solrconfig.xml /opt/solr/$PROJECT_NAME/collection1/conf/solrconfig.xml`
 1. Set the fits path: Edit /opt/projectname/config/initializers/sufia.rb and configure the path to fits:
   `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh\' : "fits.sh" ` 
 NB: the temp file for transcoding is also set in config/initializers/sufia.rb
