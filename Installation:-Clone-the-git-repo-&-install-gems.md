@@ -23,7 +23,7 @@ Overwrite the executable? [yN]  y```
    1. Use `which ruby` and note the location of the ruby 2.0.0 installation
    1. Check the location of bundler with `which bundle`
    1. Make sure the bundler script’s first line refers to the system ruby 2.0.0 installation
-1. Change permissions on the gem directory `sudo chown –R youruser:youruser /usr/local/lib/ruby/gems/2.0.0/`
+1. Change permissions on the gem directory ``sudo chown -R `whoami`:`whoami` /usr/local/lib/ruby/gems/2.0.0/``
 1. Install project dependencies for deployment with bundler  
 `cd /opt/bawstun`  
 `bundle --deployment`  
