@@ -35,7 +35,7 @@ CentOS: `sudo chown apache:apache /opt/bawstun_tmp`
 `rake assets:precompile`
 1. Enable the secret token: 
    1. Generate a string for the secret token with
-`strings /dev/urandom | grep -o '[[:alnum:]]' | head -n 128 | tr -d '\n'; echo`  
+`rake secret`  
   1. Copy /opt/projectname/config/initializers/secret_token.rb.sample to /opt/projectname/config/initializers/secret_token.rb and replace the sample string with the string you just generated. 
 1. Restart tomcat and check that fedora and solr are running.
 1. Restart apache
