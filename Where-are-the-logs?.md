@@ -12,7 +12,7 @@ Solr logging is directed to the tomcat log; see above. Note: if you're using a d
 
 ### Fedora ###
 Many fedora messages are directed to the tomcat log (or other servlet log); see above. 
-Fedora also generates a more detailed log in the server/log sub-directory of your fedora directory. If you installed fedora in /opt, you'll find a fedora log at /opt/fedora/server/log/fedora.log.
+Fedora also generates a more detailed log in the server/log sub-directory of your fedora directory. If you installed fedora in /opt, you'll find a fedora log at /opt/fedora/server/logs/fedora.log.
 
 ### Passenger ###
 Passenger messages are directed to the apache log; see below.
