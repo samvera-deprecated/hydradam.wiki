@@ -46,7 +46,7 @@
     * `$ su`  
       `# visudo`
     * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting _ESC_ :wq
-    * `# exit` to return to the archivist user content
+    * `# exit` to return to the archivist user context
 1. Activate your network connection `sudo ifup eth0` - you must do this every time you reboot the vm
 1. Enable the NTP Service
 1. Update the system software
@@ -60,6 +60,8 @@
     * Ubuntu: included in distro, no action necessary
 1. Install VirtualBox Guest Additions 
 (Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
+1. Add the the 'archivist' user to the VirtualBox shared folders group  
+      `sudo usermod -aG vboxsf archivist`
 1. Install and configure Avahi to enable dynamic name resolution on the local area network
     * Ubuntu: installed and configured as part of default installation
     * Centos: 
