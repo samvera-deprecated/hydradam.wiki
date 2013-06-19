@@ -8,7 +8,7 @@
 If not, return to the [installation instructions for ruby](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
 1. On CentOS, install bundler, rails, rake, and passenger as root
    1. Open a root session `sudo su`
-   1. Try `gem -v` again - if you see "bash: gem: command not found", add /usr/local/bin to the root user's path: `export PATH=$PATH:/usr/local/bin`
+   1. Try `gem -v` again - if you see a different gem version or the message "bash: gem: command not found", add /usr/local/bin to the root user's path: `export PATH=/usr/local/bin:$PATH`
    1. Install bundler `gem install bundler --no-rdoc --no-ri`
    1. Install rails `gem install rails --no-rdoc --no-ri`
    1. Install rake `gem install rake --no-rdoc --no-ri`
