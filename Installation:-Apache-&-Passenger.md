@@ -1,7 +1,5 @@
 1. If you're using CentOS, you installed passenger as root when you created the rails app. If you're using Ubuntu, from the directory of your rails app, install the passenger gem `gem install passenger`  
-1. Install passenger’s apache module from the gem  
-`/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module`  
-and follow the prompts  
+1. Install passenger’s apache module from the gem `passenger-install-apache2-module` (if you see a "command not found" error, find the passenger gem and include the path in your command `/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module` - the passenger version and/or other parts of this path may be different on your system), then follow the prompts - you'll need the final output of the installer for the next step
 1. When the installer is done, configure passenger
    1. create /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. 
    1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerTempDir. See the [sample passenger.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
