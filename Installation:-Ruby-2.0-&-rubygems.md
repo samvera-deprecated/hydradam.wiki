@@ -20,7 +20,7 @@ Ubuntu: sudo apt-get install rubygems
 CentOS: sudo yum install rubygems  
 Check the version with `gem -v` - if the version is 2.0, you're ready.  
 
-If the version is earlier than 2.0, you must fix your ruby and rubygems versions before continuing!
+If the rubygems version is earlier than 2.0, you must fix your ruby and rubygems versions before continuing!
 
 1. Update rubygems with `sudo gem update --system`
 1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`. 
