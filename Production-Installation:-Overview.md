@@ -16,12 +16,11 @@ We recommend installing production instances without rvm, so this documentation 
 1. Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
 1. Create the [production sql database](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-production-database)
 1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the sql db, fedora, redis, solr, the fits path, & the secret token
-  1. ffmpeg path
-  1. email
 1. Create an [admin user](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-an-admin-user)
 1. Start resque workers
 1. Upload a file via http
 1. Log rotation
+1. Enable/configure email for password resets
 1. Firewall to secure Solr and Fedora
 1. FTP server (include configuring the ftp download path in the app)
 1. (CentOS) Incorporating [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Incorporating-SELinux)
