@@ -10,9 +10,9 @@ We recommend running your resque workers in a screen session.
 
 Useful screen/resque commands:
 
-1. To view your active screen sessions  
+* To view your active screen sessions  
 `screen -ls`  
-1. To resume the active screen session named resque  
+* To resume the active screen session named resque  
 `screen -r resque`
-1. To stop the resque workers, resume the screen session, then type CTRL-c to stop resque
+* To stop the resque workers, resume the screen session, then type CTRL-c to stop resque
 1. To exit and close a screen session, either kill the process or resume the screen session, stop any workers, and type `exit`
