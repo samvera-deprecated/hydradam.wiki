@@ -1,7 +1,8 @@
 These are the default locations of the logs for the various components of the hydra stack. 
 
 ### Tomcat ###
-Ubuntu: `/var/log/tomcat7/catalina.out` is the main tomcat log; other logs in that directory can also be helpful  
+The catalina.out log is the main tomcat log - other logs in the same directory can also be useful
+Ubuntu: `/var/log/tomcat7/catalina.out`  
 Centos: `/usr/share/tomcat6/logs/catalina.out`  
 
 ### MySQL ###
@@ -19,10 +20,10 @@ Passenger messages are directed to the apache log; see below.
 
 ### Apache ###
 Ubuntu: `/var/log/apache2/error.log` or `/var/log/apache2/access.log`
-CentOS: `/var/log/httpd/error.log` or `/var/log/apache2/access.log`
+CentOS: `/var/log/httpd/error.log` or `/var/log/httpd/access.log`
 
 ### Rails Application ###
-By default the application logs to the log sub-directory of your application directory. The filename of the log depends on your rails environment. If you are running in production and your code is in /opt/projectname, then your log will be /opt/projectname/log/production.log.
+By default the application logs to the log sub-directory of your application directory. The filename of the log depends on your rails environment. The rails environment defaults to production. If you are running in production and your code is in /opt/$PROJECT_NAME, then your log will be /opt/$PROJECT_NAME/log/production.log.
 
 ### Other ###
 redis/resque? 
