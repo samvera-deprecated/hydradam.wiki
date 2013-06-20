@@ -1,7 +1,9 @@
+1. Set the project name for these instructions  `export PROJECT_NAME='hydradam'`  
+NOTE: if you want to call your project directories something else, substitute that for 'hydradam'
 1. Clone the git repo and change directories  
 `cd /opt`  
-`git clone git://github.com/curationexperts/bawstun.git`  
-`cd bawstun`
+`git clone git://github.com/curationexperts/bawstun.git ${PROJECT_NAME}`  
+`cd $PROJECT_NAME`
 1. Check ruby and rubygems  
 `ruby -v` should return 2.0.0  
 `gem -v` should return 2.0.0
@@ -25,6 +27,6 @@ Overwrite the executable? [yN]  y```
    1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line
 1. Change permissions on the gem directory ``sudo chown -R `whoami`:`whoami` /usr/local/lib/ruby/gems/2.0.0/``
 1. Install project dependencies for deployment with bundler  
-`cd /opt/bawstun`  
+`cd /opt/$PROJECT_NAME`  
 `bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
