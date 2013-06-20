@@ -37,7 +37,7 @@ CentOS: `sudo chown apache:apache /opt/bawstun_tmp`
    1. Generate a string for the secret token with
 `cd /opt/$PROJECT_NAME && rake secret`  
   1. Copy /opt/$PROJECT_NAME/config/initializers/secret_token.rb.sample to /opt/$PROJECT_NAME/config/initializers/secret_token.rb and replace the sample string with the string you just generated. 
-1. Restart tomcat and check that fedora and solr are running  
+1. Restart tomcat  
 Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`
 1. Restart apache  
