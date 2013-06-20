@@ -1,4 +1,4 @@
-HydraDAM (aka bawstun) runs on unix. Our production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix.  
+HydraDAM (aka bawstun) runs on unix. Our production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. Please follow the instructions in order as listed here.  
 We recommend installing production instances without rvm, so this documentation doesn't cover rvm directly, but it does include some hints for rvm users.
 
 1. Install [dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies) (development tools & libraries)
