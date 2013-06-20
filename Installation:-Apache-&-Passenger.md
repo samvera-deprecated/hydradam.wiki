@@ -16,7 +16,7 @@ CentOS: you installed passenger as root when you [cloned the git repo & installe
 1. Configure mod_xsendfile by editing /etc/httpd/conf.d/projectname.conf and adding these two lines:  
 `XSendFile on`  
 `XSendFilePath /path/to/storage/dir`  
-between the DocumentRoot line and the start of the <Directory> section  - see  the [sample projectname.conf file.](https://github.com/curationexperts/bawstun/wiki/Sample-projectname.conf) and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
+between the DocumentRoot line and the start of the <Directory> section  - see  the [sample projectname.conf file](https://github.com/curationexperts/bawstun/wiki/Sample-projectname.conf) and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
 1. Make the apache user own the passenger temp and xsendfile directories:  
 Ubuntu: `sudo chown www-data:www-data /opt/passenger_temp /opt/xsendfile`  
