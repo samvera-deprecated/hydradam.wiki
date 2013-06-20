@@ -9,6 +9,7 @@ We recommend running your resque workers in a screen session.
 1. Detach from the screen session, leaving it running, by typing CTRL-a, then d
 
 Useful screen/resque commands:
+
 1. To view your active screen sessions  
 `screen -ls`  
 1. To resume the active screen session named resque  
