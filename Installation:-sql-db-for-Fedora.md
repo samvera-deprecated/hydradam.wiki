@@ -40,7 +40,7 @@ EOF
         ```  
 1. Confirm permissions for mysql directory and contents: `sudo chown -R mysql:mysql /opt/mysql`
 1. Restart mysql `sudo service mysqld start`  
-    CentOS NOTE: if you have trouble restarting mysqld, please confirm that SELinux is disabled.
+    CentOS NOTE: if you have trouble restarting mysqld, please confirm that you have [disabled SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Disable-SELinux)
 1. Create the mysql databases for fedora. Log in to mysql: `mysql -u root -p`  
 Enter mysql root pw, which you set when you configured mysql-server.
 These instructions are shown with the mysql prompt and the expected output. To copy the commands into your shell, copy everything AFTER the > up to the semicolon; the expected output is shown in italics.  
