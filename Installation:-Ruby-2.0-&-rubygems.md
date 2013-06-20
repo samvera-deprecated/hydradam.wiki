@@ -14,12 +14,18 @@ To install ruby 2.0 from source:
 If you're using rvm:
 Install with `rvm install ruby 2.0`, select with `rvm use 2.0` and test with `rvm current`, which should return "ruby 2.0.0-p0".
 
-rubygems:
-If you're not using rvm, the most reliable way to install the correct version of rubygems is to start with your package manager.  
+Rubygems:  
+If you're not using rvm, the most reliable way to install rubygems is to start with your package manager, but you need to complete some extra steps to get the current/correct version.  
 Ubuntu: sudo apt-get install rubygems  
 CentOS: sudo yum install rubygems  
 Check the version with `gem -v` - if the version is 2.0, you're ready.  
-If the version is earlier than 2.0, you'll need to update rubygems and also remove the old package ruby that was installed with the old rubygems version. Update rubygems with `sudo gem update --system` and remove the old ruby with `sudo yum remove ruby`. Then test your ruby and rubygems versions again:  
+
+If the version is earlier than 2.0, you must fix your ruby and rubygems versions before continuing!
+
+1. Update rubygems with `sudo gem update --system`
+1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`. 
+1. Test your ruby and rubygems versions again:  
 `which ruby`  
 `ruby -v`  
-`gem -v`
+`gem -v`  
+You must have ruby version 2.0.0 and rubygems version 2.0.
