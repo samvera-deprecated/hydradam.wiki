@@ -20,9 +20,9 @@ Overwrite the executable? [yN]  y```
 `gem install passenger`
    1. Type `exit` to exit the root session and return to your regular shell  
 1. Check/update bundler's ruby
-   1. Use `which ruby` and note the location of the ruby 2.0.0 installation
+   1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`
    1. Check the location of bundler script with `which bundle` - the response will be something like `/usr/local/bin/bundle` 
-   1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` refers to the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line
+   1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line
 1. Change permissions on the gem directory ``sudo chown -R `whoami`:`whoami` /usr/local/lib/ruby/gems/2.0.0/``
 1. Install project dependencies for deployment with bundler  
 `cd /opt/bawstun`  
