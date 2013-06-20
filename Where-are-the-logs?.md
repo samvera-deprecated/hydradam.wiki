@@ -1,7 +1,7 @@
 These are the default locations of the logs for the various components of the hydra stack. 
 
 ### Tomcat logs ###
-The catalina.out log is the main tomcat log - other logs in the same directory can also be useful
+The catalina.out log is the main tomcat log - other logs in the same directory can also be useful  
 Ubuntu: `/var/log/tomcat7/catalina.out`  
 Centos: `/usr/share/tomcat6/logs/catalina.out`  
 
