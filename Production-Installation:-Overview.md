@@ -18,8 +18,22 @@ We recommend installing production instances without rvm, so this documentation 
 1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the sql db, fedora, redis, solr, the fits path, & the secret token
 1. Create an [admin user](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-an-admin-user)
 1. Start [resque workers](https://github.com/curationexperts/bawstun/wiki/Start-resque-workers)
-1. Upload a file via http
-1. Log rotation
+1. Test your installation:
+     1. Open a browser, navigate to the home page of your application, and log in
+     1. Click on the Upload button (right side of screen)
+     1. Click on Select files . .  .
+     1. In the popup window, select a file from your local drive and click OK
+     1. Click on Start upload - once the file is uploaded, you'll see the Apply Metadata screen
+     1. Change the Title if desired, select a Resource Type, enter a Keyword, enter a Creator, and select a license in the Rights section
+     1. Scroll down and click Save - the resque workers will begin transcoding - if you've uploaded a large file, this may take some time
+     1. Use the dropdown in the upper right corner to move to your Dashboard
+     1. Select your object and confirm that your metadata is correct
+     1. Test the Download and Edit links
+     1. Celebrate! You have a working HydraDAM
+
+Enhancements/Additions
+
+1. Log rotation - you may want to rotate the logs for mysql, tomcat, fedora, apache, and your application
 1. Enable/configure email for password resets
 1. Firewall to secure Solr and Fedora
 1. FTP server (include configuring the ftp download path in the app)
