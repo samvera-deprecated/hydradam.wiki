@@ -1,4 +1,4 @@
-1. Create the .yml files for mysql, fedora, redis, and solr. In the/opt/projectname/config directory, copy database.yml.sample, fedora.yml.sample, redis.yml.sample, and solr.yml.sample to create database.yml, fedora.yml, redis.yml, and solr.yml files.  
+1. Create the .yml files for mysql, fedora, redis, and solr. In the/opt/$PROJECT_NAME/config directory, copy database.yml.sample, fedora.yml.sample, redis.yml.sample, and solr.yml.sample to create database.yml, fedora.yml, redis.yml, and solr.yml files.  
 1. Edit the database.yml file and change the production section so it points to your sql database. If you've followed the instructions here, it should read:  
 `production:`  
 `  adapter: mysql2`  
@@ -19,24 +19,28 @@
 `  port: 6379`  
 1. Edit the solr.yml file and add a production section that points to your solr. If you've followed the Install Solr instructions here, it should read:  
 `production:`  
-`  url: http://127.0.0.1:8080/projectname/`
+`  url: http://127.0.0.1:8080/hydradam/`
 1. Symlink the solrconfig.xml and schema.xml files from the application into solr:
-`sudo ln -s /opt/bawstun/solr_conf/conf/schema.xml /opt/solr/$PROJECT_NAME/collection1/conf/schema.xml`
-`sudo ln -s /opt/bawstun/solr_conf/conf/solrconfig.xml /opt/solr/$PROJECT_NAME/collection1/conf/solrconfig.xml`
-1. Set the fits path: Edit /opt/projectname/config/initializers/sufia.rb and configure the path to fits:
+`sudo ln -s /opt/$PROJECT_NAME/solr_conf/conf/schema.xml /opt/solr/$PROJECT_NAME/collection1/conf/schema.xml`
+`sudo ln -s /opt/$PROJECT_NAME/solr_conf/conf/solrconfig.xml /opt/solr/$PROJECT_NAME/collection1/conf/solrconfig.xml`
+1. Set the fits path: Edit /opt/$PROJECT_NAME/config/initializers/sufia.rb and configure the path to fits:
   `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh" ` 
 1. Create and configure the temporary directory for transcoding - the default setting is /opt/bawstun_tmp, set in /opt/bawstun/config/initializers/sufia.rb `sudo mkdir /opt/bawstun_tmp`
 1. Give the apache user ownership of the temporary transcoding directory: 
 Ubuntu: `sudo chown www-data:www-data /opt/bawstun_tmp`  
 CentOS: `sudo chown apache:apache /opt/bawstun_tmp`
 1. Prepare the databases & assets  
-`cd /opt/projectname`  
+`cd /opt/$PROJECT_NAME`  
 `RAILS_ENV=production rake db:migrate`  
 `rake assets:precompile`
 1. Enable the secret token: 
    1. Generate a string for the secret token with
-`rake secret`  
-  1. Copy /opt/projectname/config/initializers/secret_token.rb.sample to /opt/projectname/config/initializers/secret_token.rb and replace the sample string with the string you just generated. 
-1. Restart tomcat and check that fedora and solr are running.
-1. Restart apache
+`cd /opt/$PROJECT_NAME && rake secret`  
+  1. Copy /opt/$PROJECT_NAME/config/initializers/secret_token.rb.sample to /opt/$PROJECT_NAME/config/initializers/secret_token.rb and replace the sample string with the string you just generated. 
+1. Restart tomcat and check that fedora and solr are running  
+Ubuntu: `sudo service tomcat7 restart`  
+CentOS: `sudo service tomcat restart`
+1. Restart apache  
+Ubuntu: `sudo service apache2 restart`  
+CentOS: `sudo service http restart`
 1. Open a browser and navigate to the home page
