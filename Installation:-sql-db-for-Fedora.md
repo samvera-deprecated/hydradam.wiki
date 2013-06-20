@@ -6,7 +6,7 @@ CentOS: `sudo yum install mysql-server`
 1. Note the version of mysql-server you installed - it's listed in the download/install output
 1. Secure mysql-server and set a root password.  
 Ubuntu: the installer will prompt you to set a root password.  
-CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_secure_installation` and follow [the prompts to set the password and secure the db.](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora:-securing-mysql-on-CentOS).
+CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_secure_installation` and follow [the prompts to set the password and secure the db](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora:-securing-mysql-on-CentOS)
 1. (CentOS only) Set mysql to run automatically on startup/reboot `sudo chkconfig mysqld on`
 1. Move mysql, configure data directory	 
 `sudo service mysqld stop`  
