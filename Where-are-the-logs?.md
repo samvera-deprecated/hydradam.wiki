@@ -22,7 +22,7 @@ Fedora also generates a more detailed log in the server/log sub-directory of you
 Passenger messages are directed to the apache log; see below.
 
 ### Apache ###
-Ubuntu: `/var/log/apache2/error.log` or `/var/log/apache2/access.log`
+Ubuntu: `/var/log/apache2/error.log` or `/var/log/apache2/access.log`  
 CentOS: `/var/log/httpd/error.log` or `/var/log/httpd/access.log`
 
 ### Rails Application ###
