@@ -1,7 +1,7 @@
 Welcome to the bawstun wiki!
 
-* [[Production Installation: Overview]]
 * [[Building a VM]]
+* [[Production Installation: Overview]]
 * [[Where are the logs?]]
 
 Coming soon:
