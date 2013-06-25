@@ -36,5 +36,5 @@ Enhancements/Additions
 1. Log rotation - you may want to rotate the [logs](https://github.com/curationexperts/bawstun/wiki/Where-are-the-logs%3F) for mysql, tomcat, fedora, apache, and the application
 1. Enable/configure email for password resets
 1. Firewall to secure Solr and Fedora
-1. FTP server (include configuring the ftp download path in the app)
+1. Add [FTP functionality](https://github.com/curationexperts/bawstun/wiki/Installation:-FTP-functionality)
 1. (CentOS) Incorporating [SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Incorporating-SELinux)
