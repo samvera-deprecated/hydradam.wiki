@@ -78,4 +78,4 @@ otherwise add the following line to /etc/sysconfig/iptables before the REJECT li
 1. Make sure sshd is enabled if you need to support ssh connections
 
 ## Step 3 - Install your hydra head 
-See instructions elsewhere...
+Start with the [[Production Installation: Overview]]
