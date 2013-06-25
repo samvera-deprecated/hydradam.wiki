@@ -1,3 +1,4 @@
+```
 # Run standalone vs. from an inetd – start daemon from an initscript
 listen=YES
 #
@@ -81,3 +82,4 @@ file_open_mode=0666
 # Default umask for local users is 077 – replace with 022
 local_umask=0022
 #
+```
