@@ -9,11 +9,13 @@ CentOS: `sudo yum install vsftpd`
 1. For each user you want to authorize to upload files via ftp, you will need:
     1. An ftp directory with an upload subdirectory - to create these:  
 `sudo mkdir /opt/ftp/ftpuser1 && sudo mkdir /opt/ftp/ftpuser1/upload`
-    1. A unix username with a default group that includes the apache user - to create one:  
-`sudo useradd –d /opt/ftp/milo –s /bin/bash –g webgroup ftpuser1`
+    1. A unix username with the same default group as the apache user (on ubuntu it's www-data, on CentOS it's apache)  - to create one:  
+`sudo useradd –d /opt/ftp/ftpuser1 –s /bin/bash –g www-data ftpuser1`
     1. A unix password for that user - to create or reset the password:  
 `sudo passwd ftpuser1`  
 then enter and repeat the password as prompted
+    1. Permissions of 775 on the /opt/ftp/ftpuser1 directory - to set:  
+`sudo chmod -R 775 /opt/ftp/ftpuser1`
     1. A user on the rails app - to create a new user in the rails app:
         1. From the home page of your application, click on the "login" link in the top right corner
         1. On the login page, scroll down and click on "Sign up."
@@ -23,7 +25,7 @@ then enter and repeat the password as prompted
         1. Navigate to your HydraDAM admin page (something like _http://yourwebsite/admin/dashboard_)
         1. Select Users (link in upper left corner)
         1. Find the user you wish to authorize for ftp uploads and click on the edit tool
-        1. Set the directory to be the ftp directory you created above
+        1. Set the directory to be the ftp directory you created above - OMIT the trailing slash on the directory
         1. Save the user settings
     1. A user config file in /etc/vsftpd_user_conf/ specifying the ftp and shell commands the user may use via ftp - the name of this file must be the same as the unix username - see [sample vsftpd user config file](https://github.com/curationexperts/bawstun/wiki/Sample--vsftpd-user-config-file)
 1. Restart vsftpd `sudo service vsftpd restart`
