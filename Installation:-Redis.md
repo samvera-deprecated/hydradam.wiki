@@ -9,9 +9,10 @@
 `sudo cp src/redis-cli /usr/local/bin/`  
 1. Make the necessary directories:  
 `sudo mkdir /etc/redis /var/redis /var/redis/6379`  
-1. Copy the init script and conf file:  
-`sudo cp utils/redis_init_script /etc/rc.d/init.d/redis_6379`  
-`sudo cp redis.conf /etc/redis/6379.conf`  
+1. Copy the init script :  
+Ubuntu: `sudo cp utils/redis_init_script /etc/init.d/redis_6379`  
+CentOS: `sudo cp utils/redis_init_script /etc/rc.d/init.d/redis_6379`  
+1. Copy the conf file: `sudo cp redis.conf /etc/redis/6379.conf`  
 1. Edit the conf file to daemonize, set the pidfile, configure logging, and set the home directory:  
 ```text
 sudo sed 's/^\(daemonize\ \)no.*$/\\1yes/' -i /etc/redis/6379.conf
