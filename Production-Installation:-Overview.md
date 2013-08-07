@@ -31,6 +31,8 @@ We recommend installing production instances without rvm, so this documentation 
      1. Test the Download and Edit links
      1. Celebrate! You have a working HydraDAM
 
+Troubleshooting: finding the [logs](https://github.com/curationexperts/bawstun/wiki/Where-are-the-logs%3F), administering [solr](https://github.com/curationexperts/bawstun/wiki/Solr-Admin), administering [fedora](https://github.com/curationexperts/bawstun/wiki/Fedora-Admin)
+
 Enhancements/Additions
 
 1. Log rotation - you may want to rotate the [logs](https://github.com/curationexperts/bawstun/wiki/Where-are-the-logs%3F) for mysql, tomcat, fedora, apache, and the application
