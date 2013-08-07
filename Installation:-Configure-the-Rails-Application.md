@@ -33,6 +33,11 @@ This reserves two workers for the video queue and shares 2 workers among all que
 1. Give the apache user ownership of the temporary transcoding directory: 
 Ubuntu: `sudo chown www-data:www-data /opt/bawstun_tmp`  
 CentOS: `sudo chown apache:apache /opt/bawstun_tmp`
+1. Set the storage manager for your application: Edit /opt/$PROJECT_NAME/config/application.rb and configure the storage manager:  
+if you're using an HSM, you want  
+`config.storage_manager = 'SamfsStorageManager'`  
+if you're using the local filesystem, you want  
+`config.storage_manager = 'NullStorageManager'`
 1. Prepare the databases & assets  
 `cd /opt/$PROJECT_NAME`  
 `RAILS_ENV=production rake db:migrate`  
