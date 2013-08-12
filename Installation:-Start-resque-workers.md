@@ -1,18 +1,16 @@
-We recommend running your resque workers in a screen session.
+We recommend using the resque-pool gem:
+```
+cd /opt/$PROJECT_NAME
+resque-pool --daemon --environment production
+```
+To troubleshoot issues with resque-pool, check resque-pool.stderr.log and resque-pool.stdout.log, found in /opt/$PROJECT_NAME/log/.
 
-1. Start a screen session named resque  
-`screen -S resque`
-1. Move to your project's home directory  
-`cd /opt/$PROJECT_NAME`
-1. Start some workers (in this example, five of them)  
-`COUNT=5 RAILS_ENV=production VERBOSE=1 QUEUE=* rake environment resque:work `
-1. Detach from the screen session, leaving it running, by typing CTRL-a, then d
-
-Useful screen/resque commands:
-
-* To view your active screen sessions  
-`screen -ls`  
-* To resume the active screen session named resque  
-`screen -r resque`
-* To stop the resque workers, resume the screen session, then type CTRL-c to stop resque
-1. To exit and close a screen session, either kill the process or resume the screen session, stop any workers, and type `exit`
+To restart resque-pool, find the PID of the resque-pool-master:  
+`ps aux | grep resq`  
+You'll see output like this:  
+`ubuntu   8062 79.0  6.2 325112 105276 ?  Sl 15:08  0:13 resque-pool-master[hydradam]: managing [8074, 8078, 8081, 8084]`  
+The PID is the second element of the output. Use it to restart or stop the resque-pool.  
+Restart:  
+`kill -HUP 8062`  
+Stop:  
+`kill -QUIT 8062`
