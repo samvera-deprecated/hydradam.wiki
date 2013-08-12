@@ -14,4 +14,5 @@ Restart:
 `kill -HUP 8062`  
 Stop:  
 `kill -QUIT 8062`  
+
 Alternatively, you can [start and stop resque workers manually in screen](https://github.com/curationexperts/bawstun/wiki/Option:-Starting-resque-workers-in-screen). 
