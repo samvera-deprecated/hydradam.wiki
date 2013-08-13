@@ -11,7 +11,8 @@ Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide
 CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide
 Alternate CentOS Installation: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/
 1. Be sure to install libtheora (under Additional Libraries) before configuring/installing ffmpeg.
-1. Be sure to install [libfaac](http://superuser.com/questions/467774/how-to-install-libfaac-dev) before configuring/installing ffmpeg.
+1. Be sure to install [libfaac](http://superuser.com/questions/467774/how-to-install-libfaac-dev) before configuring/installing ffmpeg.  
+
 NOTES:  
 
 1. The audio codec libraries, Fraunhofer FDK AAC/libfdk_aac and libfaac, are not currently compatible with the GPL. In order to incorporate them into your ffmpeg build, you need to enable the nonfree configure option.  Use the following instead of the configure line included in the compiliation guides
