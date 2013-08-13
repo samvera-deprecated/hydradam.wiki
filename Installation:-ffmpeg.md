@@ -23,6 +23,7 @@ See the [details on the ffmpeg site](http://ffmpeg.org/trac/ffmpeg/wiki/AACEncod
 `ERROR: libx264 not found`  
     1. Try running `cd ~/ffmpeg-source/x264 | sudo ldconfig
     1. Try re-running the x264 section with the following configure line `./configure --enable-static --prefix=/usr`  
+    1. Try re-running the x264 section with the following configure line `./configure --enable-static --disable-opencl`
 1. Be sure to add all the libraries to your path with `sudo ldconfig` when you're done
 1. Confirm ffmpeg by copying a video onto the system, then executing  
 `ffmpeg  -itsoffset -4  -i videofile.name -vcodec mjpeg -vframes 1 -an -f rawvideo -s 320x240 test.jpg`  
