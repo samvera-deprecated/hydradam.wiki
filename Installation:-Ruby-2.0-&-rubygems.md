@@ -3,16 +3,16 @@ Especially on Ubuntu machines, ruby 2.0 may be preinstalled. To test your ruby v
 `which ruby` should return "/usr/local/bin/ruby" and `ruby -v` should return "ruby 2.0.0-p0"
 
 To install ruby 2.0 from source:  
-`wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p0.tar.gz`  
-`tar xvzf ruby-2.0.0-p0.tar.gz`  
-`cd ruby-2.0.0-p0`  
+`wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p247.tar.gz`  
+`tar xvzf ruby-2.0.0-p247.tar.gz`  
+`cd ruby-2.0.0-p247`  
 `./configure`  
 `make`  
 `sudo make install`  
 `cd ..`
 
 If you're using rvm:
-Install with `rvm install ruby 2.0`, select with `rvm use 2.0` and test with `rvm current`, which should return "ruby 2.0.0-p0".
+Install with `rvm install ruby 2.0`, select with `rvm use 2.0` and test with `rvm current`, which should return "ruby 2.0.0-p247".
 
 Rubygems:  
 If you're not using rvm, the most reliable way to install rubygems is to start with your package manager, but you need to complete some extra steps to get the current/correct version.  
