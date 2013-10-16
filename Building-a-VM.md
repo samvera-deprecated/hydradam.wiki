@@ -43,7 +43,7 @@
 1. Start the system again
 1. Create a default user named 'archivist'
     * For convenience, we add the 'archivist' user to the sudoers list (this may be frowned upon by your local ops staff - if so, follow local convention and/or revoke this setting once the install is complete)
-    * `$ su`  
+    * `$ sudo su`  
       `# visudo`
     * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting _ESC_ :wq
     * `# exit` to return to the archivist user context
