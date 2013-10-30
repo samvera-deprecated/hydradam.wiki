@@ -1,7 +1,7 @@
 We recommend installing all the components of the project in /opt. These example instructions are all copy/paste.  If you want to name your project something other than 'hydradam' you'll need to make appropriate changes in steps #4 and #12. These instructions have been tested with solr 4.2 and may or may not work with later versions.
 
 1. Change directory to the install directory  `mkdir -p /opt/install && cd /opt/install`  
-1. Download solr 4.2  `wget http://www.globalish.com/am/lucene/solr/4.2.0/solr-4.2.0.tgz`
+1. Download solr 4.2  `wget http://www.globalish.com/am/lucene/solr/4.2.0/solr-4.2.0.tgz` or `http://archive.apache.org/dist/lucene/solr/4.2.0/solr-4.2.0.tgz`
 1. Unpack the tarball  `tar xvzf solr-4.2.0.tgz`
 1. Set the project name for these instructions  `export PROJECT_NAME='hydradam'`  
 NOTE: if you want to call your project directories something else, substitute that for 'hydradam'
