@@ -9,7 +9,7 @@ NOTE: if you want to call your project directories something else, substitute th
 1. Put the solr .war file in the main project directory  `cp ./solr-4.2.0/dist/solr-4.2.0.war /opt/solr/$PROJECT_NAME`
 1. Copy necessary java archives to lib  `sudo cp ./solr-4.2.0/dist/*.jar /opt/solr/$PROJECT_NAME/lib`
 1. Copy contrib subdirectory  `sudo cp -r ./solr-4.2.0/contrib /opt/solr/$PROJECT_NAME/lib`
-1. Double-check the lib directory structure. It should match [projecthydra](https://github.com/projecthydra/hydra-jetty/tree/master/solr/lib)
+1. Double-check the lib directory structure. It should be similar to [projecthydra](https://github.com/projecthydra/hydra-jetty/tree/b1e44bebb69711b384cf3788c38a23c88a00fa5c/solr/lib) - your directory may contain more files depending on the specific solr installation file you used.
 1. Copy sample collection1 dir to production  `sudo cp -r ./solr-4.2.0/example/solr/collection1 /opt/solr/$PROJECT_NAME/collection1`
 1. Copy the English stopwords up a level  `sudo cp /opt/solr/$PROJECT_NAME/collection1/conf/lang/stopwords_en.txt /opt/solr/$PROJECT_NAME/collection1/conf/`
 1. Create the project xml file at `/opt/solr/$PROJECT_NAME/$PROJECT_NAME.xml` with the contents shown below, with no whitespace at top, replacing “hydradam” with your project’s name if it's different 
