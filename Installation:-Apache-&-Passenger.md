@@ -13,7 +13,7 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
    1. create /etc/httpd/conf.d/projectname.conf with the content that begins `<VirtualHost *:80>`, suitably edited to reflect your server’s FQDN and the public directory of your code - /opt/projectname/public if you’ve followed these directions throughout  
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
-`git clone http://github.com/nmaier/mod_xsendfile`  
+`git clone https://github.com/nmaier/mod_xsendfile.git`  
 `cd mod_xsendfile`  
 `sudo apxs -cia mod_xsendfile.c`  
 1. Configure mod_xsendfile by editing /etc/httpd/conf.d/projectname.conf and adding these two lines:  
