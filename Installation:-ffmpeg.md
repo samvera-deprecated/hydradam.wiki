@@ -17,7 +17,7 @@ NOTES:
 
 1. The audio codec libraries, Fraunhofer FDK AAC/libfdk_aac and libfaac, are not currently compatible with the GPL. In order to incorporate them into your ffmpeg build, you need to enable the nonfree configure option.  Use the following instead of the configure line included in the compiliation guides
 ```
-./configure --enable-gpl --enable-nonfree --enable-libfdk_aac --enable-libmp3lame --enable-libtheora --enable-libvorbis --enable-libvpx --enable-libx264 --enable-libfaac
+./configure --prefix="$HOME/ffmpeg_build" --extra-cflags="-I$HOME/ffmpeg_build/include" --extra-ldflags="-L$HOME/ffmpeg_build/lib" --bindir="$HOME/bin" --extra-libs="-ldl" --enable-gpl --enable-nonfree --enable-libfdk_aac --enable-libmp3lame --enable-libtheora --enable-libvorbis --enable-libvpx --enable-libx264 --enable-libfaac
 ```
 See the [details on the ffmpeg site](http://ffmpeg.org/trac/ffmpeg/wiki/AACEncodingGuide) for further information.  
 1. If you get the following error when configuring ffmpeg  
