@@ -11,7 +11,7 @@ Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide
 CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide
 Alternate CentOS Installation: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/
 1. Be sure to install libtheora (under Additional Libraries; for ubuntu  do `sudo apt-get install libtheora-dev`) before configuring/installing ffmpeg.
-1. Be sure to install libfaac [ubuntu instructions](http://superuser.com/questions/467774/how-to-install-libfaac-dev), [CentOS instructions(http://pkgs.org/centos-6-rhel-6/linuxtech-x86_64/libfaac-devel-1.28-3.el6.x86_64.rpm.html)] before configuring/installing ffmpeg 
+1. Be sure to install libfaac [ubuntu instructions](http://superuser.com/questions/467774/how-to-install-libfaac-dev), [CentOS instructions](http://pkgs.org/centos-6-rhel-6/linuxtech-x86_64/libfaac-devel-1.28-3.el6.x86_64.rpm.html) before configuring/installing ffmpeg 
 
 NOTES:  
 
