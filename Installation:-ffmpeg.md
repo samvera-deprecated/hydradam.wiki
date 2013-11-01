@@ -22,7 +22,7 @@ NOTES:
 See the [details on the ffmpeg site](http://ffmpeg.org/trac/ffmpeg/wiki/AACEncodingGuide) for further information.  
 1. If you get the following error when configuring ffmpeg  
 `ERROR: libx264 not found`  
-    1. Try running `cd ~/ffmpeg-source/x264 | sudo ldconfig`
+    1. Try running `cd ~/ffmpeg-sources/x264 | sudo ldconfig`
     1. Try re-running the x264 section with the following configure line `./configure --enable-static --prefix=/usr`  
     1. Try re-running the x264 section with the following configure line `./configure --enable-static --disable-opencl`
 1. Be sure to add all the libraries to your path with `sudo ldconfig` when you're done
