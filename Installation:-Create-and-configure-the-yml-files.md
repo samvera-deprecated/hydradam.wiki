@@ -1,4 +1,5 @@
 1. Create the .yml files for mysql, fedora, redis, resque-pool, and solr. In the/opt/$PROJECT_NAME/config directory, copy database.yml.sample, fedora.yml.sample, redis.yml.sample, resque-pool.yml.sample, and solr.yml.sample to create database.yml, fedora.yml, redis.yml, resque-pool.yml, and solr.yml files.  
+1. Use only the spacebar to create indentation in your yml files - tabs are not allowed in yml syntax. If you see an error like "found token that cannot start any token while scanning for the next token", you very likely have a tab or another illegal character in a yml file.
 1. Edit the database.yml file and change the production section so it points to your sql database. If you've followed the instructions here, it should read:  
 `production:`  
 `  adapter: mysql2`  
