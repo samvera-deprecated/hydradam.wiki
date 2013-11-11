@@ -15,7 +15,8 @@ We recommend installing production instances without rvm, so this documentation 
 1. Clone the [git repo & install gems](https://github.com/curationexperts/bawstun/wiki/Installation:-Clone-the-git-repo-&-install-gems)
 1. Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
 1. Create the [production sql database](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-production-database)
-1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the sql db, fedora, redis, solr, the fits path, & the secret token
+1. Create and configure the [yml files](https://github.com/curationexperts/bawstun/wiki/Installation:-Prepare-the-yml-files)
+1. [Configure the rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the secret token, the fits path, solr configuration, the temporary transcoding directory, storage management, and more.
 1. Create an [admin user](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-an-admin-user)
 1. Start [resque workers](https://github.com/curationexperts/bawstun/wiki/Installation:-Start-resque-workers)
 1. Test your installation:
