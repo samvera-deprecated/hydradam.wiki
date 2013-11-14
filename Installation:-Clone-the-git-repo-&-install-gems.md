@@ -20,6 +20,7 @@ rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
 Overwrite the executable? [yN]  y```
    1. Install passenger & dependencies `gem install daemon_controller`  
 `gem install passenger`
+   1. Recommended option:  install resque-pool `gem install resque-pool`
    1. Type `exit` to exit the root session and return to your regular shell  
 1. Check/update bundler's ruby
    1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`
