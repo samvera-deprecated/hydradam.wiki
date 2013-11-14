@@ -15,4 +15,8 @@ Restart:
 Stop:  
 `kill -QUIT 8062`  
 
+If resque-pool failed to launch, check file resque-pool.stderr.log.
+If it reports "rake aborted!" and suggests "Using bundle exec may solve this" then do that like this:
+`bundle exec resque-pool --daemon --environment production`
+
 Alternatively, you can [start and stop resque workers manually in screen](https://github.com/curationexperts/bawstun/wiki/Option:-Starting-resque-workers-in-screen). 
