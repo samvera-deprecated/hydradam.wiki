@@ -1,10 +1,22 @@
 Create the mysql databases for your production server.
 
 1. Change the mysql default character set to be utf8
-edit the mysql configuration file 'my.cnf' as root to add the following lines after "[mysqld]"
-   `character-set-server=utf8
-   `collation-server=utf8_unicode_ci
+***
+
+edit the mysql configuration file 'my.cnf' as root to add the following lines after 
+***
+"[mysqld]"
+***
+
+   `character-set-server=utf8`
+***
+
+   `collation-server=utf8_unicode_ci`
+***
+
    `init-connect='SET NAMES utf8'`
+***
+
 CentOS:  locate it at /etc/mysql/my.cnf
 1. Log in to mysql: `mysql -u root -p`  
 Enter mysql root pw, which you set when you configured mysql-server.
