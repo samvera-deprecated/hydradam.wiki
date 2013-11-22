@@ -6,7 +6,7 @@ export LD_LIBRARY_PATH=/usr/local/lib/
 sudo echo $LD_LIBRARY_PATH | sudo tee /etc/ld.so.conf.d/custom-libs.conf
 sudo ldconfig
 ```
-1. You need nine libraries:  
+1. You will need nine libraries:  
      1. yasm (from source)  
      1. x264 (from source - use the following instead of the configure line included in the compiliation guides: `./configure --enable-static --disable-opencl`)  
      1. fdk-aac (from source)  
@@ -16,10 +16,9 @@ sudo ldconfig
      1. libvorbis (package Ubuntu: libvorbis-dev) 
      1. libfaac (multiverse package) [ubuntu instructions](http://superuser.com/questions/467774/how-to-install-libfaac-dev), [CentOS instructions](http://pkgs.org/centos-6-rhel-6/linuxtech-x86_64/libfaac-devel-1.28-3.el6.x86_64.rpm.html)
      1. ffmpeg (from source)
-1. You do not need libopus
+1. You will not need libopus
 1. Use normal user privileges when compiling from source except for the final step for each library - i.e. log in as a regular user for all the `./configure` and `make` commands, but use either `sudo make install` (if your user has sudo privileges) or `su -c 'make install'` when installing the libraries
-1. The audio codec libraries, libfdk_aac and libfaac, are not currently compatible with the GPL. In order to incorporate them into your ffmpeg build, you need to enable the nonfree configure option.  
-See the [details on the ffmpeg site](http://ffmpeg.org/trac/ffmpeg/wiki/AACEncodingGuide) for further information.  
+1. The audio codec libraries, libfdk_aac and libfaac, are not currently compatible with the GPL. In order to incorporate them into your ffmpeg build, you need to enable the nonfree configure option. See the [details on the ffmpeg site](http://ffmpeg.org/trac/ffmpeg/wiki/AACEncodingGuide) for further information.  
 1. Use the following instead of the configure line included in the compiliation guides
 ```
 ./configure --enable-gpl --enable-nonfree --enable-libfdk_aac --enable-libmp3lame --enable-libtheora --enable-libvorbis --enable-libvpx --enable-libx264 --enable-libfaac
