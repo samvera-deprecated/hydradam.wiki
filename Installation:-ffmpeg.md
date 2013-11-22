@@ -1,5 +1,8 @@
-You must install ffmpeg largely from source - the package installation will not work with bawstun/HydraDAM. Installation for bawstun/HydraDAM differs slightly from the standard ffmpeg compilation guides, so read through this page before beginning your compilation guide, and keep this page open as you work through the compilation sequence.  
-
+You must install ffmpeg largely from source - the package installation will not work with bawstun/HydraDAM. Installation for bawstun/HydraDAM differs slightly from the standard ffmpeg compilation guides, so **read through this page before beginning your compilation guide, and keep this page open as you work through the compilation sequence**.  Standard compilation guides (with thanks to the creators of ffmpeg for maintaining relatively up-to-date compilation guides!):  
+Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide  
+CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide  
+Alternate CentOS Installation: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/  
+## HydraDAM-specific instructions for ffmpeg installation:  
 1. Set up your library paths before compiling the libraries
 ```
 export LD_LIBRARY_PATH=/usr/local/lib/
@@ -27,10 +30,6 @@ sudo ldconfig
 ```
 ./configure --prefix="$HOME/ffmpeg_build" --extra-cflags="-I$HOME/ffmpeg_build/include" --extra-ldflags="-L$HOME/ffmpeg_build/lib" --bindir="$HOME/bin" --extra-libs="-ldl" --enable-gpl --enable-nonfree --enable-libfdk_aac --enable-libmp3lame --enable-libtheora --enable-libvorbis --enable-libvpx --enable-libx264 --enable-libfaac
 ```
-1. Incorporate the notes above with the appropriate guide for your OS listed below (with thanks to the creators of ffmpeg for maintaining relatively up-to-date compilation guides!)  
-Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide  
-CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide  
-Alternate CentOS Installation: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/
 1. If you get the following error when configuring ffmpeg  
 `ERROR: libx264 not found`  
     1. Double-check that you ran the x264 section with the following configure line `./configure --enable-static --disable-opencl`
