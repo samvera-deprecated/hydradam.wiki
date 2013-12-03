@@ -5,7 +5,8 @@ Ubuntu: `sudo apt-get install vsftpd`
 CentOS: `sudo yum install vsftpd`
 1. Configure vsftpd - see [sample /etc/vsftpd.conf](https://github.com/curationexperts/bawstun/wiki/Sample-vsftpd.conf)
 1. Open ports 20, 21, and the PASV range (pasv_min_port to pasv_max_port) from your vsftpd.conf file
-1. Configure the ftp download path in your application 
+1. Edit config/application.rb and edit the ftp_download_base setting, for example:  
+`config.ftp_download_base = '/opt/ftp'`
 1. For each user you want to authorize to upload files via ftp, you will need:
     1. An ftp directory with an upload subdirectory - to create these:  
 `sudo mkdir /opt/ftp/ftpuser1 && sudo mkdir /opt/ftp/ftpuser1/upload`
