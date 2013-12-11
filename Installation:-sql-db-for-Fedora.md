@@ -13,6 +13,9 @@ CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_s
 `sudo cp -a /var/lib/mysql/ /opt/`  
 `sudo mkdir /etc/mysql`  
 `sudo mv /etc/my.cnf /etc/mysql/`  
+1. (Ubuntu only) If you are using apparmor, edit /etc/apparmor.d/local/usr.sbin.mysqld to add the lines that allow the /opt/mysql directory:
+`/opt/mysql/ r,`   
+`/opt/mysql/** rwk,`   
 1. Edit /etc/mysql/my.cnf and change the data directory line to read:  
 `datadir=/opt/mysql`
 1. Configure mysql for fedora  
