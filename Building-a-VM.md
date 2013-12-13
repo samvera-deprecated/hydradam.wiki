@@ -56,7 +56,7 @@
     * Centos:
         1. Reboot your VM to make sure any kernel updates from the previous step (yum update) are active
         1. Add the epel6 repository `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm' ` - when prompted for a password, enter root user's password
-        1. `sudo yum install gcc dkms kernel-devel`
+        1. `sudo yum install gcc dkms kernel-devel kernel-headers`
     * Ubuntu: included in distro, no action necessary
 1. Install VirtualBox Guest Additions 
 (Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
