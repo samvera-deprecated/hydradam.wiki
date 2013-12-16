@@ -7,7 +7,7 @@ CentOS: `sudo yum install vsftpd`
 1. Open ports 20, 21, and the PASV range (pasv_min_port to pasv_max_port) from your vsftpd.conf file
 1. Edit config/application.rb and edit the ftp_download_base setting, for example:  
 `config.ftp_download_base = '/opt/ftp'`
-1. For each user you want to authorize to upload files via ftp, you will need:
+1. It is possible to configure a single FTP account for HydraDAM to use for all its users.  For that and for any additional FTP accounts you want to authorize to upload files via ftp, you will need:
     1. An ftp directory with an upload subdirectory - to create these:  
 `sudo mkdir /opt/ftp/ftpuser1 && sudo mkdir /opt/ftp/ftpuser1/upload`
     1. A unix username with the same default group as the apache user (on ubuntu it's www-data, on CentOS it's apache)  - to create one:  
@@ -29,6 +29,11 @@ then enter and repeat the password as prompted
         1. Set the directory to be the ftp directory you created above - OMIT the trailing slash on the directory
         1. Save the user settings
     1. A user config file in /etc/vsftpd_user_conf/ specifying the ftp and shell commands the user may use via ftp - the name of this file must be the same as the unix username - see [sample vsftpd user config file](https://github.com/curationexperts/bawstun/wiki/Sample--vsftpd-user-config-file)
+1. If only single FTP account will be used and shared:
+        1. modify the permissions of its base directory to prevent the system-level FTP account holder from reading and writing in that folder.  e.g., `chmod u-rw /opt/ftpuser1`
+        1. make subdirectories there available to hydradam users:
+             1. `mkdir /opt/ftpuser1/hydrauser1_randomized` # avoid easy-to-guess naming convention
+             1. assign each subdirectory to a hydradam user as detailed above in section "A setting in the rails app pointing the rails app user to the unix user's ftp directory"
 1. Restart vsftpd `sudo service vsftpd restart`
 1. Log into the ftp server using the unix username and unix password, upload a file
 1. Log into the website using the email address and web password
