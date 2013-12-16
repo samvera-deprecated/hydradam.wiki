@@ -30,7 +30,7 @@ then enter and repeat the password as prompted
         1. Save the user settings
     1. A user config file in /etc/vsftpd_user_conf/ specifying the ftp and shell commands the user may use via ftp - the name of this file must be the same as the unix username - see [sample vsftpd user config file](https://github.com/curationexperts/bawstun/wiki/Sample--vsftpd-user-config-file)
 1. If only a single unix account will be used for FTP and shared by hydradam users: 
-  1. modify permissions of its home directory to prevent that account holder from reading and writing there.  e.g., `chmod u-rw /opt/ftp/ftpuser1`
+  1. modify permissions of its home directory to prevent that account holder from reading and writing there.  e.g., `chmod u-rw /opt/ftp/ftpuser1` # the ftp user will not see subdirectories here
   1. as the unix owner of hydradam, make subdirectories therein available to hydradam users.  e.g.,
     1. `mkdir /opt/ftp/ftpuser1/hydrauser1_randomized` # make it hard for ftp snoopers to guess
     1. `chmod 774 /opt/ftp/ftpuser1/hydrauser1_randomized` # make sure hydradam and apache can fully modify it
