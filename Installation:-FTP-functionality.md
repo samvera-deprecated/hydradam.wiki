@@ -32,7 +32,7 @@ then enter and repeat the password as prompted
 1. If only a single system-level FTP account will be used and shared by hydradam users: 
   1. modify permissions of its home directory to prevent that account holder from reading and writing there.  e.g., `chmod u-rw /opt/ftp/ftpuser1`
   1. as the system user owner of hydradam, make subdirectories there available to hydradam users:
-    1. `mkdir /opt/ftp/ftpuser1/hydrauser1_randomized` # make it hard to guess; hydradam will provide its name
+    1. `mkdir /opt/ftp/ftpuser1/hydrauser1_randomized` # make it hard for ftp snoopers to guess
     1. `chmod 774 /opt/ftp/ftpuser1/hydrauser1_randomized` # make sure the app and apache can fully modify it
   1. assign each subdirectory to a hydradam user as detailed above in section "A setting in the rails app pointing the rails app user to the unix user's ftp directory"
 1. Restart vsftpd `sudo service vsftpd restart`
