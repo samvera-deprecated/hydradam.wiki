@@ -29,11 +29,11 @@ then enter and repeat the password as prompted
         1. Set the directory to be the ftp directory you created above - OMIT the trailing slash on the directory
         1. Save the user settings
     1. A user config file in /etc/vsftpd_user_conf/ specifying the ftp and shell commands the user may use via ftp - the name of this file must be the same as the unix username - see [sample vsftpd user config file](https://github.com/curationexperts/bawstun/wiki/Sample--vsftpd-user-config-file)
-1. If only single FTP account will be used and shared:
-        1. modify the permissions of its base directory to prevent the system-level FTP account holder from reading and writing in that folder.  e.g., `chmod u-rw /opt/ftpuser1`
-        1. make subdirectories there available to hydradam users:
-             1. `mkdir /opt/ftpuser1/hydrauser1_randomized` # avoid easy-to-guess naming convention
-             1. assign each subdirectory to a hydradam user as detailed above in section "A setting in the rails app pointing the rails app user to the unix user's ftp directory"
+1. If only a single system-level FTP account will be used and shared by hydradam users:  
+  1. modify the permissions of its home directory to prevent the system-level FTP account holder from reading and writing in that folder.  e.g., `chmod u-rw /opt/ftpuser1`
+  1. make subdirectories there available to hydradam users:
+  1. `mkdir /opt/ftpuser1/hydrauser1_randomized` # avoid easy-to-guess naming convention
+  1. assign each subdirectory to a hydradam user as detailed above in section "A setting in the rails app pointing the rails app user to the unix user's ftp directory"
 1. Restart vsftpd `sudo service vsftpd restart`
 1. Log into the ftp server using the unix username and unix password, upload a file
 1. Log into the website using the email address and web password
