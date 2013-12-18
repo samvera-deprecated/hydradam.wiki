@@ -8,7 +8,7 @@ You must have completed the installation of a sql database before you can instal
 1. Get the fedora 3.6.2 installer `wget http://sourceforge.net/projects/fedora-commons/files/fedora/3.6.2/fcrepo-installer-3.6.2.jar`  
 1. Run the fedora installer. If you make a mistake, you can exit the installer by typing “CANCEL” at any prompt. Start the installer with the command: `java -jar fcrepo-installer-3.6.2.jar`  
 The installer prompts you to answer questions. The answers you should give are shown with abbreviated questions below. When an answer begins with (default), you can just press enter to move on. The actual value of your answer is shown after the (default):
-`installation type? Custom`  
+`installation type? custom`  
 `Fedora home dir? (default) (/opt/fedora)`  
 `Admin pw? fedoraAdmin`  
 `Server host? (default) (localhost)`  
