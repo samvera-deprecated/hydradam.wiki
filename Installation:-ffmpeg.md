@@ -1,8 +1,29 @@
 You must install ffmpeg largely from source - the package installation will not work with bawstun/HydraDAM. Installation for bawstun/HydraDAM differs slightly from the standard ffmpeg compilation guides, so **read through this page before beginning your compilation guide, and keep this page open as you work through the compilation sequence**.  Standard compilation guides (with thanks to the creators of ffmpeg for maintaining relatively up-to-date compilation guides!):  
 Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide  
-CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide  
-Alternate CentOS Installation: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/  
-## HydraDAM-specific instructions for ffmpeg installation:  
+CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide [Alternate Centos Instructions][1]  
+
+## HydraDAM-specific instructions for ffmpeg installation on Centos 6.2:  
+NOTE: *These instructions have been tested specifically for Centos 6.2 using version 28 of the FFMpeg install guide.*  
+
+1. You will need to have root privileges for the steps which install FFMpeg components and libraries.  The simplest process is to run the full installation with root privileges. (If you don't do this, make sure to substitute "sudo make install" for any step that says "make install" in the installation guide.)  
+`sudo su`  
+1. Set up your library paths before compiling the libraries
+```shell
+export LD_LIBRARY_PATH=/usr/local/lib/
+echo $LD_LIBRARY_PATH | sudo tee /etc/ld.so.conf.d/custom-libs.conf
+ldconfig
+```
+1. Follow the steps on the Centos installation guide exactly  
+https://trac.ffmpeg.org/wiki/CentosCompilationGuide?version=28
+1. Confirm that you have installed ffmpeg correctly.  
+    1.  Copying an mpeg or mp4 video onto the system.
+    1.  Use ffmpeg to render a screenshot from your video into a jpeg file.  Substitue the actual name of your file for 'videofile.name' in the line below.  The resulting jpeg image will be stored in the file named 'test.jpb'.  
+`ffmpeg  -itsoffset -4  -i videofile.name -vcodec mjpeg -vframes 1 -an -f rawvideo -s 320x240 test.jpg`  
+    1.  Open test.jpg and you should see a screen capture from the beginning of your video.  
+ 
+<br/><br/>
+***
+## [Previous version] HydraDAM-specific instructions for ffmpeg installation:  
 1. Set up your library paths before compiling the libraries
 ```
 export LD_LIBRARY_PATH=/usr/local/lib/
@@ -39,3 +60,5 @@ sudo ldconfig
 1. Confirm ffmpeg by copying a video onto the system, then executing  
 `ffmpeg  -itsoffset -4  -i videofile.name -vcodec mjpeg -vframes 1 -an -f rawvideo -s 320x240 test.jpg`  
 and you should get a usable jpg file called test.jpg as a result
+
+[1]: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/  "Alternate CentOS installation instructions"
