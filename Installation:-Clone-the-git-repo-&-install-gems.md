@@ -6,7 +6,7 @@ NOTE: if you want to call your project directories something else, substitute th
 `cd $PROJECT_NAME`
 1. Check ruby and rubygems  
 `ruby -v` should return 2.0.0  
-`gem -v` should return 2.0.0
+`gem -v` should return 2.0.0 or above.  
 If not, return to the [installation instructions for ruby](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems) to update your rubygems version and/or uninstall the old ruby version
 1. On CentOS, install bundler, rails, rake, and passenger as root
    1. Open a root session `sudo su`
