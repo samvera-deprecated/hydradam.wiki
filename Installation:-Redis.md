@@ -14,11 +14,11 @@ Ubuntu: `sudo cp utils/redis_init_script /etc/init.d/redis_6379`
 CentOS: `sudo cp utils/redis_init_script /etc/rc.d/init.d/redis_6379`  
 1. Copy the conf file: `sudo cp redis.conf /etc/redis/6379.conf`  
 1. Edit the conf file to daemonize, set the pidfile, configure logging, and set the home directory:  
-```text
-sudo sed 's/^\(daemonize\ \)no.*$/\\1yes/' -i /etc/redis/6379.conf
-sudo sed 's#^\(pidfile\ /var/run/\).*$#\\1redis_6379.pid#' -i /etc/redis/6379.conf
-sudo sed 's/^\(loglevel\ \)verbose.*$/\\1notice/' -i /etc/redis/6379.conf
-sudo sed 's#^\(dir\ \).*$#\\1/var/redis/6379#' -i /etc/redis/6379.conf
+```shell
+sudo sed 's/^\(daemonize\ \)no.*$/\1yes/' -i /etc/redis/6379.conf
+sudo sed 's#^\(pidfile\ /var/run/\).*$#\1redis_6379.pid#' -i /etc/redis/6379.conf
+sudo sed 's/^\(loglevel\ \)verbose.*$/\1notice/' -i /etc/redis/6379.conf
+sudo sed 's#^\(dir\ \).*$#\1/var/redis/6379#' -i /etc/redis/6379.conf
 ```
 1. Start redis `sudo service redis_6379 start`
 1. Confirm functionality and clear the decks for action:  
