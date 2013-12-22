@@ -10,7 +10,7 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
 1. When the installer is done, configure passenger
    1. create /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. 
    1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerTempDir - see the [sample passenger.conf file](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
-   1. create /etc/httpd/conf.d/projectname.conf with the content that begins `<VirtualHost *:80>`, suitably edited to reflect your server’s FQDN and the public directory of your code - /opt/projectname/public if you’ve followed these directions throughout  
+   1. create /etc/httpd/conf.d/projectname.conf with the content that begins `<VirtualHost *:80>`, suitably edited to reflect your server’s FQDN and the public directory of your code - /opt/hydradam/public if you’ve followed these directions throughout  
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
 `git clone https://github.com/nmaier/mod_xsendfile.git`  
