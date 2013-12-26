@@ -5,13 +5,11 @@ CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide [Alternate Cen
 ## HydraDAM-specific instructions for ffmpeg installation on Centos 6.2:  
 NOTE: *These instructions have been tested specifically for Centos 6.2 using version 28 of the FFMpeg install guide.*  
 
-1. You will need to have root privileges for the steps which install FFMpeg components and libraries.  The simplest process is to run the full installation with root privileges. (If you don't do this, make sure to substitute "sudo make install" for any step that says "make install" in the installation guide.)  
-`sudo su`  
 1. Set up your library paths before compiling the libraries
 ```shell
 export LD_LIBRARY_PATH=/usr/local/lib/
 echo $LD_LIBRARY_PATH | sudo tee /etc/ld.so.conf.d/custom-libs.conf
-ldconfig
+sudo ldconfig
 ```
 1. Follow the steps on the Centos installation guide exactly  
 https://trac.ffmpeg.org/wiki/CentosCompilationGuide?version=28
