@@ -1,7 +1,7 @@
 We recommend using the resque-pool gem:
 ```
 cd /opt/$PROJECT_NAME
-resque-pool --daemon --environment production
+bundle exec resque-pool --daemon --environment production
 ```
 To troubleshoot issues with resque-pool, check resque-pool.stderr.log and resque-pool.stdout.log, found in /opt/$PROJECT_NAME/log/.
 
