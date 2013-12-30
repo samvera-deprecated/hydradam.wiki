@@ -30,8 +30,14 @@ default-storage-engine = InnoDB
 EOF
         ```  
      1. Set character set to utf8  
-These variables are for mysql v 5.4 or lower – for >=5.5, use `[mysqld] character-set-server`, for >= 5.6 use `[client] character_set_client`    
-Copy and paste the following block into your terminal window and hit enter
+     **MySQL version 5.1 and lower:** Copy and paste the following block to the end of the `/etc/mysql/my.cnf` file   
+
+        ```text
+[mysql]
+default-character-set=utf8
+        ```  
+
+     **MySQL version 5.2 to 5.4:** Copy and paste the following block into your terminal window and hit enter
 
         ```bash 
 cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf
@@ -39,6 +45,28 @@ cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf
 default-character-set=utf8   
 [client]   
 default-character-set=utf8   
+EOF
+        ```  
+
+     **MySQL version 5.5:** Copy and paste the following block into your terminal window and hit enter
+
+        ```bash 
+cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf
+[mysqld] 
+character-set-server=utf8
+[client]   
+default-character-set=utf8   
+EOF
+        ```  
+
+     **MySQL version 5.6:** Copy and paste the following block into your terminal window and hit enter
+
+        ```bash 
+cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf
+[mysqld] 
+character-set-server=utf8
+[client]   
+character_set_client=utf8   
 EOF
         ```  
 1. Confirm permissions for mysql directory and contents: `sudo chown -R mysql:mysql /opt/mysql`
