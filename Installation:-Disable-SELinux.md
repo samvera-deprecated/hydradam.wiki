@@ -17,3 +17,15 @@ SELINUXTYPE=targeted
 ```
 
 I.E. make sure that you have `SELINUX=disabled`
+
+Reboot your system to ensure the change takes effect.  
+```
+sudo shutdown -r 0
+```
+
+### Test for Success
+You can check the status of SELinux using the following command:  
+```
+sudo sestatus
+```
+The output from this command should indicate that SELinux is disabled.
