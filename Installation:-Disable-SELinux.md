@@ -19,7 +19,7 @@ SELINUXTYPE=targeted
 I.E. make sure that you have `SELINUX=disabled`
 
 Reboot your system to ensure the change takes effect.  
-```
+```shell
 sudo shutdown -r 0
 ```
 
