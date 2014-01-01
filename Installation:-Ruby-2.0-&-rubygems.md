@@ -24,6 +24,9 @@ If the rubygems version is earlier than 2.0, you must fix your ruby and rubygems
 
 1. Update rubygems with `sudo gem update --system`
 1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`. 
+
+### Test for Success
+
 1. Test your ruby and rubygems versions again:  
 `which ruby`  
 `ruby -v`  
