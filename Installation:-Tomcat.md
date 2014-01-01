@@ -13,5 +13,6 @@ Centos: `sudo usermod -G rvm -a tomcat`
 Ubuntu: `sudo service tomcat7 restart`  
 Centos: `sudo service tomcat6 restart`  
 1. Test your tomcat installation by browsing to http://localhost:8080 or type `curl localhost:8080`. You should see the default tomcat home page, announcing that "It Works!"
+1. Test your group membership to be sure it includes the tomcat or tomcat7 group when you enter the `id` command in the terminal.
 
 
