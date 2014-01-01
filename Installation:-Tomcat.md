@@ -2,8 +2,8 @@
 Ubuntu: `sudo apt-get install tomcat7`  
 CentOS: `sudo yum install tomcat6 tomcat6-webapps tomcat6-admin-webapps`
 1. Add the username you're using to install things to the tomcat group:  
-Ubuntu: `sudo usermod -G tomcat7 -a yourusername`  
-CentOS: `sudo usermod -G tomcat -a yourusername`  
+Ubuntu: `sudo usermod -G tomcat7 -a $USER`  
+CentOS: `sudo usermod -G tomcat -a $USER`  
 1. On CentOS, you'll need to set tomcat to start automatically on start/reboot with `sudo chkconfig tomcat6 on`.
 1. If using multi-user rvm, add the tomcat user to the rvm group:  
 Ubuntu: `sudo usermod -G rvm -a tomcat7`  
