@@ -53,9 +53,3 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
 * libxslt-devel
 * libyaml-devel 
 `sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel`
-
-Alternate libyaml and libyaml-devel install with:  
-`wget http://www6.atomicorp.com/channels/atomic/centos/6/x86_64/RPMS/libyaml-0.1.3-2.el6.art.x86_64.rpm`  
-`wget http://www6.atomicorp.com/channels/atomic/centos/6/x86_64/RPMS/libyaml-devel-0.1.3-2.el6.art.x86_64.rpm`  
-`sudo rpm -Uvh libyaml-0.1.3-2.el6.art.x86_64.rpm`  
-`sudo rpm -Uvh libyaml-devel-0.1.3-2.el6.art.x86_64.rpm`
