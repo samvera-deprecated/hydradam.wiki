@@ -1,6 +1,6 @@
 You must have completed the installation of a sql database before you can install fedora.
 
-1. Make sure permissions on /opt are correctly set before you try to install fedora: ``sudo chown `whoami`:`whoami` /opt``  
+1. Make sure permissions on /opt are correctly set before you try to install fedora: ``sudo chown $USER:$USER /opt``  
 1. Set environment variables for fedora	`grep -q '^FEDORA_HOME=' /etc/environment || echo "FEDORA_HOME=/opt/fedora" | sudo tee -a /etc/environment`  
 `echo 'PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin' | sudo tee -a /etc/profile.d/fedora.sh`  
 1. Log out and log back in to reload environment  
