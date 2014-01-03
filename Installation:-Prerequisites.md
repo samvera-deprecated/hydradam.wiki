@@ -9,6 +9,11 @@ Before you begin installing anything, you should:
 `echo "HYDRA_NAME=hydradam" | sudo tee -a /etc/environment`  
 and load it into your shell environment  
 `source /etc/environment`  
+1. Create the /opt/install directory  
+```bash
+sudo chown $USER:$USER /opt  
+mkdir -p /opt/install
+```
 
 Test:  
 `echo $USER` should return your current user name  
