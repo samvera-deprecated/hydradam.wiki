@@ -36,13 +36,6 @@ CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_s
 1. Create the mysql databases for fedora. Log in to mysql: `mysql -u root -p`  
 Enter mysql root pw, which you set when you configured mysql-server.
 These instructions are shown with the mysql prompt and the expected output. To copy the commands into your shell, copy everything AFTER the > up to the semicolon; the expected output is shown in italics.  
-mysql> `CREATE DATABASE hydradam_test;`  
-_Query OK, 1 row affected (0.00 sec)_  
-mysql>  
-```
-GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON hydradam_test.* TO hdTests@localhost IDENTIFIED BY 'hdTests';
-```  
-_Query OK, 0 rows affected (0.00 sec)_  
 mysql> `CREATE DATABASE fedora3;`  
 _Query OK, 1 row affected (0.00 sec)_  
 mysql> `GRANT ALL ON fedora3.* TO fedoraDBAdmin@localhost IDENTIFIED BY 'fedoraAdmin';`  
