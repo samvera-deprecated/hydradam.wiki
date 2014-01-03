@@ -13,7 +13,7 @@
 `$ sudo ln -sf /opt/$PROJECT_NAME/solr_conf/conf/solrconfig.xml /opt/solr/$PROJECT_NAME/collection1/conf/solrconfig.xml`
 1. Set the fits path: Edit /opt/$PROJECT_NAME/config/initializers/sufia.rb and configure the path to fits:
   `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh" ` 
-1. Create and configure the temporary directory for transcoding - the default setting is /opt/bawstun_tmp, set in /opt/bawstun/config/initializers/sufia.rb `sudo mkdir /opt/bawstun_tmp`
+1. Create and configure the temporary directory for transcoding - the default setting is /opt/bawstun_tmp, set in /opt/bawstun/config/initializers/sufia.rb `mkdir /opt/bawstun_tmp`
 1. Set the storage manager for your application: Edit /opt/$PROJECT_NAME/config/application.rb and configure the storage manager:  
 if you're using an HSM, you want  
 `config.storage_manager = 'SamfsStorageManager'`  
