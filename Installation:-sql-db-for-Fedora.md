@@ -29,7 +29,7 @@ CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_s
        1. set storage to InnoDB with:  
        `default-storage-engine = InnoDB`  
        1. set character set to utf8  
-       `character-set-server=utf8`  
+       `character_set_server=utf8`  
 1. Confirm permissions for mysql directory and contents: `sudo chown -R mysql:mysql /opt/mysql`
 1. Restart mysql `sudo service mysqld start`  
     CentOS NOTE: if you have trouble restarting mysqld, please confirm that you have [disabled SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Disable-SELinux)
