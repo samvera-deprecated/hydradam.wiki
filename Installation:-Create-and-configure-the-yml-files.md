@@ -5,9 +5,9 @@
 production:  
   adapter: mysql2
   host: localhost
-  database: yourproductiondb_name
-  username: yourmysqlappusername
-  password: yourmysqlapppw
+  database: hd_production
+  username: hdProd
+  password: hdProd
   pool: 5
   timeout: 5000
 ```
