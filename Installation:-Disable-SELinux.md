@@ -23,7 +23,7 @@ Reboot your system to ensure the change takes effect.
 sudo shutdown -r 0
 ```
 
-### Test for Success
+### Test:
 You can check the status of SELinux using the following command:  
 ```
 sudo sestatus
