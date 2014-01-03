@@ -21,4 +21,5 @@ mkdir -p /opt/install
 
 Test:  
 `echo $USER` should return your current user name  
-`echo $HYDRA_NAME` should return `hydradam`
+`echo $HYDRA_NAME` should return "hydradam"
+`echo $RAILS_ENV` should return "production"
