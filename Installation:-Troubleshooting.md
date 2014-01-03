@@ -1,7 +1,7 @@
 **Error:** Instead of the hydradam home page you see the default apache welcome page when you open a browser.  
-**Solution:** Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.
-**Error:** Wrong ruby or rubygems version.
-May be an issue with gem -v vs. sudo gem -v in centos. Document this.
+**Solution:** Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.  
+**Error:** Wrong ruby or rubygems version.  
+**Solution:** May be an issue with gem -v vs. sudo gem -v in centos. Document this.
 The most reliable way to install rubygems is to start with your package manager, but you need to complete some extra steps to get the current/correct version.  
 Ubuntu: sudo apt-get install rubygems  
 CentOS: sudo yum install rubygems  
@@ -11,3 +11,24 @@ If the rubygems version is earlier than 2.x, you must fix your ruby and rubygems
 
 1. Update rubygems with `sudo gem update --system`
 1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`. 
+
+***Error:***  
+Mysql doesn't have the right character set.  
+***Solution:***  
+     **MySQL version 5.1 and lower:** Copy and paste the following block to the end of the `/etc/mysql/my.cnf` file  
+
+        ```text  
+[mysql]
+default-character-set=utf8
+        ```  
+
+     **MySQL version 5.2 to 5.4:** Copy and paste the following block into your terminal window and hit enter
+
+        ```bash  
+cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf
+[mysqld]   
+default-character-set=utf8   
+[client]   
+default-character-set=utf8   
+EOF
+        ```  
