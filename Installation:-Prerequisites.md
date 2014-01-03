@@ -1,5 +1,12 @@
 Before you begin installing anything, you should:
 
+1. Use a vm or machine with at least:
+     1. 64-bit architecture
+     1. ????? memory
+     1. disk space on the root drive
+     1. disk space on the /opt drive, which contains your data
+1. If using CentOS, use version 6.5 minimal install [CentOS-6.5-x86_64-minimal.iso](http://isoredirect.centos.org/centos/6/isos/x86_64/) from any mirror    
+1. If using Ubuntu, use version 12.04 lts (Precise Pangolin) [ubuntu-12.04.3-server-amd64.iso](http://releases.ubuntu.com/precise/)   
 1. Log in as a regular user (not root).  
 1. Use bash as your shell.  
 1. Make sure your user has full sudo privileges (with or without password).   
