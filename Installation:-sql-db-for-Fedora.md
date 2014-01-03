@@ -3,12 +3,12 @@ We recommend using mysql, so that's what the instructions reflect.
 1. Install mysql-server 5.6  
 Ubuntu:	`sudo apt-get install mysql-server`  
 CentOS:
-  
-```bash
+```shell
 cd /opt/install  
 wget http://repo.mysql.com/mysql-community-release-el6-5.noarch.rpm  
 sudo rpm -ivh mysql-community-release-el6-5.noarch.rpm  
 sudo yum install mysql-server  
+cd /opt
 ```
 
 1. Note the version of mysql-server you installed - it's listed in the download/install output
