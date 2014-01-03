@@ -18,7 +18,7 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
 `sudo apxs -cia mod_xsendfile.c`  
 1. Configure mod_xsendfile by editing /etc/httpd/conf.d/projectname.conf and adding these two lines:  
 `XSendFile on`  
-`XSendFilePath /path/to/storage/dir`  
+`XSendFilePath /opt/xsendfile`  
 between the DocumentRoot line and the start of the <Directory> section  - see  the [sample projectname.conf file](https://github.com/curationexperts/bawstun/wiki/Sample-projectname.conf) and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
 1. Make the apache user own the passenger temp and xsendfile directories:  
