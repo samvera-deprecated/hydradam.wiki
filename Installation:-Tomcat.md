@@ -5,9 +5,6 @@ CentOS: `sudo yum install tomcat6 tomcat6-webapps tomcat6-admin-webapps`
 Ubuntu: `sudo usermod -G tomcat7 -a $USER`  
 CentOS: `sudo usermod -G tomcat -a $USER`  
 1. On CentOS, you'll need to set tomcat to start automatically on start/reboot with `sudo chkconfig tomcat6 on`.
-1. If using multi-user rvm, add the tomcat user to the rvm group:  
-Ubuntu: `sudo usermod -G rvm -a tomcat7`  
-Centos: `sudo usermod -G rvm -a tomcat`  
 1. Exit your shell and log back in to make sure the group changes take effect
 1. (Re)Start your tomcat server  
 Ubuntu: `sudo service tomcat7 restart`  
