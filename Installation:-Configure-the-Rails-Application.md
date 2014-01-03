@@ -1,7 +1,9 @@
 1. Enable the secret token for the site: 
    1. Generate a string for the secret token with
 `$ cd /opt/$PROJECT_NAME && rake secret`  
-   1. Copy /opt/$PROJECT_NAME/config/initializers/secret_token.rb.sample to /opt/$PROJECT_NAME/config/initializers/secret_token.rb and replace the sample string with the string you just generated. 
+   1. Copy /opt/$PROJECT_NAME/config/initializers/secret_token.rb.sample to /opt/$PROJECT_NAME/config/initializers/secret_token.rb 
+    `cp /opt/$PROJECT_NAME/config/initializers/secret_token.rb.sample /opt/$PROJECT_NAME/config/initializers/secret_token.rb`  
+    Then edit `secret_token.rb` and replace the sample string with the string you just generated. 
 1. Enable a different secret token for devise (user authentication):
    1. Generate a second string for a different secret token with
 `$ cd /opt/$PROJECT_NAME && rake secret`  
