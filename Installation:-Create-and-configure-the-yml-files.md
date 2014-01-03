@@ -25,13 +25,12 @@ production:
   port: 6379
 ```
 1. Edit the resque-pool.yml file and define the workers and their queues. A good starting point for resque-pool would be: 
-
-```yaml
-video: 2  
+```text
+video: 2
 "audio,audit,batch_update,characterize,event,ingest,templates,unzip,video": 2
-```  
-
+```
 This reserves two workers for the video queue and shares 2 workers among all queues.  
+
 1. Edit the solr.yml file and add a production section that points to your solr. If you've followed the Install Solr instructions here, it should read:  
 ```yaml
 production:
