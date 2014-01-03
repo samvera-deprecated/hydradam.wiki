@@ -9,6 +9,10 @@ Before you begin installing anything, you should:
 `echo "HYDRA_NAME=hydradam" | sudo tee -a /etc/environment`  
 and load it into your shell environment  
 `source /etc/environment`  
+1. Set the rails environment to production  
+`echo "RAILS_ENV=production" | sudo tee -a /etc/environment`  
+and load that into your shell environment  
+`source /etc/environment`  
 1. Create the /opt/install directory  
 ```bash
 sudo chown $USER:$USER /opt  
