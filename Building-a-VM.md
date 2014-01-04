@@ -52,12 +52,13 @@
 1. Update the system software
     * Centos: `sudo yum update`
     * Ubuntu: `sudo apt-get update; sudo apt-get upgrade`
+1. Reboot your VM to make sure any kernel updates from the previous step (apt-get / yum update) are active  
 1. Install VirtualBox Guest Addition prerequisites
     * Centos:
-        1. Reboot your VM to make sure any kernel updates from the previous step (yum update) are active
         1. Add the epel6 repository `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm' ` - when prompted for a password, enter root user's password
         1. Install kernel headers and other dependencies for Guest Additions `sudo yum install gcc dkms kernel-devel`
-    * Ubuntu: included in distro, no action necessary
+    * Ubuntu:  
+        1. Install kernel headers and other dependencies for Guest Additions `sudo apt-get install -y dkms build-essential linux-headers-generic linux-headers-$(uname -r)`  
 1. Install VirtualBox Guest Additions 
 (Host+D in your virtual machine or 'Devices'/'Install Guest Additions' from the Virtual Machine menu)
 1. Add the the 'archivist' user to the VirtualBox shared folders group  
