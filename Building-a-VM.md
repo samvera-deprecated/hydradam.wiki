@@ -51,7 +51,7 @@
 1. Enable the NTP Service
 1. Update the system software
     * Centos: `sudo yum update`
-    * Ubuntu: `sudo apt-get update; sudo apt-get upgrade`
+    * Ubuntu: `sudo apt-get update -y; sudo apt-get upgrade -y`
 1. Reboot your VM to make sure any kernel updates from the previous step (apt-get / yum update) are active  
 1. Install VirtualBox Guest Addition prerequisites
     * Centos:
