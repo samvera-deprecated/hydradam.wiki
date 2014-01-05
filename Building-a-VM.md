@@ -45,6 +45,7 @@
     * For convenience, we add the 'archivist' user to the sudoers list (this may be frowned upon by your local ops staff - if so, follow local convention and/or revoke this setting once the install is complete)
     * `$ sudo su`  
       `# visudo`
+    * *Vagrant* set the secure_path to `/usr/local/bin:/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/sbin:/home/vagrant/bin`
     * Add the line `archivist  ALL=(ALL)  NOPASSWD: ALL` and save the changes by hitting _ESC_ :wq
     * `# exit` to return to the archivist user context
 1. Activate your network connection `sudo ifup eth0` - you must do this every time you reboot the vm
