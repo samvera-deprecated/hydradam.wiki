@@ -1,9 +1,7 @@
-1. Set the project name for these instructions  `export PROJECT_NAME='hydradam'`  
-NOTE: if you want to call your project directories something else, substitute that for 'hydradam'
 1. Clone the git repo and change directories  
 `cd /opt`  
-`git clone git://github.com/curationexperts/bawstun.git ${PROJECT_NAME}`  
-`cd $PROJECT_NAME`
+`git clone git://github.com/curationexperts/bawstun.git ${HYDRA_NAME}`  
+`cd $HYDRA_NAME`
 1. Check ruby and rubygems  
 `ruby -v` should return 2.0.0  
 `gem -v` should return 2.0.0 or above.  
