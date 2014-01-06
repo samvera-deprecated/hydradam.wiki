@@ -11,6 +11,11 @@ If the rubygems version is earlier than 2.x, you must fix your ruby and rubygems
 
 1. Update rubygems with `sudo gem update --system`
 1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`. 
+If you have seen this error, be sure your bundler and your ruby are working hand in glove:  
+1. Check/update bundler's ruby
+   1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`
+   1. Check the location of bundler script with `which bundle` - the response will be something like `/usr/local/bin/bundle` 
+   1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line
 
 ***Error:***  
 Mysql doesn't have the right character set.  
