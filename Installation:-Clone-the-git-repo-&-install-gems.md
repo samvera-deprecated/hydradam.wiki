@@ -20,8 +20,8 @@ Overwrite the executable? [yN]  y```
 `gem install passenger`
    1. Recommended option:  install resque-pool `gem install resque-pool`
    1. Type `exit` to exit the root session and return to your regular shell  
-1. Change permissions on the gem directory ``sudo chown -R `whoami`:`whoami` /usr/local/lib/ruby/gems/2.0.0/``
+1. Change permissions on the gem directory ``sudo chown -R $USER:$USER /usr/local/lib/ruby/gems/2.0.0/``
 1. Install project dependencies for deployment with bundler  
-`cd /opt/$PROJECT_NAME`  
+`cd /opt/$HYDRA_NAME`  
 `bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
