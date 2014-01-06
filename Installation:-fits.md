@@ -6,6 +6,6 @@
 `sudo cp -r fits-0.6.1/* /usr/local/bin/`
 1. Simlink fits to fit.sh  
 `sudo ln -s /usr/local/bin/fits.sh /usr/local/bin/fits`  
-1. Confirm fits. Typing `fits` should return “Invalid CLI options” and the fits usage notes. Typing `fits –i filename` should return a bunch of xml about the file you selected. 
+1. Confirm fits. Typing `fits` should return “Invalid CLI options” and the fits usage notes. You can test your fits installation on the test.jpg you created when you tested ffmpeg: `fits –i test.jpg` should return a bunch of xml about your screenshot. 
 1. Troubleshoot fits as necessary. If you get “command not found”, try `echo $PATH` – if /usr/local/bin is not included, add it to the relevant user’s bash_profile. 
 For more info, see [the fits documentation](http://code.google.com/p/fits/)
