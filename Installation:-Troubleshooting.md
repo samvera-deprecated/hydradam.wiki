@@ -10,7 +10,7 @@ Check the version with `gem -v` - if the version is 2.x, you're ready.
 If the rubygems version is earlier than 2.x, you must fix your ruby and rubygems versions before continuing!
 
 1. Update rubygems with `sudo gem update --system`
-1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`. 
+1. Old rubygems packages also install old ruby packages. Remove the old ruby with `sudo yum remove ruby`.   
 If you have seen this error, be sure your bundler and your ruby are working hand in glove:  
 1. Check/update bundler's ruby
    1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`
