@@ -23,7 +23,7 @@ Ubuntu: `sudo chown -R tomcat7:tomcat7 /opt/solr`
 CentOS: `sudo chown -R tomcat:tomcat /opt/solr`  
 1. Link tomcat to the project xml file  
 Ubuntu: `sudo ln -s /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml /etc/tomcat/Catalina/localhost/$HYDRA_NAME.xml`  
-CentOS: `sudo ln -s /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml /etc/tomcat6/Catalina/localhost/$PROJECT_NAME.xml`  
+CentOS: `sudo ln -s /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml /etc/tomcat6/Catalina/localhost/$HYDRA_NAME.xml`  
 1. Restart tomcat  
 Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`  
