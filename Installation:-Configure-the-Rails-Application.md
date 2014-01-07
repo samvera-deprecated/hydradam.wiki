@@ -1,6 +1,6 @@
 1. Enable the secret token for the site: 
    1. Generate a string for the secret token with
-`cd /opt/$HYDRA_NAME && rake secret`  
+`cd /opt/$HYDRA_NAME && bundle exec rake secret`  
    1. Copy /opt/$HYDRA_NAME/config/initializers/secret_token.rb.sample to /opt/$HYDRA_NAME/config/initializers/secret_token.rb 
     `cp /opt/$HYDRA_NAME/config/initializers/secret_token.rb.sample /opt/$HYDRA_NAME/config/initializers/secret_token.rb`  
     Then edit `secret_token.rb` and replace the sample string with the string you just generated. 
