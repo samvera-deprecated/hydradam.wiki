@@ -21,6 +21,3 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
 `XSendFilePath /opt/xsendfile`  
 between the DocumentRoot line and the start of the <Directory> section  - see  the [sample $HYDRA_NAME.conf file](https://github.com/curationexperts/bawstun/wiki/Sample-$HYDRA_NAME.conf) and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
-1. Make the apache user own the passenger temp and xsendfile directories:  
-Ubuntu: `sudo chown www-data:www-data /opt/passenger_temp /opt/xsendfile`  
-CentOS: `sudo chown apache:apache /opt/passenger_temp /opt/xsendfile`
