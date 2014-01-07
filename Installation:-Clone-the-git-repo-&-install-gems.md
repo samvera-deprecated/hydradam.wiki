@@ -12,16 +12,16 @@ If not, look at the [troubleshooting tips](https://github.com/curationexperts/ba
    1. Install bundler `gem install bundler --no-rdoc --no-ri`
    1. Install rails `gem install rails --no-rdoc --no-ri`
    1. Install rake `gem install rake --no-rdoc --no-ri`
-   1. If bundler prompts you about rdoc or ri conflict(s), overwrite the executable(s), for example:  
+   1. If bundler prompts you about rdoc or ri or other conflicts, it will prompt you to overwrite - answer yes. For example:  
      ```Fetching: rdoc-3.12.2.gem (100%)
 rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
 Overwrite the executable? [yN]  y```
-   1. Install passenger & dependencies `gem install daemon_controller`  
+   1. Install passenger & dependencies  
+`gem install daemon_controller`  
 `gem install passenger`
    1. Recommended option:  install resque-pool `gem install resque-pool`
    1. Type `exit` to exit the root session and return to your regular shell  
 1. Change permissions on the gem directory ``sudo chown -R $USER:$USER /usr/local/lib/ruby/gems/2.0.0/``
 1. Install project dependencies for deployment with bundler  
-`cd /opt/$HYDRA_NAME`  
 `bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
