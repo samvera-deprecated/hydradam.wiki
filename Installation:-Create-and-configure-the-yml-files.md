@@ -1,4 +1,4 @@
-1. You may review the sample .yml files for mysql, fedora, redis, and solr in the/opt/$PROJECT_NAME/config directory. If you choose to edit them directly, use only the spacebar to create indentation - tabs are not allowed in yml syntax and will trigger a "found token that cannot start any token while scanning for the next token" error.
+1. You may review the sample .yml files for mysql, fedora, redis, and solr in the/opt/$HYDRA_NAME/config directory. If you choose to edit them directly, use only the spacebar to create indentation - tabs are not allowed in yml syntax and will trigger a "found token that cannot start any token while scanning for the next token" error.
 1. Create a production database.yml file that points to your mysql database:  
 ```bash
 cat > database.yml <<EOF
