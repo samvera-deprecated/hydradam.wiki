@@ -25,6 +25,9 @@ if you're using the local filesystem, you want
 `cd /opt/$HYDRA_NAME`  
 `RAILS_ENV=production bundle exec rake db:migrate`  
 `RAILS_ENV=production bundle exec rake assets:precompile`
+1. Make the apache user own the passenger temp and xsendfile directories:  
+Ubuntu: `sudo chown www-data:www-data /opt/passenger_temp /opt/xsendfile`  
+CentOS: `sudo chown apache:apache /opt/passenger_temp /opt/xsendfile`
 1. Restart tomcat  
 Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`
