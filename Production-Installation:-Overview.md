@@ -32,7 +32,7 @@ HydraDAM (aka bawstun) runs on Linux. Our production installation instructions h
      1. Test the Download and Edit links
      1. Celebrate! You have a working HydraDAM
 
-Troubleshooting: finding the [logs](https://github.com/curationexperts/bawstun/wiki/Where-are-the-logs%3F), administering [solr](https://github.com/curationexperts/bawstun/wiki/Solr-Admin), administering [fedora](https://github.com/curationexperts/bawstun/wiki/Fedora-Admin)
+Troubleshooting: finding the [logs](https://github.com/curationexperts/bawstun/wiki/Where-are-the-logs%3F), administering [solr](https://github.com/curationexperts/bawstun/wiki/Solr-Admin), administering [fedora](https://github.com/curationexperts/bawstun/wiki/Fedora-Admin), administering [resque-pool](https://github.com/curationexperts/bawstun/wiki/Administering-resque-pool)
 
 Enhancements/Additions
 
