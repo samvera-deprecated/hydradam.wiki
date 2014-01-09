@@ -30,9 +30,9 @@ The installer prompts you to answer questions. The answers you should give are s
 `Database password? fedoraAdmin`  
 `JDBC URL? (default) (that long string)`  
 `JDBC driver class? (default) (com.mysql.jdbc.Driver)`  
-`Upstream HTTP auth? (default) (False)`  
+`Upstream HTTP auth? (default) (false)`  
 `FeSL AuthZ? (default) (false)`  
-`Policy enforcement? (default) (true)`  
+`Policy enforcement? false`  
 `Low Level storage? (default) (akubra-fs)`  
 `Enable resource index? (default) (false)`  
 `Enable messaging? (default) (false)`  
