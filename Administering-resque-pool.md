@@ -6,7 +6,7 @@ video: 2
 This reserves two workers for the video queue and shares 2 workers among all queues. You may want to change these settings to reserve workers for other queues, depending on your system requirements.
 To troubleshoot issues with resque-pool, check resque-pool.stderr.log and resque-pool.stdout.log, found in /opt/$PROJECT_NAME/log/.
 
-To restart resque-pool, find the PID of the resque-pool-master:  
+To stop or restart resque-pool manually, find the PID of the resque-pool-master:  
 `ps aux | grep resq`  
 You'll see output like this:  
 `ubuntu   8062 79.0  6.2 325112 105276 ?  Sl 15:08  0:13 resque-pool-master[hydradam]: managing [8074, 8078, 8081, 8084]`  
