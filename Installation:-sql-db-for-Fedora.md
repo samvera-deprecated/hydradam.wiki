@@ -26,8 +26,6 @@ CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_s
 1. Edit /etc/mysql/my.cnf - in the [mysqld] section:
        1. change the data directory line to read:  
        `datadir=/opt/mysql`
-       1. set storage to InnoDB with:  
-       `default-storage-engine = InnoDB`  
        1. set character set to utf8  
        `character_set_server=utf8`  
 1. Confirm permissions for mysql directory and contents: `sudo chown -R mysql:mysql /opt/mysql`
@@ -65,4 +63,16 @@ _Bye_
 | character_set_system     | utf8                       |
 | character_sets_dir       | /usr/share/mysql/charsets/ |
 +--------------------------+----------------------------+
+    ```
+1. Check the storage engine:  
+`SHOW VARIABLES LIKE  'default%';`
+1. You should see the results below
+    ```text
++----------------------------+--------+
+| Variable_name              | Value  |
++----------------------------+--------+
+| default_storage_engine     | InnoDB |
+| default_tmp_storage_engine | InnoDB |
+| default_week_format        | 0      |
++----------------------------+--------+
     ```
