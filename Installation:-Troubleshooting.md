@@ -18,23 +18,32 @@ If the rubygems version is earlier than 2.x, you must fix your ruby and rubygems
    1. Check the location of bundler script with `which bundle` - the response will be something like `/usr/local/bin/bundle` 
    1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line
 
-***Error:***  
+**Error:**  
 Mysql doesn't have the right character set.  
-***Solution:***  
-     **MySQL version 5.1 and lower:** Copy and paste the following block to the end of the `/etc/mysql/my.cnf` file  
 
-        ```text  
-[mysql]
-default-character-set=utf8
-        ```  
+**Solution:**  
 
-     **MySQL version 5.2 to 5.4:** Copy and paste the following block into your terminal window and hit enter
+**MySQL version 5.1 and lower:** Copy and paste the following block to the end of the `/etc/mysql/my.cnf` file  
 
-        ```bash  
-cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf
+```  
+[mysql]  
+default-character-set=utf8  
+```  
+
+**MySQL version 5.2 to 5.4:** Copy and paste the following block into your terminal window and hit enter  
+
+```  
+cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf  
 [mysqld]   
 default-character-set=utf8   
 [client]   
 default-character-set=utf8   
-EOF
-        ```  
+EOF  
+```  
+
+**Error**  
+MySQL doesn't have the right default storage engine.  
+
+**Solution**  
+    Edit `/etc/mysql/my.cnf` and set default storage to InnoDB with:  
+       `default-storage-engine=InnoDB`  
