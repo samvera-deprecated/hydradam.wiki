@@ -9,7 +9,7 @@ CentOS: `sudo chown root:root /etc/init.d/pool_q`
 Ubuntu: `sudo chmod 0755 /etc/rc.d/init.d/pool_q`  
 CentOS: `sudo chmod 0755 /etc/init.d/pool_q`  
 1. (CentOS Only) Add pool_q to chkconfig so it will start automatically on reboot  
-`sudo chkconfig --add pool_q`
+`sudo chkconfig --add pool_q`  
 1. Start, stop, and check the status of pool_q with the standard service commands:  
 `sudo service pool_q start`  
 `sudo service pool_q stop`  
