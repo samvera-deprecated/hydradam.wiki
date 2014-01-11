@@ -27,4 +27,7 @@ CentOS: `sudo ln -s /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml /etc/tomcat6/Catalina/
 1. Restart tomcat  
 Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`  
+
+### Test your Installation
+
 1. Check the solr admin page `curl localhost:8080/$HYDRA_NAME/` - you should see html of the solr home page.
