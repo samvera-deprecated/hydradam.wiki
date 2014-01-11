@@ -1,6 +1,6 @@
 To set resque-pool as a service:  
 
-1. Copy the pool_p script  
+1. Copy the pool_q script  
 Ubuntu: `cp /opt/hydradam/script/pool_q /etc/init.d/`  
 CentOS: `cp /opt/hydradam/script/pool_q /etc/rc.d/init.d/`  
 1. Set ownership on the script  
