@@ -3,7 +3,7 @@ If you're not using resque-pool for some reason, you can run resque workers manu
 1. Start a screen session named resque  
 `screen -S resque`
 1. Move to your project's home directory  
-`cd /opt/$PROJECT_NAME`
+`cd /opt/$HYDRA_NAME`
 1. Start some workers (in this example, five of them)  
 `COUNT=5 RAILS_ENV=production VERBOSE=1 QUEUE=* rake environment resque:work `
 1. Detach from the screen session, leaving it running, by typing CTRL-a, then d
