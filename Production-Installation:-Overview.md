@@ -1,15 +1,15 @@
 HydraDAM runs on Linux. Our production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. Please follow the instructions in order as listed here.  While we recommend using rvm in single-user development environments, we prefer native installation of ruby in production environments because of complexities that can arise when using RVM under multiple user contexts. This documentation doesn't cover rvm directly, though it does include some hints for rvm users.
 
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
-1. Install [dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies) (development tools & libraries)
-1. (CentOS) [Disable SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Disable-SELinux)
-1. Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
-1. Install [java 7](https://github.com/curationexperts/bawstun/wiki/Installation:-Java-7)
-1. Install [Tomcat](https://github.com/curationexperts/bawstun/wiki/Installation:-Tomcat)
-1. Install a [sql db for Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora)
-1. Install [Fedora](https://github.com/curationexperts/bawstun/wiki/Installation:-Fedora)
-1. Install [solr 4.2](https://github.com/curationexperts/bawstun/wiki/Installation:-solr-4.2)
-1. Install [Redis](https://github.com/curationexperts/bawstun/wiki/Installation:-Redis)
+1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries)
+1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]]
+1. Install [[ruby 2.0 and rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]]
+1. Install [[java 7|Installation:-Java-7]]
+1. Install [[Tomcat|Installation:-Tomcat]]
+1. Install a [[sql db for Fedora|Installation:-sql-db-for-Fedora]]
+1. Install [[Fedora|Installation:-Fedora]]
+1. Install [[solr 4.2|Installation:-solr-4.2]]
+1. Install [[Redis|Installation:-Redis]]
 1. Install [ffmpeg](https://github.com/curationexperts/bawstun/wiki/Installation:-ffmpeg)
 1. Install [fits](https://github.com/curationexperts/bawstun/wiki/Installation:-fits) 
 1. Clone the [git repo & install gems](https://github.com/curationexperts/bawstun/wiki/Installation:-Clone-the-git-repo-&-install-gems)
