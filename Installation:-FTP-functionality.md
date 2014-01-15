@@ -3,7 +3,7 @@ HydraDAM can ingest and transcode files uploaded via ftp as well as via http. We
 1. Install vsftp  
 Ubuntu: `sudo apt-get install vsftpd`  
 CentOS: `sudo yum install vsftpd`
-1. Configure vsftpd - see [sample /etc/vsftpd.conf](https://github.com/curationexperts/bawstun/wiki/Sample-vsftpd.conf)
+1. Configure vsftpd - see [[sample /etc/vsftpd.conf|Sample-vsftpd.conf]]
 1. Open ports 20, 21, and the PASV range (pasv_min_port to pasv_max_port) from your vsftpd.conf file
 1. Edit config/application.rb and edit the ftp_download_base setting, for example:  
 `config.ftp_download_base = '/opt/ftp'`
@@ -28,7 +28,7 @@ then enter and repeat the password as prompted
         1. Find the user you wish to authorize for ftp uploads and click on the edit tool
         1. Set the directory to be the ftp directory you created above - OMIT the trailing slash on the directory
         1. Save the user settings
-    1. A user config file in /etc/vsftpd_user_conf/ specifying the ftp and shell commands the user may use via ftp - the name of this file must be the same as the unix username - see [sample vsftpd user config file](https://github.com/curationexperts/bawstun/wiki/Sample--vsftpd-user-config-file)
+    1. A user config file in /etc/vsftpd_user_conf/ specifying the ftp and shell commands the user may use via ftp - the name of this file must be the same as the unix username - see [[sample vsftpd user config file|Sample--vsftpd-user-config-file]]
 1. If only a single unix account will be used for FTP and shared by hydradam users: 
   1. modify permissions of its home directory to prevent that account holder from reading and writing there.  e.g., `chmod u-rw /opt/ftp/ftpuser1` # the ftp user will not see subdirectories here
   1. as the unix owner of hydradam, make subdirectories therein available to hydradam users.  e.g.,
