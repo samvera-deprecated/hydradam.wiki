@@ -32,11 +32,11 @@ HydraDAM runs on Linux. Our production installation instructions have been teste
      1. Test the Download and Edit links
      1. Celebrate! You have a working HydraDAM
 
-Troubleshooting: finding the [[logs|Where-are-the-logs%3F]], administering [[solr|Solr-Admin]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
+Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Solr-Admin]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
 
 Enhancements/Additions
 
-1. Log rotation - you may want to rotate the [[logs|Where-are-the-logs%3F]] for mysql, tomcat, fedora, apache, and the application
+1. Log rotation - you may want to rotate the [[logs|Finding-the-logs]] for mysql, tomcat, fedora, apache, and the application
 1. Enable/configure email for password resets
 1. Firewall to secure Solr and Fedora
 1. Add [[FTP functionality|Installation:-FTP-functionality]]
