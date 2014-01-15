@@ -13,7 +13,7 @@ cd /opt
 1. Confirm that you installed mysql-server version 5.6 - the version is listed in the download/install output
 1. Secure mysql-server and set a root password.  
 Ubuntu: the installer will prompt you to set a root password.  
-CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_secure_installation` and follow [the prompts to set the password and secure the db](https://github.com/curationexperts/bawstun/wiki/Installation:-sql-db-for-Fedora:-securing-mysql-on-CentOS)
+CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_secure_installation` and follow [[the prompts to set the password and secure the db|Installation:-sql-db-for-Fedora:-securing-mysql-on-CentOS]]
 1. (CentOS only) Set mysql to run automatically on startup/reboot `sudo chkconfig mysqld on`
 1. Move mysql, configure data directory	 
 `sudo service mysqld stop`  
@@ -30,7 +30,7 @@ CentOS: start mysql with `sudo service mysqld start`, then run `/usr/bin/mysql_s
        `character_set_server=utf8`  
 1. Confirm permissions for mysql directory and contents: `sudo chown -R mysql:mysql /opt/mysql`
 1. Restart mysql `sudo service mysqld start`  
-    CentOS NOTE: if you have trouble restarting mysqld, please confirm that you have [disabled SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Disable-SELinux)
+    CentOS NOTE: if you have trouble restarting mysqld, please confirm that you have [[disabled SELinux|Installation:-Disable-SELinux]]
 1. Create the mysql databases for fedora. Log in to mysql: `mysql -u root -p`  
 Enter mysql root pw, which you set when you configured mysql-server.
 These instructions are shown with the mysql prompt and the expected output. To copy the commands into your shell, copy everything AFTER the > up to the semicolon; the expected output is shown in italics.  
