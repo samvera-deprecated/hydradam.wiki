@@ -11,7 +11,7 @@ We recommend using the pool_q script to stop and start resque-pool:
 `sudo service pool_q status`  
 To start resque-pool manually
 ```shell
-cd /opt/$PROJECT_NAME
+cd /opt/$HYDRA_NAME
 bundle exec resque-pool --daemon --environment production
 ```
 To stop or restart resque-pool manually, find the PID of the resque-pool-master:  
