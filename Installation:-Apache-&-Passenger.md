@@ -1,4 +1,4 @@
-1. The apache server should already be installed as part of the apache development package (one of the [dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies))
+1. The apache server should already be installed as part of the apache development package (one of the [[dependencies|Installation:-Dependencies]])
 1. On CentOS, you'll need to set apache to start automatically on reboot with `sudo chkconfig httpd on`
 1. Install the passenger gem  
 Ubuntu: `gem install passenger`  
@@ -9,7 +9,7 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
 1. Follow the installer prompts - you'll need the final output for the next step
 1. When the installer is done, configure passenger
    1. create /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. 
-   1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerTempDir - see the [sample passenger.conf file](https://github.com/curationexperts/bawstun/wiki/Sample-passenger.conf)
+   1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerTempDir - see the [[sample passenger.conf file|Sample-passenger.conf]]
    1. create /etc/httpd/conf.d/projectname.conf with the content that begins `<VirtualHost *:80>`, suitably edited to reflect your server’s FQDN and the public directory of your hydra - /opt/hydradam/public if you’ve followed these directions throughout  
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
@@ -19,5 +19,5 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
 1. Configure mod_xsendfile by editing /etc/httpd/conf.d/$HYDRA_NAME.conf and adding these two lines:  
 `XSendFile on`  
 `XSendFilePath /opt/xsendfile`  
-between the DocumentRoot line and the start of the <Directory> section  - see  the [sample $HYDRA_NAME.conf file](https://github.com/curationexperts/bawstun/wiki/Sample-$HYDRA_NAME.conf) and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
+between the DocumentRoot line and the start of the <Directory> section  - see  the [[sample $HYDRA_NAME.conf file|Sample-$HYDRA_NAME.conf]] and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
