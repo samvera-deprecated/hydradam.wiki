@@ -14,7 +14,7 @@
 1. Set the fits path: Edit /opt/$HYDRA_NAME/config/initializers/sufia.rb and configure the path to fits:
   `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh" ` 
 1. Create and configure the temporary directory for transcoding - to use the default:  
-`mkdir /opt/bawstun_tmp`  
+`mkdir /opt/hydradam_tmp`  
 To use a different directory name, edit /opt/$HYDRA_NAME/config/initializers/sufia.rb and change the config.temp_file_base setting to your preferred name, then create your directory. The temporary transcoding directory should be owned by $USER.  
 1. Set the storage manager for your application: Edit /opt/$HYDRA_NAME/config/application.rb and configure the storage manager:  
 if you're using an HSM, you want  
