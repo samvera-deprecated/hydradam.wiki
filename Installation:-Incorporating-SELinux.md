@@ -13,13 +13,13 @@ If you're using CentOS with SELinux, we recommend turning SELinux off during you
    1. Install newly created SELinux module `semodule -i passenger.pp`
    1. Switch SELinux back into enforcing mode `setenforce 1`
 1. Enable apache to work with SELinux: `sudo /usr/sbin/setsebool -P httpd_can_network_connect=1`
-1. Set file context on the transcoding directories (/opt/storage and /opt/bawstun_tmp) for SELinux (do this as root)  
+1. Set file context on the transcoding directories (/opt/storage and /opt/hydradam_tmp) for SELinux (do this as root)  
 ```text 
 sudo su
 semanage fcontext -a -t httpd_sys_content_t "/opt/selinux(/.*)?"
 restorecon -Rv /opt/selinux/
-semanage fcontext -a -t httpd_sys_content_t "/opt/bawstun_tmp(/.*)?"
-restorecon -Rv /opt/bawstun_tmp/
+semanage fcontext -a -t httpd_sys_content_t "/opt/hydradam_tmp(/.*)?"
+restorecon -Rv /opt/hydradam_tmp/
 exit
 ```
 1. Turn SELinux on: `sudo setenforce 1`
