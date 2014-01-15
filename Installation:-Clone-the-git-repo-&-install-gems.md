@@ -5,7 +5,7 @@
 1. Check ruby and rubygems  
 `ruby -v` should return 2.0.0  
 `gem -v` should return 2.0.0 or above.  
-If not, look at the [troubleshooting tips](https://github.com/curationexperts/bawstun/wiki/Installation:-Troubleshooting) to update your rubygems version and/or uninstall the old ruby version
+If not, look at the [[troubleshooting tips|Installation:-Troubleshooting]] to update your rubygems version and/or uninstall the old ruby version
 1. On CentOS, install bundler, rails, rake, and passenger as root
    1. Open a root session `sudo su`
    1. Try `gem -v` again - if you see an older gem version or the message "bash: gem: command not found", add /usr/local/bin to the beginning of the root user's path: `export PATH=/usr/local/bin:$PATH`
