@@ -10,15 +10,15 @@ HydraDAM runs on Linux. Our production installation instructions have been teste
 1. Install [[Fedora|Installation:-Fedora]]
 1. Install [[solr 4.2|Installation:-solr-4.2]]
 1. Install [[Redis|Installation:-Redis]]
-1. Install [ffmpeg](https://github.com/curationexperts/bawstun/wiki/Installation:-ffmpeg)
-1. Install [fits](https://github.com/curationexperts/bawstun/wiki/Installation:-fits) 
-1. Clone the [git repo & install gems](https://github.com/curationexperts/bawstun/wiki/Installation:-Clone-the-git-repo-&-install-gems)
-1. Install & configure [Apache & Passenger](https://github.com/curationexperts/bawstun/wiki/Installation:-Apache-&-Passenger)
-1. Create the [production sql database](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-the-production-database)
-1. Create and configure the [yml files](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-and-configure-the-yml-files)
-1. Configure the [rails application](https://github.com/curationexperts/bawstun/wiki/Installation:-Configure-the-Rails-Application), including the secret token, the fits path, solr configuration, the temporary transcoding directory, storage management, and more.
-1. Create an [admin user](https://github.com/curationexperts/bawstun/wiki/Installation:-Create-an-admin-user)
-1. Set up [resque pool](https://github.com/curationexperts/bawstun/wiki/Installation:-Setup-resque-pool)
+1. Install [[ffmpeg|Installation:-ffmpeg]]
+1. Install [[fits|Installation:-fits]]
+1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]]
+1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]]
+1. Create the [[production sql database|Installation:-Create-the-production-database]]
+1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]]
+1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]], including the secret token, the fits path, solr configuration, the temporary transcoding directory, storage management, and more.
+1. Create an [[admin user|Installation:-Create-an-admin-user]]
+1. Set up [[resque pool|Installation:-Setup-resque-pool]]
 1. Test your installation:
      1. Open a browser, navigate to the home page of your application, and log in
      1. Click on the Upload button (right side of screen)
