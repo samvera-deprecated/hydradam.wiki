@@ -1,6 +1,6 @@
 HydraDAM runs on Linux. Our production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. Please follow the instructions in order as listed here.  While we recommend using rvm in single-user development environments, we prefer native installation of ruby in production environments because of complexities that can arise when using RVM under multiple user contexts. This documentation doesn't cover rvm directly, though it does include some hints for rvm users.
 
-1. Set up [prerequisites](/Installation:-Prerequisites) for these instructions.
+1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
 1. Install [dependencies](https://github.com/curationexperts/bawstun/wiki/Installation:-Dependencies) (development tools & libraries)
 1. (CentOS) [Disable SELinux](https://github.com/curationexperts/bawstun/wiki/Installation:-Disable-SELinux)
 1. Install [ruby 2.0 and rubygems 2.0](https://github.com/curationexperts/bawstun/wiki/Installation:-Ruby-2.0-&-rubygems)
