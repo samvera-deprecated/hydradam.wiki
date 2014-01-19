@@ -5,8 +5,8 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 
 # Steps
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
-1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries) These are required to build things from source.
-1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]] If you leave SELinux running, it will interfere with the mysql customizations and with the web server. If you want to run SELinux on your hydraDAM server, wait until everything else is working and tested, then re-enable SELinux (see link below).
+1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries).
+1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]].
 1. Install [[ruby 2.0 and rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]] Ruby is the language of hydradam. Rubygems gives you access to the gems (dependencies, aka other people's code) hydradam needs.
 1. Install [[java 7|Installation:-Java-7]] Java is the language of fedora.
 1. Install [[Tomcat|Installation:-Tomcat]] - Tomcat is the java servlet that runs Fedora and Solr. 
