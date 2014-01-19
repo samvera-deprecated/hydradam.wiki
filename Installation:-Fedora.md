@@ -1,3 +1,7 @@
+# Notes
+Fedora stores the objects (video & audio files, documents, etc.) your users will upload to hydraDAM
+
+# Steps
 You must have completed the installation of a sql database before you can install fedora.
 
 1. Make sure permissions on /opt are correctly set before you try to install fedora: ``sudo chown $USER:$USER /opt``  
@@ -45,3 +49,8 @@ The installer prompts you to answer questions. The answers you should give are s
 (CentOS) `sudo service tomcat6 restart`  
 and give fedora a good minute or two to get started before you . . . 
 1. Check fedora. Navigate to http://localhost:8080/fedora or type `curl localhost:8080/fedora/describe` - you should see the html for the default fedora page
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Install solr 4.2](https://github.com/curationexperts/hydradam/wiki/Installation%3A-solr-4.2) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
