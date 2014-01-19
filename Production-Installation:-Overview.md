@@ -1,4 +1,4 @@
-HydraDAM runs on Linux. Our production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. Please follow the instructions in order as listed here.  While we recommend using rvm in single-user development environments, we prefer native installation of ruby in production environments because of complexities that can arise when using rvm under multiple user contexts. 
+HydraDAM runs on Linux. These production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. Please follow the instructions in order as listed here.  While we recommend using rvm in single-user development environments, we prefer native installation of ruby in production environments because of complexities that can arise when using rvm under multiple user contexts. 
 
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
 1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries) These are required to build things from source.
