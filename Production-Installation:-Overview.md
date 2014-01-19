@@ -1,5 +1,9 @@
-HydraDAM runs on Linux. These production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. Please follow the instructions in order as listed here.  While we recommend using rvm in single-user development environments, we prefer native installation of ruby in production environments because of complexities that can arise when using rvm under multiple user contexts. 
+# Prerequisites
+HydraDAM runs on Linux and these production installation instructions have been tested on Ubuntu and CentOS. They may or may not work on other flavors of unix. 
 
+Follow the instructions in the order as listed below. We recommend using rvm in single-user development environments, however native installation of ruby in production environments is preferred because of complexities that can arise when using rvm under multiple user contexts. 
+
+# Steps
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
 1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries) These are required to build things from source.
 1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]] If you leave SELinux running, it will interfere with the mysql customizations and with the web server. If you want to run SELinux on your hydraDAM server, wait until everything else is working and tested, then re-enable SELinux (see link below).
