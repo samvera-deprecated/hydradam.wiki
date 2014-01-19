@@ -7,8 +7,8 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
 1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries).
 1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]].
-1. Install [[ruby 2.0 and rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]] Ruby is the language of hydradam. Rubygems gives you access to the gems (dependencies, aka other people's code) hydradam needs.
-1. Install [[java 7|Installation:-Java-7]] Java is the language of fedora.
+1. Install [[ruby 2.0 and rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]].
+1. Install [[java 7|Installation:-Java-7]].
 1. Install [[Tomcat|Installation:-Tomcat]] - Tomcat is the java servlet that runs Fedora and Solr. 
 1. Install a [[sql db for Fedora|Installation:-sql-db-for-Fedora]] The Fedora database stores information about the content in fedora. You must install the database before installing Fedora.
 1. Install [[Fedora|Installation:-Fedora]] Fedora stores the objects (video & audio files, documents, etc.) your users will upload to hydraDAM.
