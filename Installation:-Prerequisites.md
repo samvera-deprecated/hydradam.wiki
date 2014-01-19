@@ -32,3 +32,6 @@ mkdir -p /opt/install
 `echo $USER` should return your current user name  
 `echo $HYDRA_NAME` should return "hydradam"  
 `echo $RAILS_ENV` should return "production"
+
+# Next Step
+Proceed to ... or return to the ... page.
