@@ -1,3 +1,7 @@
+# Notes
+Solr indexes the content and metadata of your hydraDAM for quick and easy searching.
+
+# Steps
 We recommend installing all the components of the project in /opt. These example instructions are all copy/paste.  If you want to name your project something other than 'hydradam' you'll need to make appropriate changes in steps #4 and #12. These instructions have been tested with solr 4.2 and may or may not work with later versions.
 
 1. Change directory to the install directory  `mkdir -p /opt/install && cd /opt/install`  
@@ -28,6 +32,8 @@ CentOS: `sudo ln -s /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml /etc/tomcat6/Catalina/
 Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`  
 
-### Test your Installation
-
+# Validation/Verification Steps
 1. Check the solr admin page `curl localhost:8080/$HYDRA_NAME/` - you should see html of the solr home page.
+
+# Next Step
+Proceed to [Install Redis](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Redis) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
