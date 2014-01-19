@@ -1,3 +1,7 @@
+# Notes
+Tomcat is the java servlet that runs Fedora and Solr.
+
+# Steps
 1. Install the tomcat servlet container with your package manager:  
 Ubuntu: `sudo apt-get install tomcat7`  
 CentOS: `sudo yum install tomcat6 tomcat6-webapps tomcat6-admin-webapps`
@@ -10,9 +14,10 @@ CentOS: `sudo usermod -G tomcat -a $USER`
 Ubuntu: `sudo service tomcat7 restart`  
 Centos: `sudo service tomcat6 restart`  
 
-### Test
-
+# Validation/Verification Steps
 1. Test your tomcat installation by browsing to http://localhost:8080 or type `curl localhost:8080`. You should see the default tomcat home page, announcing that "It Works!"
 1. Test your group membership to be sure it includes the tomcat or tomcat7 group when you enter the `id` command in the terminal.
 
+# Next Step
+Proceed to [Install SQL db for Fedora](https://github.com/curationexperts/hydradam/wiki/Installation%3A-sql-db-for-Fedora) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
 
