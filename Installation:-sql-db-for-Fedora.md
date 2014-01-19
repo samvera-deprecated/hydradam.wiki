@@ -1,3 +1,7 @@
+# Notes
+The Fedora database stores information about the content in fedora. You must install the database before installing Fedora
+
+# Steps
 We recommend using mysql, so that's what the instructions reflect.
 
 1. Install mysql-server version 5.6  
@@ -43,8 +47,7 @@ _Query OK, 0 rows affected (0.00 sec)_
 mysql> `exit`  
 _Bye_
 
-### Test your Installation
-
+# Validation/Verification Steps
 1. Log in to mysql:  
 `mysql -u root -p` 
 1. Show the character sets:  
@@ -76,3 +79,6 @@ _Bye_
 | default_week_format        | 0      |
 +----------------------------+--------+
     ```
+
+# Next Step
+Proceed to [Install Fedora](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Fedora) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
