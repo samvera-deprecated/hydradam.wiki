@@ -34,4 +34,4 @@ mkdir -p /opt/install
 `echo $RAILS_ENV` should return "production"
 
 # Next Step
-Proceed to [Install Dependencies](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Prerequisites) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
+Proceed to [Install Dependencies](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Dependencies) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
