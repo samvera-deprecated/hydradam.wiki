@@ -1,3 +1,7 @@
+# Goals
+These are required to build things from source.
+
+# Steps
 Install the following development tools & libraries for the Hydradam project using your package manager (apt-get or yum). As of May 2013 the yaml libraries are not available via yum on CentOS; we've included alternate instructions below.
 
 Ubuntu:
@@ -54,3 +58,8 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
 * libxslt-devel
 * libyaml-devel 
 `sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel`
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Disable SELinux](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Disable-SELinux)or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview)page.
