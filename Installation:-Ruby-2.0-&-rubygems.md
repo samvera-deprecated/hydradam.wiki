@@ -1,3 +1,7 @@
+# Notes
+Ruby is the language of hydradam. Rubygems gives you access to the gems (dependencies, aka other people's code) hydradam needs.
+
+# Steps
 Ruby:  
 Especially on Ubuntu machines, ruby 2.0 may be preinstalled. To test your ruby version:
 `which ruby` should return "/usr/local/bin/ruby" and `ruby -v` should return "ruby 2.0.0-p353"
@@ -19,11 +23,13 @@ After installing ruby, you should both ruby and rubygems installed. Check this w
 `gem -v`  
 If you get an error message or a version older than 2.x, go to the Troubleshooting Guide.
 
-### Test your Installation
-
+# Validation/Verification Steps
 1. Test your ruby and rubygems versions again:  
 `which ruby`  
 `ruby -v`  
 `which gem`  
 `gem -v`  
 You must have ruby version 2.0.x and rubygems version 2.x.
+
+# Next Step
+Proceed to [Install Java 7](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Java-7) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
