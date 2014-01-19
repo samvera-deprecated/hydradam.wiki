@@ -64,4 +64,4 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
 # Verification/Validation Steps
 
 # Next Step
-Proceed to [Disable SELinux](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Disable-SELinux)or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
+Proceed to [Disable SELinux](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Disable-SELinux) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
