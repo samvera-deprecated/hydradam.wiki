@@ -1,3 +1,7 @@
+# Notes
+The git repo contains the hydradam-specific code. The gems contain other people's code that we use in hydraDAM. We are standing on the shoulders of giants here.
+
+# Steps
 1. Clone the git repo and change directories  
 `cd /opt`  
 `git clone git://github.com/curationexperts/bawstun.git ${HYDRA_NAME}`  
@@ -25,3 +29,8 @@ Overwrite the executable? [yN]  y```
 1. Install project dependencies for deployment with bundler  
 `bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Install and Configure Apache and Passenger](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Apache-%26-Passenger) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
