@@ -1,4 +1,4 @@
-# Goal
+# Notes
 To verify that all the prerequisites have been met prior to installation.
 
 # Steps
