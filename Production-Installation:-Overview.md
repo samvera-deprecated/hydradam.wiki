@@ -22,7 +22,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]].
 1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]].
 1. Create an [[admin user|Installation:-Create-an-admin-user]].
-1. Set up [[resque pool|Installation:-Setup-resque-pool]] Resque-pool starts and manages a pool of resque workers that handle jobs like transcoding video files and retrieving metadata with fits, so your users can move on to the next page or the next upload while their jobs are in process.
+1. Set up [[resque pool|Installation:-Setup-resque-pool]].
 1. Test your installation:
      1. Open a browser, navigate to the home page of your application, and log in
      1. Click on the Upload button (right side of screen)
