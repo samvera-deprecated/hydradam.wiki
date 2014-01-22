@@ -1,3 +1,7 @@
+# Notes
+The production database stores user data and other information related to hydraDAM.
+
+# Steps
 Create the mysql databases for your production server.
 
 1. Change the mysql default character set to be utf8.  
@@ -19,3 +23,8 @@ GRANT ALL ON hd_production.* TO hdProd@localhost IDENTIFIED BY 'hdProd';
 _Query OK, 0 rows affected (0.00 sec)_  
 mysql> `exit`  
 _Bye_
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Create and Configure the YML Files](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Create-and-configure-the-yml-files) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
