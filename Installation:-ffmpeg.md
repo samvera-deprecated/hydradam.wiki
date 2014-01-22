@@ -33,7 +33,7 @@ export LD_LIBRARY_PATH=/usr/local/lib/
 sudo echo $LD_LIBRARY_PATH | sudo tee /etc/ld.so.conf.d/custom-libs.conf
 sudo ldconfig
 ```
-1. You will need nine libraries:  
+2. You will need nine libraries:  
      1. yasm (from source)  
      1. x264 (from source - use the following instead of the configure line included in the compiliation guides: `./configure --enable-static --disable-opencl`)  
      1. fdk-aac (from source)  
