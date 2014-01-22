@@ -33,4 +33,4 @@ This may take a while, but you should see the message "Your bundle is complete" 
 # Verification/Validation Steps
 
 # Next Step
-Proceed to [Install and Configure Apache and Passenger](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Apache-%26-Passenger) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
+Proceed to [Install and Configure Apache & Passenger](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Apache-%26-Passenger) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
