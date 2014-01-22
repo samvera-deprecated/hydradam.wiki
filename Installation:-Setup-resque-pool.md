@@ -1,3 +1,7 @@
+# Notes
+Resque-pool starts and manages a pool of resque workers that handle jobs like transcoding video files and retrieving metadata with fits, so your users can move on to the next page or the next upload while their jobs are in process.
+
+# Steps
 To set resque-pool as a service:  
 
 1. Copy the pool_q script  
@@ -12,8 +16,7 @@ CentOS: `sudo chmod 0755 /etc/init.d/pool_q`
 1. (CentOS Only) Add pool_q to chkconfig so it will start automatically on reboot  
 `sudo chkconfig --add pool_q`  
 
-### Test your Installation
-
+# Verification/Validation Steps
 1. Start a pool of resque workers:  
 `sudo service pool_q start`  
 1. Wait 30 seconds for the pool master to spawn workers, then check the pool:  
@@ -25,3 +28,6 @@ root  1472 ... 0:04 resque-1.25.1: Waiting for video
 root  1479 ... 0:19 resque-1.25.1: Waiting for audio,audit,batch_update,characterize,event,ingest,templates,unzip,video  
 ...
 ```
+
+# Next Step
+Proceed to ...
