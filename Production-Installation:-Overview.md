@@ -14,7 +14,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Install [[Fedora|Installation:-Fedora]].
 1. Install [[solr 4.2|Installation:-solr-4.2]].
 1. Install [[Redis|Installation:-Redis]].
-1. Install [[ffmpeg|Installation:-ffmpeg]] ffmpeg transcodes video and audio files so you can have web-streaming versions of your uploaded content.
+1. Install [[ffmpeg|Installation:-ffmpeg]].
 1. Install [[fits|Installation:-fits]] Fits retrieves xml metadata from the files you upload to hydraDAM, which is a painless way to harvest pre-existing metadata like file type.
 1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]] The git repo contains the hydradam-specific code. The gems contain other people's code that we use in hydraDAM. We are standing on the shoulders of giants here.
 1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]] Apache and Passenger work together to serve up the hydraDAM web pages. Apache is the generic web server; passenger (https://www.phusionpassenger.com/) manages the multiple processes hydraDAM (a ruby on rails app) generates.
