@@ -16,9 +16,9 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Install [[Redis|Installation:-Redis]].
 1. Install [[ffmpeg|Installation:-ffmpeg]].
 1. Install [[fits|Installation:-fits]].
-1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]] The git repo contains the hydradam-specific code. The gems contain other people's code that we use in hydraDAM. We are standing on the shoulders of giants here.
-1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]] Apache and Passenger work together to serve up the hydraDAM web pages. Apache is the generic web server; passenger (https://www.phusionpassenger.com/) manages the multiple processes hydraDAM (a ruby on rails app) generates.
-1. Create the [[production sql database|Installation:-Create-the-production-database]] The production database stores user data and other information related to hydraDAM. 
+1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]].
+1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]].
+1. Create the [[production sql database|Installation:-Create-the-production-database]]. 
 1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]] The yml files store the confidential information needed to connect the hydradam code to the other elements of the system, including fedora, solr, and redis.
 1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]] to make sure all the parts of the system are working together. This step includes the secret token, the fits path, solr configuration, the temporary transcoding directory, storage management, and more.
 1. Create an [[admin user|Installation:-Create-an-admin-user]] You'll need an admin user to review the resque queues and to administer other users' information.
