@@ -1,5 +1,8 @@
+# Notes
 You must install ffmpeg largely from source - the package installation will not work with Hydradam. 
+ffmpeg transcodes video and audio files so you can have web-streaming versions of your uploaded content.
 
+# Steps
 ## Hydradam-specific instructions for ffmpeg installation on Centos 6.5:  
 NOTE: *These instructions have been tested specifically for Centos 6.5 using version 28 of the FFMpeg install guide.*  
 
@@ -62,3 +65,8 @@ sudo ldconfig
 and you should get a usable jpg file called test.jpg as a result
 
 [1]: http://cumulusclips.org/docs/install-ffmpeg-x264-on-centos/  "Alternate CentOS installation instructions"
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Install fits](https://github.com/curationexperts/hydradam/wiki/Installation%3A-fits) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
