@@ -1,4 +1,4 @@
-# Goals
+# Notes
 These are required to build things from source.
 
 # Steps
