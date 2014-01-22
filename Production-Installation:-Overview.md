@@ -19,9 +19,9 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]].
 1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]].
 1. Create the [[production sql database|Installation:-Create-the-production-database]]. 
-1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]] The yml files store the confidential information needed to connect the hydradam code to the other elements of the system, including fedora, solr, and redis.
-1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]] to make sure all the parts of the system are working together. This step includes the secret token, the fits path, solr configuration, the temporary transcoding directory, storage management, and more.
-1. Create an [[admin user|Installation:-Create-an-admin-user]] You'll need an admin user to review the resque queues and to administer other users' information.
+1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]].
+1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]].
+1. Create an [[admin user|Installation:-Create-an-admin-user]].
 1. Set up [[resque pool|Installation:-Setup-resque-pool]] Resque-pool starts and manages a pool of resque workers that handle jobs like transcoding video files and retrieving metadata with fits, so your users can move on to the next page or the next upload while their jobs are in process.
 1. Test your installation:
      1. Open a browser, navigate to the home page of your application, and log in
