@@ -1,3 +1,7 @@
+# Notes
+Configure the Rails Application to make sure all the parts of the system are working together. This step includes the secret token, the fits path, solr configuration, the temporary transcoding directory, storage management, and more.
+
+# Steps
 1. Enable the secret token for the site: 
    1. Generate a string for the secret token with
 `cd /opt/$HYDRA_NAME && bundle exec rake secret`  
@@ -35,3 +39,8 @@ CentOS: `sudo service tomcat6 restart`
 Ubuntu: `sudo service apache2 restart`  
 CentOS: `sudo service httpd restart`
 1. Open a browser and navigate to the home page
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Create an Admin User](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Create-an-admin-user) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
