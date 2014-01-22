@@ -1,3 +1,7 @@
+# Notes
+The yml files store the confidential information needed to connect the hydradam code to the other elements of the system, including fedora, solr, and redis.
+
+# Steps
 1. You may review the sample .yml files for mysql, fedora, redis, and solr in the/opt/$HYDRA_NAME/config directory. If you choose to edit them directly, use only the spacebar to create indentation - tabs are not allowed in yml syntax and will trigger a "found token that cannot start any token while scanning for the next token" error.
 1. Create a production database.yml file that points to your mysql database:  
 ```bash
@@ -36,3 +40,8 @@ production:
   url: http://127.0.0.1:8080/hydradam/
 EOF
 ```
+
+# Verification/Validation Steps
+
+# Next Step
+Proceed to [Configure the Rails Application](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Configure-the-Rails-Application) or proceed to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
