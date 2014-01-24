@@ -23,18 +23,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]].
 1. Create an [[admin user|Installation:-Create-an-admin-user]].
 1. Set up [[resque pool|Installation:-Setup-resque-pool]].
-1. Test your installation:
-     1. Open a browser, navigate to the home page of your application, and log in
-     1. Click Upload (right side of screen)
-     1. Click Select files . .  .
-     1. In the popup window, select a file from your local drive and click OK
-     1. Click Start upload - once the file is uploaded, the Apply Metadata screen will be displayed.
-     1. Change the Title, if desired, select a Resource Type, enter a Keyword, enter a Creator, and select a license in the Rights section.
-     1. Scroll down and click Save - the resque workers will begin transcoding - if you've uploaded a large file, this may take some time
-     1. Use the dropdown in the upper right corner to move to your Dashboard
-     1. Select your object and confirm that your metadata is correct
-     1. Test the Download and Edit links
-     1. Celebrate! You have a working HydraDAM
+1. [https://github.com/curationexperts/hydradam/wiki/Installation:-Test-your-installation](Test) your installation.
 
 Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Solr-Admin]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
 
