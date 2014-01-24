@@ -4,7 +4,7 @@ The git repo contains the HydraDAM-specific code. The gems contain other people'
 # Steps
 1. Clone the git repo and change directories  
 `cd /opt`  
-`git clone git://github.com/curationexperts/bawstun.git ${HYDRA_NAME}`  
+`git clone git://github.com/curationexperts/hydradam.git ${HYDRA_NAME}`  
 `cd $HYDRA_NAME`
 1. Check ruby and rubygems  
 `ruby -v` should return 2.0.0  
