@@ -1,5 +1,5 @@
 # Notes
-Ruby is the language of hydradam. Rubygems gives you access to the gems (dependencies, aka other people's code) hydradam needs.
+Ruby is the language of HydraDAM. Rubygems gives you access to the gems (dependencies, aka other people's code) HydraDAM needs.
 
 # Steps
 Ruby:  
