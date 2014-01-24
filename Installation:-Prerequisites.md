@@ -14,7 +14,7 @@ To verify that all the prerequisites have been met prior to installation.
 1. Make sure your user has full sudo privileges (with or without password).   
 1. Check to be sure that your environment contains a $USER variable.  
 `echo $USER` should return your current user name.  
-1. Set a $HYDRA_NAME variable to be the name of this hydra head, hydradam.
+1. Set a $HYDRA_NAME variable to be the name of this hydra head, HydraDAM.
 `echo "HYDRA_NAME=hydradam" | sudo tee -a /etc/environment`  
 and load it into your shell environment  
 `source /etc/environment`  
