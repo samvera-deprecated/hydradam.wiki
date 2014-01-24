@@ -1,5 +1,5 @@
 # Notes
-The git repo contains the hydradam-specific code. The gems contain other people's code that we use in hydraDAM. We are standing on the shoulders of giants here.
+The git repo contains the HydraDAM-specific code. The gems contain other people's code that we use in HydraDAM. We are standing on the shoulders of giants here.
 
 # Steps
 1. Clone the git repo and change directories  
