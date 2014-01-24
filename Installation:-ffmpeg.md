@@ -1,9 +1,9 @@
 # Notes
-You must install ffmpeg largely from source - the package installation will not work with Hydradam. 
+You must install ffmpeg largely from source - the package installation will not work with HydraDAM. 
 ffmpeg transcodes video and audio files so you can have web-streaming versions of your uploaded content.
 
 # Steps
-## Hydradam-specific instructions for ffmpeg installation on Centos 6.5:  
+## HydraDAM-specific instructions for ffmpeg installation on Centos 6.5:  
 NOTE: *These instructions have been tested specifically for Centos 6.5 using version 28 of the FFMpeg install guide.*  
 
 1. Set up your library paths before compiling the libraries
@@ -24,7 +24,7 @@ https://trac.ffmpeg.org/wiki/CentosCompilationGuide?version=28
 ***
 
 ## [Previous version] HydraDAM-specific instructions for ffmpeg installation:  
-You must install ffmpeg largely from source - the package installation will not work with Hydradam. Installation for Hydradam differs slightly from the standard ffmpeg compilation guides, so **read through this page before beginning your compilation guide, and keep this page open as you work through the compilation sequence**.  Standard compilation guides (with thanks to the creators of ffmpeg for maintaining relatively up-to-date compilation guides!):  
+You must install ffmpeg largely from source - the package installation will not work with HydraDAM. Installation for HydraDAM differs slightly from the standard ffmpeg compilation guides, so **read through this page before beginning your compilation guide, and keep this page open as you work through the compilation sequence**.  Standard compilation guides (with thanks to the creators of ffmpeg for maintaining relatively up-to-date compilation guides!):  
 Ubuntu: https://ffmpeg.org/trac/ffmpeg/wiki/UbuntuCompilationGuide  
 CentOS: http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide [Alternate Centos Instructions][1]  
 1. Set up your library paths before compiling the libraries
