@@ -23,7 +23,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]].
 1. Create an [[admin user|Installation:-Create-an-admin-user]].
 1. Set up [[resque pool|Installation:-Setup-resque-pool]].
-1. [https://github.com/curationexperts/hydradam/wiki/Installation:-Test-your-installation](Test) your installation.
+1. [Test](https://github.com/curationexperts/hydradam/wiki/Installation:-Test-your-installation) your installation.
 
 Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Solr-Admin]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
 
