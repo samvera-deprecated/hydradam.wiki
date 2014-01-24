@@ -1,5 +1,5 @@
 # Notes
-Fedora stores the objects (video & audio files, documents, etc.) your users will upload to hydraDAM
+Fedora stores the objects (video & audio files, documents, etc.) your users will upload to HydraDAM
 
 # Steps
 You must have completed the installation of a sql database before you can install fedora.
