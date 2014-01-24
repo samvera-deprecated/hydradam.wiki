@@ -4,7 +4,7 @@ The Fedora database stores information about the content in Fedora. The database
 # Steps
 These instructions reflect the use of the MySQL database.
 
-1. Install MySQL-server version 5.6  
+1. Install MySQL Server Version 5.6  
 Ubuntu:	`sudo apt-get install mysql-server`  
 CentOS:
 ```shell
