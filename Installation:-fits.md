@@ -1,5 +1,5 @@
 # Notes
-Fits retrieves xml metadata from the files you upload to hydraDAM, which is a painless way to harvest pre-existing metadata like file type.
+Fits retrieves xml metadata from the files you upload to HydraDAM, which is a painless way to harvest pre-existing metadata like file type.
 
 # Steps
 1. Change to the install directory `mkdir -p /opt/install && cd /opt/install`  
