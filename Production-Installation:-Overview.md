@@ -44,4 +44,4 @@ Enhancements/Additions
 1. Enable/configure email for password resets
 1. Firewall to secure Solr and Fedora
 1. Add [[FTP functionality|Installation:-FTP-functionality]] Ftp allows you to upload files larger than the http transfer limit. Large video files generally must be uploaded via ftp.
-1. (CentOS) Incorporating [[SELinux|Installation:-Incorporating-SELinux]] SELinux offers filesystem security by enforcing rules on CentOS servers. In its default configuration, SELinux will interfere with hydradam. You'll need to configure it to allow the processes hydradam needs if you want to use it on your hydradam server.
+1. (CentOS) Incorporating [[SELinux|Installation:-Incorporating-SELinux]] SELinux offers filesystem security by enforcing rules on CentOS servers. In its default configuration, SELinux will interfere with HydraDAM. You'll need to configure it to allow the processes HydraDAM needs if you want to use it on your HydraDAM server.
