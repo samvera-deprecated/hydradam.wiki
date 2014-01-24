@@ -1,5 +1,5 @@
 # Notes
-If you leave SELinux running, it will interfere with the mysql customizations and with the web server. If you want to run SELinux on your hydraDAM server, wait until everything else is working and tested, then re-enable SELinux (see link below).
+If you leave SELinux running, it will interfere with the mysql customizations and with the web server. If you want to run SELinux on your HydraDAM server, wait until everything else is working and tested, then re-enable SELinux (see link below).
 
 We're not SELinux experts, so we've found it easiest to disable SELinux entirely during the installation process.  We've included notes at the end of the installation steps about re-enabling SELinux and setting appropriate configurations for HydraDAM.  
 
