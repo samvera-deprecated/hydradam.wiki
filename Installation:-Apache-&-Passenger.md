@@ -1,5 +1,5 @@
 # Notes
-Apache and Passenger work together to serve up the hydraDAM web pages. Apache is the generic web server; passenger (https://www.phusionpassenger.com/) manages the multiple processes hydraDAM (a ruby on rails app) generates.
+Apache and Passenger work together to serve up the HydraDAM web pages. Apache is the generic web server; passenger (https://www.phusionpassenger.com/) manages the multiple processes HydraDAM (a ruby on rails app) generates.
 
 # Steps
 1. The apache server should already be installed as part of the apache development package (one of the [[dependencies|Installation:-Dependencies]])
