@@ -1,5 +1,5 @@
 # Notes
-The production database stores user data and other information related to hydraDAM.
+The production database stores user data and other information related to HydraDAM.
 
 # Steps
 Create the mysql databases for your production server.
