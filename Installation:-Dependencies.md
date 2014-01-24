@@ -2,7 +2,7 @@
 These are required to build things from source.
 
 # Steps
-Install the following development tools & libraries for the Hydradam project using your package manager (apt-get or yum). 
+Install the following development tools & libraries for the HydraDAM project using your package manager (apt-get or yum). 
 
 Note: As of May 2013 the yaml libraries are not available via yum on CentOS; we've included alternate instructions below.
 
