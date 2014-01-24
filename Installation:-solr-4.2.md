@@ -1,5 +1,5 @@
 # Notes
-Solr indexes the content and metadata of your hydraDAM for quick and easy searching.
+Solr indexes the content and metadata of your HydraDAM for quick and easy searching.
 
 # Steps
 We recommend installing all the components of the project in /opt. These example instructions are all copy/paste.  If you want to name your project something other than 'hydradam' you'll need to make appropriate changes in steps #4 and #12. These instructions have been tested with solr 4.2 and may or may not work with later versions.
