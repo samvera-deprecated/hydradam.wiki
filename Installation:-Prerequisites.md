@@ -6,7 +6,7 @@ A Virtual Server (VM) or Machine with at least:
   1.   30-300G of disk space on a drive mounted at /opt, depending on the files you plan to ingest - low end for images/text, high end for audio/video
 
 # Software Requirements
-  1. [CentOS, Version 6.5 minimal install from any mirror](http://isoredirect.centos.org/centos/6/isos/x86_64/), Version 6.5 **OR** [ubuntu-12.04.3-server-amd64.iso](http://releases.ubuntu.com/precise/), Version 12.04 lts (Precise Pangolin)
+  1. CentOS, Version 6.5 minimal install from any mirror [CentOS-6.5-x86_64-minimal.iso](http://isoredirect.centos.org/centos/6/isos/x86_64/) **OR** Ubuntu, Version 12.04 Its (Precise Pangolin)[ubuntu-12.04.3-server-amd64.iso](http://releases.ubuntu.com/precise/).
   1. Native installation of Ruby
 
 # Steps
