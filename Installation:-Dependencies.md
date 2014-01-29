@@ -1,5 +1,5 @@
 # Notes
-These are required to build things from source.
+These libraries are required to build things from source.
 
 # Steps
 Install the following development tools & libraries for the HydraDAM project using your package manager (apt-get or yum). 
