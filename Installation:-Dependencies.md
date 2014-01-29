@@ -65,7 +65,10 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
 * libxml2-devel
 * libxslt-devel
 * libyaml-devel 
-`sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel`
+```shell
+sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
+sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
+```
 
 # Verification/Validation Steps
 
