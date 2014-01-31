@@ -48,7 +48,7 @@ CentOS:
 Note: libyaml and libyam-devel are not available through the Centos standard repos, add the epel repo using
 `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`
 
-* Install the Development Tools using sudo yum groupinstall. This installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages.
+* Install the Development Tools using `sudo yum groupinstall`. This installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages.  
 
   Copy & Paste:
   `sudo yum groupinstall "Development Tools"`
