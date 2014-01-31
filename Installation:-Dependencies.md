@@ -51,17 +51,20 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
 * Development Tools (use sudo yum groupinstall) (installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages)
 `sudo yum groupinstall "Development Tools"`
 
-[user.ip.address] rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
-...
-Transaction Summary
-==============================================================================================
-Install: 108 Package(s)
+[user.ip.address] rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm  
+...  
+Transaction Summary  
 
-Total download size: 104 M
-Installed size: 308 M
-Is this ok [y/N]: Y
-...
-Complete!
+***
+
+Install: 108 Package(s)  
+  
+Total download size: 104 M  
+Installed size: 308 M  
+Is this ok [y/N]: Y  
+...  
+Complete!  
+
 
 * screen
 * wget
@@ -82,24 +85,27 @@ Complete!
 sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
 sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
 ```
-[user.ip.address] sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
-> sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
-...
-Transaction Summary
-==============================================================================================
-Install: 77 Package(s)
+[user.ip.address] sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \ 
+sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel  
+...  
+Transaction Summary  
 
-Total download size: 38 M
-Installed size: 131 M
-Is this ok [y/N]: Y
-...
-Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6
-  Userid : EPEL (6) <epel@fedoraproject.org>
-  Package: epel-release-6.8.noarch (installed)
-  From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6
-Is this ok [y/N]: Y
-...
-Complete!
+***  
+
+Install: 77 Package(s)  
+
+Total download size: 38 M  
+Installed size: 131 M  
+Is this ok [y/N]: Y  
+...  
+Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
+  Userid : EPEL (6) <epel@fedoraproject.org>  
+  Package: epel-release-6.8.noarch (installed)  
+  From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
+Is this ok [y/N]: Y  
+...  
+Complete!  
+
 
 # Verification/Validation Steps
 
