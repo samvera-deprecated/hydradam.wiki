@@ -14,12 +14,14 @@ We recommend installing all the components of the project in /opt. These example
 1. Copy contrib subdirectory  `sudo cp -r ./solr-4.2.0/contrib /opt/solr/$HYDRA_NAME/lib`
 1. Copy sample collection1 dir to production  `sudo cp -r ./solr-4.2.0/example/solr/collection1 /opt/solr/$HYDRA_NAME/collection1`
 1. Copy the English stopwords up a level  `sudo cp /opt/solr/$HYDRA_NAME/collection1/conf/lang/stopwords_en.txt /opt/solr/$HYDRA_NAME/collection1/conf/`
-1. Create the project xml file at `/opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml` with the contents shown below 
+1. Create the project xml file at `/opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml`  
 ```
+cat > /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml <<EOF
 <?xml version="1.0" encoding="utf-8"?>  
 <Context docBase="/opt/solr/hydradam/solr-4.2.0.war" debug="0" crossContext="true">  
     <Environment name="solr/home" type="java.lang.String" value="/opt/solr/hydradam" override="true"/>  
 </Context>
+EOF
 ```
 1. Give the tomcat user ownership of /opt/solr  
 Ubuntu: `sudo chown -R tomcat7:tomcat7 /opt/solr`  
