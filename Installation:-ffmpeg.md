@@ -12,7 +12,7 @@ export LD_LIBRARY_PATH=/usr/local/lib/
 echo $LD_LIBRARY_PATH | sudo tee /etc/ld.so.conf.d/custom-libs.conf
 sudo ldconfig
 ```
-1. Follow the steps on the Centos installation guide exactly  
+1. Follow the steps in 'Compilation and Installation' section of the Centos installation guide exactly  
 https://trac.ffmpeg.org/wiki/CentosCompilationGuide?version=28
 1. Confirm that you have installed ffmpeg correctly.  
     1.  Copying an mpeg or mp4 video onto the system.
