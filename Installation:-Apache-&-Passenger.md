@@ -23,8 +23,28 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
    1. Begin the command to create the file  
       `sudo tee -a /etc/httpd/conf.d/$PROJECT_NAME.conf <<EOF`
       the computer is waiting for more input and will respond with the prompt `>`
-   1. Copy the text that begins `<VirtualHost *:80>` from the passenger output, suitably edited to reflect your server’s FQDN and the public directory of your hydra - /opt/hydradam/public if you’ve followed these directions throughout  
-   1. Finish this
+   1. Copy these two lines to begin your configuration file:
+   ```
+   <VirtualHost *:80>  
+   ServerName www.yourhost.com  
+   ``` 
+   and change `www.yourhost.com` to be your server's name, for example, `www.dcehydradam.com` or `hydradam.publictvstation.org`, then hit enter. You will see the `>` prompt again.
+   1. Add the rest of the configuration information:
+   ```
+   # !!! Be sure to point DocumentRoot to 'public'!
+   DocumentRoot /opt/hydradam/public
+   XSendFile on
+   XSendFilePath /opt/xsendfile
+    <Directory /opt/hydradam/public >
+        # This relaxes Apache security settings.
+        AllowOverride all
+        # MultiViews must be turned off.
+       Options -MultiViews
+    </Directory>
+   </VirtualHost>
+   EOF
+   ```
+   and hit enter. Your file should look like the [[sample $HYDRA_NAME.conf file|Sample-$HYDRA_NAME.conf]] 
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
 `git clone https://github.com/nmaier/mod_xsendfile.git`  
@@ -33,7 +53,7 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
 1. Configure mod_xsendfile by editing /etc/httpd/conf.d/$HYDRA_NAME.conf and adding these two lines:  
 `XSendFile on`  
 `XSendFilePath /opt/xsendfile`  
-between the DocumentRoot line and the start of the <Directory> section  - see  the [[sample $HYDRA_NAME.conf file|Sample-$HYDRA_NAME.conf]] and/or the [xsendfile docs](https://tn123.org/mod_xsendfile/) for more info
+for more information, see the [xsendfile docs](https://tn123.org/mod_xsendfile/)
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
 
 # Verification/Validation Steps
