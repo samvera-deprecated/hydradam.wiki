@@ -28,7 +28,7 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
    <VirtualHost *:80>  
    ServerName www.yourhost.com  
    ``` 
-   and change `www.yourhost.com` to be your server's name, for example, `www.dcehydradam.com` or `hydradam.publictvstation.org`, then hit enter. You will see the `>` prompt again.
+   and change `www.yourhost.com` to be your server's name, for example, `www.dcehydradam.com` or `hydradam.publictvstation.org`, then hit enter. You will see the `>` prompt again
    1. Add the rest of the configuration information:
    ```
    # !!! Be sure to point DocumentRoot to 'public'!
@@ -43,16 +43,13 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
     </Directory>
    </VirtualHost>
    ```
-   and hit enter. You will see the `>` prompt again.
+   and hit enter. You will see the `>` prompt again
    1. Add `EOF` on its own line and hit enter to create the file. For reference, see the [[sample $HYDRA_NAME.conf file|Sample-$HYDRA_NAME.conf]] 
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
 `git clone https://github.com/nmaier/mod_xsendfile.git`  
 `cd mod_xsendfile`  
 `sudo apxs -cia mod_xsendfile.c`  
-1. Configure mod_xsendfile by editing /etc/httpd/conf.d/$HYDRA_NAME.conf and adding these two lines:  
-`XSendFile on`  
-`XSendFilePath /opt/xsendfile`  
 for more information, see the [xsendfile docs](https://tn123.org/mod_xsendfile/)
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
 
