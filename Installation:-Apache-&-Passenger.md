@@ -42,9 +42,9 @@ NOTE: if you see a "command not found" error, find the passenger gem and include
        Options -MultiViews
     </Directory>
    </VirtualHost>
-   EOF
    ```
-   and hit enter. Your file should look like the [[sample $HYDRA_NAME.conf file|Sample-$HYDRA_NAME.conf]] 
+   and hit enter. You will see the `>` prompt again.
+   1. Add `EOF` on its own line and hit enter to create the file. For reference, see the [[sample $HYDRA_NAME.conf file|Sample-$HYDRA_NAME.conf]] 
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
 `git clone https://github.com/nmaier/mod_xsendfile.git`  
