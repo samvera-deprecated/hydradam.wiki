@@ -6,7 +6,7 @@ We're not SELinux experts, so we've found it easiest to disable SELinux entirely
 # Steps
 1. Check the current state of SELinux: `sudo getenforce`
 1. If the response is "enforcing," turn SELinux off: `sudo setenforce 0`
-1. Change the SELinux configuration file so that SELinux will remain off if you reboot:  
+1. Change the SELinux configuration file so that SELinux won't turn back on if you reboot:  
 `sudo sed 's/SELINUX=enforcing/SELINUX=disabled/' -i /etc/sysconfig/selinux`
 
 Your /etc/sysconfig/selinux file should look like this:
