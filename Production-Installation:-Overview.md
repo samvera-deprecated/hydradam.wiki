@@ -6,8 +6,8 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
 1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries).
 1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]].
-1. Install [[ruby 2.0 and rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]].
-1. Install [[java 7|Installation:-Java-7]].
+1. Install [[Ruby 2.0 and Rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]].
+1. Install [[Java 7|Installation:-Java-7]].
 1. Install [[Tomcat|Installation:-Tomcat]]. 
 1. Install a [[sql db for Fedora|Installation:-sql-db-for-Fedora]].
 1. Install [[Fedora|Installation:-Fedora]].
