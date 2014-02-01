@@ -10,11 +10,21 @@ CentOS: you installed passenger as root when you [cloned the git repo & installe
 1. Install passenger’s apache module  
 `passenger-install-apache2-module`  
 NOTE: if you see a "command not found" error, find the passenger gem and include the path in your command `/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module` - the passenger version and/or other parts of this path may be different on your system
-1. Follow the installer prompts - you'll need the final output for the next step
-1. When the installer is done, configure passenger
-   1. create /etc/httpd/conf.d/passenger.conf with the text that begins “LoadModule”. 
-   1. add a line at the end of /etc/httpd/conf.d/passenger.conf configuring the PassengerTempDir - see the [[sample passenger.conf file|Sample-passenger.conf]]
-   1. create /etc/httpd/conf.d/projectname.conf with the content that begins `<VirtualHost *:80>`, suitably edited to reflect your server’s FQDN and the public directory of your hydra - /opt/hydradam/public if you’ve followed these directions throughout  
+1. Follow the installer prompts - you'll need two sections of the final output for the next two steps
+1. When the installer is done, create the passenger configuration file
+   1. Begin the command to create the passenger.conf file  
+      `sudo tee -a /etc/httpd/conf.d/passenger.conf <<EOF`
+      the computer is waiting for more input and will respond with the prompt `>`
+   1. Copy the text that begins "LoadModule" from the passenger output and paste it in at the prompt. 
+   1. Add a line to configure the PassengerTempDir
+      `PassengerTempDir /opt/passenger_temp`
+   1. Add `EOF` on its own line and hit enter to create the file. For reference, see the [[sample passenger.conf file|Sample-passenger.conf]]
+1. Create the project configuration file
+   1. Begin the command to create the file  
+      `sudo tee -a /etc/httpd/conf.d/$PROJECT_NAME.conf <<EOF`
+      the computer is waiting for more input and will respond with the prompt `>`
+   1. Copy the text that begins `<VirtualHost *:80>` from the passenger output, suitably edited to reflect your server’s FQDN and the public directory of your hydra - /opt/hydradam/public if you’ve followed these directions throughout  
+   1. Finish this
 1. Install mod_xsendfile for apache
 `cd /opt/install`  
 `git clone https://github.com/nmaier/mod_xsendfile.git`  
