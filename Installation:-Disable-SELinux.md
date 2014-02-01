@@ -4,9 +4,12 @@ If you leave SELinux running, it will interfere with the mysql customizations an
 We're not SELinux experts, so we've found it easiest to disable SELinux entirely during the installation process.  We've included notes at the end of the installation steps about re-enabling SELinux and setting appropriate configurations for HydraDAM.  
 
 # Steps
-For the purposes of these instructions, we assume that you have edited your SELinux configuration file as follows:
+1. Check the current state of SELinux: `sudo getenforce`
+1. If the response is "enforcing," turn SELinux off: `sudo setenforce 0`
+1. Change the SELinux configuration file so that SELinux will remain off if you reboot:  
+`sudo sed 's/SELINUX=enforcing/SELINUX=disabled/' -i /etc/sysconfig/selinux`
 
-*/etc/sysconfig/selinux*
+Your /etc/sysconfig/selinux file should look like this:
 ```text
 # This file controls the state of SELinux on the system.
 # SELINUX= can take one of these three values:
@@ -18,13 +21,6 @@ SELINUX=disabled
 #       targeted - Only targeted network daemons are protected.
 #       strict - Full SELinux protection.
 SELINUXTYPE=targeted
-```
-
-I.E. make sure that you have `SELINUX=disabled`
-
-Reboot your system to ensure the change takes effect.  
-```shell
-sudo shutdown -r 0
 ```
 
 # Verification/Validation Steps
