@@ -11,7 +11,7 @@ Configure the Rails Application to make sure all the parts of the system are wor
 1. Enable a different secret token for devise (user authentication):
    1. Generate a second string for a different secret token with
 `cd /opt/$HYDRA_NAME && bundle exec rake secret`  
-   1. Copy /opt/$HYDRA_NAME/config/initalizers/devise.rb.sample to /opt/$HYDRA_NAME/config/initializers/devise.rb and replace the sample string with the string you just generated.  
+   1. Copy /opt/$HYDRA_NAME/config/initializers/devise.rb.sample to /opt/$HYDRA_NAME/config/initializers/devise.rb and replace the sample string with the string you just generated.  
 1. Symlink the solrconfig.xml and schema.xml files from the application into solr:
 `sudo ln -sf /opt/$HYDRA_NAME/solr_conf/conf/schema.xml /opt/solr/$HYDRA_NAME/collection1/conf/schema.xml`
 `sudo ln -sf /opt/$HYDRA_NAME/solr_conf/conf/solrconfig.xml /opt/solr/$HYDRA_NAME/collection1/conf/solrconfig.xml`
