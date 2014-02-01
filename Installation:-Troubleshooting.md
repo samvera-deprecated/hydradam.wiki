@@ -2,6 +2,8 @@
 **Solution:** Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.  
 **Error:** Instead of the hydradam home page you see an error page saying "found token that cannot start any token while scanning for the next token"  
 **Solution:** Check your yml files - you have a tab or another illegal character in one of your yml files. Use only the spacebar to create indentation in your yml files - tabs are not allowed in yml syntax.  
+**Error:** Fedora installation fails with a message "ERROR: Installation failed: (localhost): Name or service not known"  
+**Solution:** Something is wrong with your hostname. On one centos image the /etc/hosts file had an extra tab between "127.0.0.1" and "localhost.localdomain localhost", which caused this error.
 **Error:** Wrong ruby or rubygems version.  
 **Solution:** May be an issue with gem -v vs. sudo gem -v in centos. Document this.
 The most reliable way to install rubygems is to start with your package manager, but you need to complete some extra steps to get the current/correct version.  
