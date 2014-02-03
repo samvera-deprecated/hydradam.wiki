@@ -30,4 +30,4 @@ root  1479 ... 0:19 resque-1.25.1: Waiting for audio,audit,batch_update,characte
 ```
 
 # Next Step
-Proceed to [[Validate your Installation|Installation:-Validate-your-installation]] or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page
+Proceed to [[Validate your Installation|Installation:-Validate-your-installation]] or return to the [[Overview|Production-Installation:-Overview]] page.
