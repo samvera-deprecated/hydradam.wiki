@@ -8,7 +8,7 @@ Fits retrieves xml metadata from the files you upload to HydraDAM, which is a pa
 `unzip fits-0.6.2.zip`  
 `sudo chmod +x fits-0.6.2/fits.sh`  
 `sudo cp -r fits-0.6.2/* /usr/local/bin/`
-1. Simlink fits to fit.sh  
+1. Simlink fits to fits.sh  
 `sudo ln -s /usr/local/bin/fits.sh /usr/local/bin/fits`  
 1. Confirm fits. Typing `fits` should return “Invalid CLI options” and the fits usage notes. You can test your fits installation on the test.jpg you created when you tested ffmpeg: `fits –i test.jpg` should return a bunch of xml about your screenshot. 
 1. Troubleshoot fits as necessary. If you get “command not found”, try `echo $PATH` – if /usr/local/bin is not included, add it to the relevant user’s bash_profile. 
