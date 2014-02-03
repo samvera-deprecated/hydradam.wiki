@@ -5,17 +5,17 @@ Here are some common operations tasks:
 1. To stop/start/restart fedora, stop/start/restart tomcat (sudo service tomcat7/tomcat6 restart)
 1. To stop/start/restart the web application, you have two options:
      1. restart just passenger: `touch /opt/$HYDRA_NAME/tmp/restart.txt`
-     1. restart apache (sudo service apache2/httpd restart)
+     1. restart apache (sudo service apache2/httpd restart)  
 # Deploying new code:
 1. Change to the root directory `cd /opt/$HYDRA_NAME`
 1. Pull the fresh code from github `git pull`
 1. Install/update the gems `bundle --deployment`
 1. Migrate the database `RAILS_ENV=production bundle exec rake db:migrate`
-1. Restart passenger `touch /opt/$HYDRA_NAME/tmp/restart.txt`
+1. Restart passenger `touch /opt/$HYDRA_NAME/tmp/restart.txt`  
 # Finding an object in the file system:
 1. Check your /opt/$HYDRA_NAME/config/application.rb - the config.storage_manager settings determines where/how hydraDAM is saving your files. If it is set to 'NullStorageManager', you are using the local filesystem.
 1. View the object in a web browser using hydraDAM - the last section of the show page URL is the object's PID.
-1. The object will be stored in /opt/storage/##/##/##/#/filename.ext where the #s are the numbers and letters of the object's PID.
+1. The object will be stored in /opt/storage/##/##/##/#/filename.ext where the #s are the numbers and letters of the object's PID.  
 # Deleting an object from fedora and solr:
 1. View the object in a web browser using hydraDAM - the last section of the show page URL is the object's PID.
 1. Open a shell session (ssh or directly on the server)
