@@ -48,25 +48,21 @@ CentOS:
 Note: libyaml and libyam-devel are not available through the Centos standard repos, add the epel repo using
 `su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`
 
-* Install the Development Tools using `sudo yum groupinstall`. This installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages.  
+* Install the Development Tools using `sudo yum groupinstall`. This installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages. To this:  
 
-  1. Copy & Paste:  
-     `sudo yum groupinstall "Development Tools"`
-
-  1. The system will ask "Is this ok [y/N]:", type Y.
+  1. Copy & paste `sudo yum groupinstall "Development Tools"`
+  1. Type `Y` when asked "Is this ok [y/N]".  
 
      The final output should look like this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
-     ```shell
-     [user.ip.address] rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm  
-     ...  
-     Transaction Summary  
-     =============================================================================
-     Install: 108 Package(s)  
-     Total download size: 104 M  
-     Installed size: 308 M  
-     Is this ok [y/N]: Y  
-     ...  
-     Complete!
+        [user.ip.address] rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm  
+        ...  
+        Transaction Summary  
+        Install: 108 Package(s)  
+        Total download size: 104 M  
+        Installed size: 308 M  
+        Is this ok [y/N]: Y  
+        ...  
+        Complete!
 
 
 * screen
@@ -84,31 +80,30 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
 * libxml2-devel
 * libxslt-devel
 * libyaml-devel 
+
+1. Copy & paste
 ```shell
 sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
 sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
-```
-[user.ip.address] sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \ 
-sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel  
-...  
-Transaction Summary  
-
-***  
-
-Install: 77 Package(s)  
-
-Total download size: 38 M  
-Installed size: 131 M  
-Is this ok [y/N]: Y  
-...  
-Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
-  Userid : EPEL (6) <epel@fedoraproject.org>  
-  Package: epel-release-6.8.noarch (installed)  
-  From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
-Is this ok [y/N]: Y  
-...  
-Complete!  
-
+```  
+     
+The final output should look like this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
+        [user.ip.address] sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \  
+        sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel  
+        ...  
+        Transaction Summary  
+        Install: 77 Package(s)  
+        Total download size: 38 M  
+        Installed size: 131 M  
+        Is this ok [y/N]: Y  
+        ...  
+        Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
+        Userid : EPEL (6) <epel@fedoraproject.org>  
+        Package: epel-release-6.8.noarch (installed)  
+        From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
+        Is this ok [y/N]: Y  
+        ...  
+        Complete!  
 
 # Verification/Validation Steps
 
