@@ -5,8 +5,8 @@ Resque-pool starts and manages a pool of resque workers that handle jobs like tr
 To set resque-pool as a service:  
 
 1. Copy the pool_q script  
-Ubuntu: `cp /opt/hydradam/script/pool_q /etc/init.d/`  
-CentOS: `cp /opt/hydradam/script/pool_q /etc/rc.d/init.d/`  
+Ubuntu: `sudo cp /opt/hydradam/script/pool_q /etc/init.d/`  
+CentOS: `sudo cp /opt/hydradam/script/pool_q /etc/rc.d/init.d/`  
 1. Set ownership on the script  
 Ubuntu: `sudo chown root:root /etc/rc.d/init.d/pool_q`  
 CentOS: `sudo chown root:root /etc/init.d/pool_q`  
