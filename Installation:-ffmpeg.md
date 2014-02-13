@@ -13,7 +13,7 @@ sudo ldconfig
     ```
 1. Follow the steps in 'Compilation and Installation' section of the installation guide for your OS exactly  
 CentOS: https://trac.ffmpeg.org/wiki/CentosCompilationGuide?version=28  
-Ubuntu:  
+Ubuntu: https://trac.ffmpeg.org/wiki/UbuntuCompilationGuide?version=90  
 1. Confirm that you have installed ffmpeg correctly.  
     1.  Copying an mpeg or mp4 video onto the system.
     1.  Use ffmpeg to render a screenshot from your video into a jpeg file.  Substitue the actual name of your file for 'videofile.name' in the line below.  The resulting jpeg image will be stored in the file named 'test.jpb'.  
