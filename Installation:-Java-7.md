@@ -30,7 +30,7 @@ If the wrong version of Java is installed, use the instructions above to install
    `sudo update-alternatives --config java`. You will see all available version of Java. Select Java 7.  
 
 # Validation/Verification Steps
-At a terminal prompt, typing `java -version` will return _java version 1.7.x_.
+At a terminal prompt, typing `java -version` should return _java version 1.7.x_.
 
 # Next Step
 Proceed to [Install Tomcat](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Tomcat) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
