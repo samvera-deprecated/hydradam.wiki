@@ -41,8 +41,8 @@ production:
 EOF
 ```
 
-# Verification/Validation Steps
-1. `ls -la /opt/$HYDRA_NAME/config` should show (among other files) database.yml, fedora.yml, redis.yml, and solr.yml
+# Verification Steps
+1. `ls -la /opt/$HYDRA_NAME/config` should show (among other files) database.yml, fedora.yml, redis.yml, and solr.yml. To view the contents of each file, use `less filename.yml` (then type q to get out of less).
 
 # Next Step
 Proceed to [Configure the Rails Application](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Configure-the-Rails-Application) or proceed to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
