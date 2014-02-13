@@ -29,7 +29,7 @@ If the wrong version of Java is installed, use the instructions above to install
 1. Copy and Paste:  
    `sudo update-alternatives --config java`. You will see all available version of Java. Select Java 7.  
 
-# Validation/Verification Steps
+# Verification Steps
 At a terminal prompt, typing `java -version` should return _java version 1.7.x_.
 
 # Next Step
