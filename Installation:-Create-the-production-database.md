@@ -17,7 +17,8 @@ _Query OK, 0 rows affected (0.00 sec)_
 mysql> `exit`  
 _Bye_
 
-# Verification/Validation Steps
+# Verification Steps
+The complete functionality of this step cannot be tested until you have completed steps 13 through 19. If you run into issues, please consult the Troubleshooting guide.
 
 # Next Step
 Proceed to [Create and Configure the YML Files](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Create-and-configure-the-yml-files) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
