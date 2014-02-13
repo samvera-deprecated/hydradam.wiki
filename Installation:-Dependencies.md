@@ -105,7 +105,8 @@ The final output should look like this (with the ... indicating system generated
         ...  
         Complete!  
 
-# Verification/Validation Steps
+# Verification
+Your install command (apt-get or yum) should complete successfully with no errors in the output. Do not move on until this command is error-free. These commands and libraries are not specific to hydraDAM - if you do see errors, Google is your friend.
 
 # Next Step
 Proceed to [Disable SELinux](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Disable-SELinux) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
