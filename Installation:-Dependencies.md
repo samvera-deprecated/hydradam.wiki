@@ -58,4 +58,6 @@ The final output should look similar to this (with the ... indicating system gen
 Your install command (apt-get or yum) should complete successfully with no errors in the output. Do not move on until this command is error-free. These commands and libraries are not specific to hydraDAM - if you do see errors, Google is your friend.
 
 # Next Step
-Proceed to [Disable SELinux](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Disable-SELinux) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation%3A-Overview) page.
+CentOS: Proceed to [[Disable SELinux|Installation:-(CentOS-Only)-Disable-SELinux]]  
+Ubuntu: Skip SELinux and proceed directly to [[Ruby 2.0 and Rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]]  
+or return to the [[Overview|Production-Installation%3A-Overview]] page.
