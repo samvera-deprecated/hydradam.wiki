@@ -5,7 +5,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 # Steps
 1. Set up [[prerequisites|Installation:-Prerequisites]] for these instructions.
 1. Install [[dependencies|Installation:-Dependencies]] (development tools & libraries).
-1. (CentOS) [[Disable SELinux|Installation:-Disable-SELinux]].
+1. (CentOS Only) [[Disable SELinux|Installation:-(CentOS-Only)-Disable-SELinux]].
 1. Install [[Ruby 2.0 and Rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]].
 1. Install [[Java 7|Installation:-Java-7]].
 1. Install [[Tomcat|Installation:-Tomcat]]. 
