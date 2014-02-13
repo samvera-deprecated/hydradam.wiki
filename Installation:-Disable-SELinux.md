@@ -23,7 +23,7 @@ SELINUX=disabled
 SELINUXTYPE=targeted
 ```
 
-# Verification/Validation Steps
+# Verification Steps
 You can check the status of SELinux using the following command:  
 ```
 sudo sestatus
