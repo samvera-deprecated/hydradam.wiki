@@ -38,9 +38,9 @@ CentOS: `sudo service tomcat6 restart`
 1. Restart apache  
 Ubuntu: `sudo service apache2 restart`  
 CentOS: `sudo service httpd restart`
-1. Open a browser and navigate to the home page
 
 # Verification/Validation Steps
+1. Open a browser and navigate to the home page of your application
 
 # Next Step
 Proceed to [Create an Admin User](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Create-an-admin-user) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
