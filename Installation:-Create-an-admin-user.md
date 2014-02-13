@@ -11,9 +11,9 @@ You'll need an admin user to review the resque queues and to administer other us
 1. Make your user an admin: `u.admin=true`
 1. Save your user profile: `u.save`
 1. Exit the rails console: `exit` - you will return to the regular bash prompt
-1. You can now administer the site at _http://yourwebsite/admin/dashboard_ and view the resque stats at _http://yourwebsite/admin/queues_
 
 # Verification/Validation Steps
+1. Open a web browser and navigate to _http://yourwebsite/admin/dashboard_ and/or to _http://yourwebsite/admin/queues_. You should see the administrative portals for users and for resque workers.
 
 # Next Step
 Proceed to [Set up Resque Pool](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Setup-resque-pool) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
