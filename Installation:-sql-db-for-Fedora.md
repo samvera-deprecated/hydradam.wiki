@@ -47,7 +47,7 @@ _Query OK, 0 rows affected (0.00 sec)_
 mysql> `exit`  
 _Bye_
 
-# Validation/Verification Steps
+# Verification Steps
 1. Log in to MySQL:  
 `mysql -u root -p` 
 1. Show the character sets:  
