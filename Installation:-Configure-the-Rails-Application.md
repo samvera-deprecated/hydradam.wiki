@@ -39,8 +39,8 @@ CentOS: `sudo service tomcat6 restart`
 Ubuntu: `sudo service apache2 restart`  
 CentOS: `sudo service httpd restart`
 
-# Verification/Validation Steps
-1. Open a browser and navigate to the home page of your application
+# Verification Steps
+1. Open a browser and navigate to the home page of your application. You should see the default hydraDAM home page.
 
 # Next Step
 Proceed to [Create an Admin User](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Create-an-admin-user) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
