@@ -54,7 +54,7 @@ for more information, see the [xsendfile docs](https://tn123.org/mod_xsendfile/)
 1. Create the PassengerTempDir and XSendFile directories referred to in your passenger config `mkdir /opt/passenger_temp /opt/xsendfile`
 
 # Verification Steps
-The complete functionality of this step cannot be tested until you have completed steps 13 through 19. If you run into issues, please consult the Troubleshooting guide.
+The complete functionality of this step cannot be tested until you have also completed steps 15, 16, and 17. If you run into issues, please consult the Troubleshooting guide.
 
 # Next Step
 Proceed to [Create the Production SQL Database](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Create-the-production-database) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
