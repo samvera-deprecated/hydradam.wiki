@@ -28,7 +28,7 @@ sudo chown $USER:$USER /opt
 mkdir -p /opt/install
 ```
 
-# Verification/Validation Steps
+# Verification Steps
 `echo $USER` should return your current user name  
 `echo $HYDRA_NAME` should return "hydradam"  
 `echo $RAILS_ENV` should return "production"
