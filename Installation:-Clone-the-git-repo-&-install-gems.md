@@ -30,6 +30,8 @@ Overwrite the executable? [yN]  y```
 This may take a while, but you should see the message "Your bundle is complete" at the end.
 
 # Verification/Validation Steps
+1. Stay in your project home directory (/opt/$HYDRA_NAME) and type `bundle exec rails console production`. You will see an interactive ruby (irb) prompt. 
+1. Type ???? and you will see ???
 
 # Next Step
 Proceed to [Install and Configure Apache & Passenger](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Apache-%26-Passenger) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
