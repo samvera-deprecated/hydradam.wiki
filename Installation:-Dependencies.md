@@ -1,40 +1,10 @@
 # Notes
-These libraries are required to build things from source.
+These libraries provide the tools you need to download, compile, and configure packages required by HydraDAM.
 
 # Steps
-Install the following development tools & libraries for the HydraDAM project using your package manager (apt-get or yum). 
-
-Note: As of May 2013 the yaml libraries are not available via yum on CentOS; we've included alternate instructions below.
+1. Install the following development tools & libraries for the HydraDAM project using your package manager (apt-get or yum). 
 
 Ubuntu:
-* build-essential 
-* git
-* git-core
-* curl
-* openssl
-* libreadline6
-* libreadline6-dev 
-* zlib1g 
-* zlib1g-dev 
-* libssl-dev 
-* libyaml-dev 
-* libsqlite3-dev 
-* sqlite3 
-* libxml2-dev 
-* libxslt-dev 
-* autoconf 
-* libc6-dev 
-* ncurses-dev 
-* automake 
-* libtool 
-* bison 
-* subversion 
-* pkg-config 
-* libmagickwand-dev 
-* imagemagick 
-* libcurl4-openssl-dev 
-* apache2-prefork-dev
-* libxvidcore-dev
 
 ```shell
 sudo apt-get install build-essential git git-core curl openssl libreadline6 libreadline6-dev zlib1g \
@@ -45,16 +15,15 @@ libcurl4-openssl-dev apache2-prefork-dev libxvidcore-dev
 
 CentOS:
 
-Note: libyaml and libyam-devel are not available through the Centos standard repos, add the epel repo using
-`su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`
+1. To install libyaml and libyaml-devel, which are not available through the Centos standard repos, add the epel repo using  
+`su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`  
 
-* Install the Development Tools using `sudo yum groupinstall`. This installs zlib-devel, apr-devel, apr-util-devel, & git, among other packages. To this:  
+1. Install the CentOS Development Tools package, which includes zlib-devel, apr-devel, git, etc.):  
 
-  1. Copy & paste `sudo yum groupinstall "Development Tools"`
+  1. At your terminal prompt, enter `sudo yum groupinstall "Development Tools"`
   1. Type `Y` when asked *"Is this ok [y/N]"*.  
 
-     The final output should look like this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
-        [user.ip.address] rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm  
+     The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
         ...  
         Transaction Summary  
         Install: 108 Package(s)  
@@ -63,33 +32,13 @@ Note: libyaml and libyam-devel are not available through the Centos standard rep
         Is this ok [y/N]: Y  
         ...  
         Complete!
-
-
-* screen
-* wget
-* curl-devel
-* httpd-devel
-* openssl-devel
-* readline-devel
-* ruby-devel
-* sqlite-devel
-* mysql-devel
-* tcl
-* ImageMagick-devel
-* nasm
-* libxml2-devel
-* libxslt-devel
-* libyaml-devel 
-
-1. Copy & paste
+1. Install the remaining tools and libraries with:
 ```shell
 sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
 sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
 ```  
      
-The final output should look like this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
-        [user.ip.address] sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \  
-        sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel  
+The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):
         ...  
         Transaction Summary  
         Install: 77 Package(s)  
