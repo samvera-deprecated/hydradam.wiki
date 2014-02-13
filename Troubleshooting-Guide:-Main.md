@@ -1,3 +1,5 @@
+Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Administering-Solr]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
+
 **Error** When configuring ffmpeg  
 `ERROR: libx264 not found`  
 **Solution**
