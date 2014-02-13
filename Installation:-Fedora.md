@@ -47,10 +47,10 @@ The installer prompts you to answer questions. The answers you should give are s
 1. Restart tomcat  
 (Ubuntu) `sudo service tomcat7 restart`  
 (CentOS) `sudo service tomcat6 restart`  
-and give fedora a good minute or two to get started before you . . . 
-1. Check fedora. Navigate to http://localhost:8080/fedora or type `curl localhost:8080/fedora/describe` - you should see the html for the default fedora page
+and give fedora a good minute or two to get started before you validate . . . 
 
-# Verification/Validation Steps
+# Verification Steps
+1. Check fedora. Navigate to http://localhost:8080/fedora or type `curl localhost:8080/fedora/describe` - you should see the html for the default fedora page
 
 # Next Step
 Proceed to [Install solr 4.2](https://github.com/curationexperts/hydradam/wiki/Installation%3A-solr-4.2) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
