@@ -25,8 +25,6 @@ sudo sed 's/^\(loglevel\ \)verbose.*$/\1notice/' -i /etc/redis/6379.conf
 sudo sed 's#^\(dir\ \).*$#\1/var/redis/6379#' -i /etc/redis/6379.conf
 ```
 1. Start redis `sudo service redis_6379 start`
-1. Confirm functionality and clear the decks for action:  
-Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should see _OK_.
 1. (CentOS only) Add redis to chkconfig so it starts automatically on start/reboot:
     1. Edit /etc/rc.d/init.d/redis_6379. Immediately after the initial comments, add  
     ```text
@@ -40,7 +38,8 @@ Do not uncomment these lines.
     1. Save the file  
     1. Add redis to chkconfig with `sudo chkconfig --add redis_6379`.
 
-# Validation/Verification Steps
+# Verification Steps
+1. Type `redis-cli ping` you should see _PONG_; type `redis-cli save` you should see _OK_.
 
 # Next Step
 Proceed to [Install ffmpeg](https://github.com/curationexperts/hydradam/wiki/Installation%3A-ffmpeg) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
