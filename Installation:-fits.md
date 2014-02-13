@@ -11,7 +11,7 @@ Fits retrieves xml metadata from the files you upload to HydraDAM, which is a pa
 1. Simlink fits to fits.sh  
 `sudo ln -s /usr/local/bin/fits.sh /usr/local/bin/fits`  
 
-# Verification/Validation Steps
+# Verification Steps
 1. Confirm fits. Typing `fits` should return “Invalid CLI options” and the fits usage notes. You can test your fits installation on the test.jpg you created when you tested ffmpeg: `fits –i test.jpg` should return a bunch of xml about your screenshot. 
 
 # Next Step
