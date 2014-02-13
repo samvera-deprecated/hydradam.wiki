@@ -33,7 +33,7 @@ CentOS: `sudo ln -s /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml /etc/tomcat6/Catalina/
 Ubuntu: `sudo service tomcat7 restart`  
 CentOS: `sudo service tomcat6 restart`  
 
-# Validation/Verification Steps
+# Verification Steps
 1. Check the solr admin page `curl localhost:8080/$HYDRA_NAME/` - you should see html of the solr home page.
 
 # Next Step
