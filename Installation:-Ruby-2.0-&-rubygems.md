@@ -27,7 +27,7 @@ After installing ruby, you should both ruby and rubygems installed. Check this b
 
 If you get an error message or a version older than 2.x, go to the Troubleshooting Guide.
 
-# Validation/Verification Steps
+# Verification Steps
 1. Test your ruby and rubygems versions again:  
    1. `which ruby`  
       The system should return something similar to _/usr/local/bin/ruby_  
