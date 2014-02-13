@@ -1,3 +1,11 @@
+**Error** When configuring ffmpeg  
+`ERROR: libx264 not found`  
+**Solution**
+
+1. Double-check that you ran the x264 section with the following configure line `./configure --enable-static --disable-opencl`  
+1. Try running `cd ~/ffmpeg-sources/x264 | sudo ldconfig`  
+1. Try re-running the x264 section with the following configure line `./configure --enable-static --prefix=/usr`  
+
 **Error:** Instead of the hydradam home page you see the default apache welcome page when you open a browser.  
 **Solution:** Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.  
 **Error:** Instead of the hydradam home page you see an error page saying "found token that cannot start any token while scanning for the next token"  
