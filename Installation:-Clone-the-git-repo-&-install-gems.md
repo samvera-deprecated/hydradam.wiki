@@ -29,7 +29,7 @@ Overwrite the executable? [yN]  y```
 `bundle --deployment`  
 This may take a while, but you should see the message "Your bundle is complete" at the end.
 
-# Verification/Validation Steps
+# Verification Steps
 1. Stay in your project home directory (/opt/$HYDRA_NAME) and type `bundle exec rails console`. You will see an interactive ruby (irb) prompt.
 1. Type `Sufia::VERSION` and hit Enter; the system should return version 3.5.0 or greater.
 1. Type exit to return to your regular shell prompt.  
