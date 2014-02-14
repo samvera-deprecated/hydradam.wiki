@@ -2,7 +2,8 @@ Welcome to the bawstun wiki!
 
 * [[Building a VM]]
 * [[Production Installation: Overview]]
-* [[Finding the logs]]
+* [[Operations Guide]]
+* [[Troubleshooting Guide]]
 
 Coming soon:
 * [[Customizing the branding]]
