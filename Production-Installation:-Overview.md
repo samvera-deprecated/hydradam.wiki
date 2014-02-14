@@ -24,13 +24,13 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Set up [[resque pool|Installation:-Setup-resque-pool]].
 1. [[Validate|Installation:-Validate-your-installation]] your installation.  
 
-### Optional Configuration Steps
-1. [[Configure email|Operations:-Configure-Email]]
-1. [[FTP functionality|Operations:-FTP-functionality]]
+# Optional Configuration Steps
+* [[Configure email|Operations:-Configure-Email]]
+* [[FTP functionality|Operations:-FTP-functionality]]
 
-### Additional Resources
-[[Operations Guide|Operations-Guide]]  
-[[Troubleshooting Guide|Troubleshooting-Guide]]  
+# Additional Resources
+* [[Operations Guide]]  
+* [[Troubleshooting Guide]]  
 
 
 
