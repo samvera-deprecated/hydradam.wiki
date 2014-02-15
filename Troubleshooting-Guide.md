@@ -1,16 +1,22 @@
+1.    [When configuring ffmpeg] (#When configuring ffmpeg)
+      * [libx264 not found] (#libx264 not found)  
+      * 
+1.    [When using fits] (#When using fits)
+      * [command not found] (#command not found)
+
 Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Administering-Solr]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
 
-**Error** When configuring ffmpeg  
-`ERROR: libx264 not found`  
-**Solution**
+<h2 id ="When configuring ffmpeg">When configuring ffmpeg</h2>   
+<h4 id ="libx264 not found">ERROR: libx264 not found</h4>   
+  1. Double-check that you ran the x264 section with the following configure line `./configure --enable-static --disable-opencl`  
+  1. Try running `cd ~/ffmpeg-sources/x264 | sudo ldconfig`  
+  1. Try re-running the x264 section with the following configure line `./configure --enable-static --prefix=/usr`  
 
-1. Double-check that you ran the x264 section with the following configure line `./configure --enable-static --disable-opencl`  
-1. Try running `cd ~/ffmpeg-sources/x264 | sudo ldconfig`  
-1. Try re-running the x264 section with the following configure line `./configure --enable-static --prefix=/usr`  
+<h2 id ="When using fits">When using fits</h2>
+<h4 id="command not found">command not found</h4>
+  Type `echo $PATH` – if /usr/local/bin is not included, add it to the relevant user’s bash_profile. 
+  For more info, see [the fits documentation](http://code.google.com/p/fits/)  
 
-**Error** When using fits, you get “command not found”.  
-**Solution** Type `echo $PATH` – if /usr/local/bin is not included, add it to the relevant user’s bash_profile. 
-For more info, see [the fits documentation](http://code.google.com/p/fits/)  
 **Error:** Instead of the hydradam home page you see the default apache welcome page when you open a browser.  
 **Solution:** Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.  
 **Error:** Instead of the hydradam home page you see an error page saying "found token that cannot start any token while scanning for the next token"  
