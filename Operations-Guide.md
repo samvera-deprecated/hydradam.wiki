@@ -1,18 +1,9 @@
 In addition to the common operations outlined below, this documentation includes pages on finding the [[logs|Finding-the-logs]], administering [[solr|Administering-Solr]], administering [[fedora|Administering-Fedora]], and administering [[resque-pool|Administering-resque-pool]].
 
-# Restarting the system:
-1. To stop/start/restart solr, stop/start/restart tomcat (sudo service tomcat7/tomcat6 restart)
-1. To stop/start/restart fedora, stop/start/restart tomcat (sudo service tomcat7/tomcat6 restart)
-1. To stop/start/restart the web application, you have two options:
-     1. restart just passenger: `touch /opt/$HYDRA_NAME/tmp/restart.txt`
-     1. restart apache (sudo service apache2/httpd restart)  
+1. [[Page Template|Operations Guide:-Page-Template]]  
+1. [[Restarting the System|Operations Guide:-Restarting-the-System]]  
+1. [[Deploying New Code|Operations Guide:-Deploying-New-Code]]  
 
-# Deploying new code:
-1. Change to the root directory `cd /opt/$HYDRA_NAME`
-1. Pull the fresh code from github `git pull`
-1. Install/update the gems `bundle --deployment`
-1. Migrate the database `RAILS_ENV=production bundle exec rake db:migrate`
-1. Restart passenger `touch /opt/$HYDRA_NAME/tmp/restart.txt`  
 
 # Finding an object in the file system:
 1. Check your /opt/$HYDRA_NAME/config/application.rb - the config.storage_manager settings determines where/how hydraDAM is saving your files. If it is set to 'NullStorageManager', you are using the local filesystem.
