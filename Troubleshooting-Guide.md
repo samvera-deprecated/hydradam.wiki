@@ -10,7 +10,7 @@
 1.    [Ruby or Ruby Gems] (#Ruby or Ruby Gems)
       * [Wrong ruby or rubygems version] (#Wrong ruby or rubygems version)
 1.    [MySQL] (#MySQL)
-      * [Mysql doesn't have the right character set.] (#Mysql doesn't have the right character set)
+      * [MySQL doesn't have the right character set.] (#MySQL doesn't have the right character set)
          * [MySQL version 5.1 and lower] (#MySQL version 5.1 and lower)
          * [MySQL version 5.2 to 5.4] (#MySQL version 5.2 to 5.4)
       * [MySQL doesn't have the right default storage engine.] (#MySQL doesn't have the right default storage engine)
@@ -55,7 +55,7 @@ The most reliable way to install rubygems is to start with your package manager,
    1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line  
 
 <h2>MySQL</h2>  
-<h4 id="Mysql doesn't have the right character set">Mysql doesn't have the right character set.</h4>  
+<h4 id="MySQL doesn't have the right character set">MySQL doesn't have the right character set.</h4>  
 <h5 id="MySQL version 5.1 and lower">For MySQL Version 5.1 and Lower</h5>  
 Copy and paste the following block to the end of the `/etc/mysql/my.cnf` file  
 
