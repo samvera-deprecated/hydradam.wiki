@@ -56,7 +56,7 @@ The final output should look similar to this (with the ... indicating system gen
           _Complete!_  
 
 # Verification
-Review the output of your install command (apt-get for Ubunto or yum for Centos) to verify that it has completed successfully with no errors. Do not move on until this command is error-free. The steps outlined above are not specific to HydraDAM so if you see an error, try copying and pasting it into Google or another search engine to troubleshoot.
+Review the output of your install command (apt-get for Ubunto or yum for Centos) to verify that it has completed successfully with no errors. **Do not move on until this command is error-free.** The steps outlined above are not specific to HydraDAM so if you see an error, try copying and pasting it into Google or another search engine to troubleshoot.
 
 # Next Step
 CentOS: Proceed to [[Disable SELinux|Installation:-(CentOS-Only)-Disable-SELinux]]  
