@@ -1,4 +1,3 @@
-# [Title]
 [Insert description of step/item here]
 
 ## Steps
