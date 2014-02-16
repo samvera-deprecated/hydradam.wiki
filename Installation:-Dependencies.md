@@ -24,40 +24,41 @@ CentOS:
   1. Type `Y` when asked *"Is this ok [y/N]"*.  
 
      The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
-        ...  
-        Transaction Summary  
-        Install: 108 Package(s)  
-        Total download size: 104 M  
-        Installed size: 308 M  
-        Is this ok [y/N]: Y  
-        ...  
-        Complete!
+           _..._  
+           _Transaction Summary_  
+           _Install: 108 Package(s)_  
+           _Total download size: 104 M_  
+           _Installed size: 308 M_  
+           _Is this ok [y/N]: Y_  
+           _..._  
+           _Complete!_  
 1. Install the remaining tools and libraries with:
 ```shell
 sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
 sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
 ```  
+Note: Type `Y` when asked *"Is this ok [y/N]"*. This will happen twice during the installation.
      
-The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):
-        ...  
-        Transaction Summary  
-        Install: 77 Package(s)  
-        Total download size: 38 M  
-        Installed size: 131 M  
-        Is this ok [y/N]: Y  
-        ...  
-        Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
-        Userid : EPEL (6) <epel@fedoraproject.org>  
-        Package: epel-release-6.8.noarch (installed)  
-        From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6  
-        Is this ok [y/N]: Y  
-        ...  
-        Complete!  
+The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
+          _..._  
+          _Transaction Summary_  
+          _Install: 77 Package(s)_  
+          _Total download size: 38 M_  
+          _Installed size: 131 M_  
+          _Is this ok [y/N]: Y_  
+          _..._  
+          _Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6_  
+          _Userid : EPEL (6) <epel@fedoraproject.org>_  
+          _Package: epel-release-6.8.noarch (installed)_  
+          _From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6_  
+          _Is this ok [y/N]: Y_  
+          _..._  
+          _Complete!_  
 
 # Verification
-Your install command (apt-get or yum) should complete successfully with no errors in the output. Do not move on until this command is error-free. These commands and libraries are not specific to hydraDAM - if you do see errors, Google is your friend.
+Review the output of your install command (apt-get for Ubunto or yum for Centos) to verify that it has completed successfully with no errors. Do not move on until this command is error-free. The steps outlined above are not specific to HydraDAM so if you see an error, try copying and pasting it into Google or another search engine to troubleshoot.
 
 # Next Step
 CentOS: Proceed to [[Disable SELinux|Installation:-(CentOS-Only)-Disable-SELinux]]  
-Ubuntu: Skip SELinux and proceed directly to [[Ruby 2.0 and Rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]]  
+Ubuntu: Proceed to [[Ruby 2.0 and Rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]]  
 or return to the [[Overview|Production-Installation:-Overview]] page.
