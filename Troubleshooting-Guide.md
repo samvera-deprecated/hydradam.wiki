@@ -4,46 +4,67 @@
 1.    Administering [[resque-pool|Administering-resque-pool]]
 1.    [When configuring ffmpeg] (#When configuring ffmpeg)  
       * [libx264 not found] (#libx264 not found)  
-1.    [When using fits] (#When using fits)  
+      * [New ffmpeg text] (#New ffmpeg)  
+1.    [When using fits] (#When using fits)   
       * [command not found] (#command not found)  
+      * [New fits text] (#New fits)   
 1.    [When navigating to the HydraDam Homepage] (#When navigating to the HydraDAM Homepage)  
       * [You see the default Apache Welcome Page] (#default Apache Welcome Page)  
       * [You see 'Found token that cannot start any token while scanning for the next token'] (#found token that cannot start any token while scanning for the next token)  
+      * [New navigation text] (#New navigation)   
 1.    [When installing Fedora] (#When installing Fedora)  
       * [Installation failed: (localhost): Name or service not know] (#Installation failed (localhost) Name or service not known)  
+      * [New fedora text] (#New fedora)   
 1.    [Ruby or Ruby Gems] (#Ruby or Ruby Gems)  
       * [Wrong ruby or rubygems version] (#Wrong ruby or rubygems version)  
+      * [New Ruby text] (#New ruby)   
 1.    [MySQL] (#MySQL)  
       * [MySQL doesn't have the right character set.] (#MySQL doesn't have the right character set)  
          * [MySQL version 5.1 and lower] (#MySQL version 5.1 and lower)  
          * [MySQL version 5.2 to 5.4] (#MySQL version 5.2 to 5.4)  
       * [MySQL doesn't have the right default storage engine.] (#MySQL doesn't have the right default storage engine)  
-
+      * [New MySQL text] (#New MySQL)   
+1.    [New Section] (#New Section)  
+      * [New Subsection] (#New Subsection)  
+1.    [New Section1] (#New Section1)  
+      * [New Subsection1] (#New Subsection1)  
 
 ***
 
 
-<h2 id ="When configuring ffmpeg">When configuring ffmpeg</h2>   
-<h4 id ="libx264 not found">ERROR: libx264 not found</h4>   
+<h2 id="When configuring ffmpeg">When configuring ffmpeg</h2>   
+<h4 id="libx264 not found">libx264 not found</h4>   
   1. Double-check that you ran the x264 section with the following configure line `./configure --enable-static --disable-opencl`  
   1. Try running `cd ~/ffmpeg-sources/x264 | sudo ldconfig`  
   1. Try re-running the x264 section with the following configure line `./configure --enable-static --prefix=/usr`  
+
+<h4 id="New ffmpeg">Newffmpeg</h4>   
+[Troubleshooting text goes here.]  
 
 <h2 id ="When using fits">When using fits</h2>
 <h4 id="command not found">command not found</h4>
   Type `echo $PATH` – if /usr/local/bin is not included, add it to the relevant user’s bash_profile. 
   For more info, see [the fits documentation](http://code.google.com/p/fits/)  
 
-<h2 id ="When navigating to the HydraDam Homepage">When navigating to the HydraDam Homepage</h2>
+<h4 id="New fits">New fits</h4>   
+[Troubleshooting text goes here.]  
+
+<h2 id="When navigating to the HydraDam Homepage">When navigating to the HydraDam Homepage</h2>
 <h4 id="default Apache Welcome Page">You see the default Apache Welcome Page</h4>
   Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.  
 
 <h4 id="found token that cannot start any token while scanning for the next token">You see 'Found token that cannot start any token while scanning for the next token'</h4>  
   Check your yml files - you have a tab or another illegal character in one of your yml files. Use only the spacebar to create indentation in your yml files - tabs are not allowed in yml syntax.  
 
-<h2 id ="When installing Fedora">When installing Fedora</h2>  
+<h4 id="New navigation">New navigation text</h4>   
+[Troubleshooting text goes here.]  
+
+<h2 id="When installing Fedora">When installing Fedora</h2>  
 <h4 id= "Installation failed (localhost) Name or service not known">Installation failed: (localhost): Name or service not known</h4>  
   Something is wrong with your hostname. On one centos image the /etc/hosts file had an extra tab between "127.0.0.1" and "localhost.localdomain localhost", which caused this error.  
+
+<h4 id="New fedora">New fedora text</h4>   
+[Troubleshooting text goes here.]  
 
 <h2 id ="Ruby or Ruby Gems">Ruby or Ruby Gems</h2>
 <h4 id ="Wrong ruby or rubygems version">Wrong ruby or rubygems version</h4>  
@@ -58,6 +79,9 @@ The most reliable way to install rubygems is to start with your package manager,
      1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`  
      1. Check the location of bundler script with `which bundle` - the response will be something like `/usr/local/bin/bundle`  
      1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line  
+
+<h4 id="New ruby">New ruby text</h4>   
+[Troubleshooting text goes here.]
 
 <h2>MySQL</h2>  
 <h4 id="MySQL doesn't have the right character set">MySQL doesn't have the right character set.</h4>  
@@ -83,3 +107,13 @@ EOF
 
 <h4 id="MySQL doesn't have the right default storage engine">MySQL doesn't have the right default storage engine.</h4>    
 Edit `/etc/mysql/my.cnf` and set default storage to InnoDB with: `default-storage-engine=InnoDB`  
+
+
+<h4 id="New MySQL">New MySQL text</h4>   
+[Troubleshooting text goes here.]
+
+<h2 id="New Section">New Section</h2>
+<h4 id="New Subsection"> New Subsection</h4>
+
+<h2 id="New Section1">New Section1</h2>
+<h4 id="New Subsection1"> New Subsection1</h4>
