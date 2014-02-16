@@ -1,22 +1,27 @@
-1.    [When configuring ffmpeg] (#When configuring ffmpeg)
+1.    Finding the [[logs|Finding-the-logs]]
+1.    Administering [[solr|Administering-Solr]]  
+1.    Administering [[fedora|Administering-Fedora]]  
+1.    Administering [[resque-pool|Administering-resque-pool]]
+1.    [When configuring ffmpeg] (#When configuring ffmpeg)  
       * [libx264 not found] (#libx264 not found)  
 1.    [When using fits] (#When using fits)  
       * [command not found] (#command not found)  
 1.    [When navigating to the HydraDam Homepage] (#When navigating to the HydraDAM Homepage)  
       * [You see the default Apache Welcome Page] (#default Apache Welcome Page)  
-      * [You see 'Found token that cannot start any token while scanning for the next token'] (#found token that cannot start any token while scanning for the next token)
-1.    [When installing Fedora] (#When installing Fedora)
+      * [You see 'Found token that cannot start any token while scanning for the next token'] (#found token that cannot start any token while scanning for the next token)  
+1.    [When installing Fedora] (#When installing Fedora)  
       * [Installation failed: (localhost): Name or service not know] (#Installation failed (localhost) Name or service not known)  
-1.    [Ruby or Ruby Gems] (#Ruby or Ruby Gems)
-      * [Wrong ruby or rubygems version] (#Wrong ruby or rubygems version)
-1.    [MySQL] (#MySQL)
-      * [MySQL doesn't have the right character set.] (#MySQL doesn't have the right character set)
-         * [MySQL version 5.1 and lower] (#MySQL version 5.1 and lower)
-         * [MySQL version 5.2 to 5.4] (#MySQL version 5.2 to 5.4)
-      * [MySQL doesn't have the right default storage engine.] (#MySQL doesn't have the right default storage engine)
+1.    [Ruby or Ruby Gems] (#Ruby or Ruby Gems)  
+      * [Wrong ruby or rubygems version] (#Wrong ruby or rubygems version)  
+1.    [MySQL] (#MySQL)  
+      * [MySQL doesn't have the right character set.] (#MySQL doesn't have the right character set)  
+         * [MySQL version 5.1 and lower] (#MySQL version 5.1 and lower)  
+         * [MySQL version 5.2 to 5.4] (#MySQL version 5.2 to 5.4)  
+      * [MySQL doesn't have the right default storage engine.] (#MySQL doesn't have the right default storage engine)  
 
 
-Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Administering-Solr]], administering [[fedora|Administering-Fedora]], administering [[resque-pool|Administering-resque-pool]]
+***
+
 
 <h2 id ="When configuring ffmpeg">When configuring ffmpeg</h2>   
 <h4 id ="libx264 not found">ERROR: libx264 not found</h4>   
@@ -44,15 +49,15 @@ Troubleshooting: finding the [[logs|Finding-the-logs]], administering [[solr|Adm
 <h4 id ="Wrong ruby or rubygems version">Wrong ruby or rubygems version</h4>  
 This may be an issue with `gem -v` versus `sudo gem -v` in Centos and you should document this.
 The most reliable way to install rubygems is to start with your package manager, but you need to complete the following extra steps to get the current/correct version.  
-1. In Ubuntu, use the command `sudo apt-get install rubygems`  
-1. In CentOS, use the command `sudo yum install rubygems`  
-1. Check the version with `gem -v` - if the version is 2.x, you're ready. If not, continue to the next step as you need to fix your ruby and rubygems versions before continuing.  
-1. Update rubygems with `sudo gem update --system`  
-1. Old rubygems packages also install old ruby packages. Remove the old ruby with the command `sudo yum remove ruby`.   
-1. Then check the bundler's ruby and update it if necessary:  
-   1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`  
-   1. Check the location of bundler script with `which bundle` - the response will be something like `/usr/local/bin/bundle`  
-   1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line  
+  1. In Ubuntu, use the command `sudo apt-get install rubygems`  
+  1. In CentOS, use the command `sudo yum install rubygems`  
+  1. Check the version with `gem -v` - if the version is 2.x, you're ready. If not, continue to the next step as you need to fix your ruby and rubygems versions before continuing.  
+  1. Update rubygems with `sudo gem update --system`  
+  1. Old rubygems packages also install old ruby packages. Remove the old ruby with the command `sudo yum remove ruby`.   
+  1. Then check the bundler's ruby and update it if necessary:  
+     1. Check the location of the ruby 2.0.0 installation with `which ruby` - the response will be something like `/usr/local/bin/ruby`  
+     1. Check the location of bundler script with `which bundle` - the response will be something like `/usr/local/bin/bundle`  
+     1. Use the output of the last step to look at the bundler script - for example `less /usr/local/bin/bundle` and make sure the first line - for example `#!/usr/local/bin/ruby` points to the location of the system ruby 2.0.0 installation (the output of `which ruby`) - if not, edit the script and change that line  
 
 <h2>MySQL</h2>  
 <h4 id="MySQL doesn't have the right character set">MySQL doesn't have the right character set.</h4>  
@@ -65,7 +70,7 @@ default-character-set=utf8
 ```  
 
 <h5 id="MySQL version 5.2 to 5.4">For Version 5.2 to 5.4</h5>  
-Copy and paste the following block into your terminal window and hit enter  
+Copy and paste the following block into your terminal window and hit Enter.  
 
 ```  
 cat << EOF | sudo tee /etc/mysql/conf.d/utf8_charset.cnf  
@@ -75,6 +80,6 @@ default-character-set=utf8
 default-character-set=utf8   
 EOF  
 ```  
+
 <h4 id="MySQL doesn't have the right default storage engine">MySQL doesn't have the right default storage engine.</h4>    
-    Edit `/etc/mysql/my.cnf` and set default storage to InnoDB with:  
-       `default-storage-engine=InnoDB`  
+Edit `/etc/mysql/my.cnf` and set default storage to InnoDB with: `default-storage-engine=InnoDB`  
