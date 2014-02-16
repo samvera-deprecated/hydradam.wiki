@@ -18,30 +18,21 @@ sudo make install
 cd /opt
 ```
 
-After installing ruby, you should both ruby and rubygems installed. Check this by typing:  
+# Verification Steps
+You must have Ruby version 2.0.x and Rubygems version 2.x installed to complete the rest of the instructions. To verify that the correct versions are installed, use the following commands.
+1. `which ruby`  
+    The system should return _/usr/local/bin/ruby_  
+
 1. `ruby -v`  
-   The system should return something similar to _ruby 2.0.0p353 (2013-11-22 revision 43784) [x86_64-linux]_  
+    The system should return _ruby 2.0.0p353 (2013-11-22 revision 43784) [x86_64-linux]_  
+
+1. `which gem`  
+    The system should return _/usr/local/bin/gem_  
 
 1. `gem -v`  
-   The system should return something similar to _2.0.14_  
+    The system should return _2.0.14_  
 
-If you get an error message or a version older than 2.x, go to the Troubleshooting Guide.
-
-# Verification Steps
-1. Test your ruby and rubygems versions again:  
-   1. `which ruby`  
-      The system should return something similar to _/usr/local/bin/ruby_  
-
-   1. `ruby -v`  
-      The system should return something similar to _ruby 2.0.0p353 (2013-11-22 revision 43784) [x86_64-linux] _  
-
-   1. `which gem`  
-      The system should return something similar to _/usr/local/bin/gem_  
-
-   1. `gem -v`  
-      The system should return something similar to _2.0.14_  
-
-You must have ruby version 2.0.x and rubygems version 2.x installed to complete these instructions.
+If you get an error message or a version older than 2.x, go to the [[Troubleshooting Guide|Troubleshooting Guide]].  
 
 # Next Step
-Proceed to [Install Java 7](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Java-7) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
+Proceed to [Install Java 7|Installation-Java-7] or return to the [[Overview|Production-Installation:-Overview]] page.
