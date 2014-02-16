@@ -2,17 +2,17 @@
 1.    Administering [[solr|Administering-Solr]]  
 1.    Administering [[fedora|Administering-Fedora]]  
 1.    Administering [[resque-pool|Administering-resque-pool]]
-1.    [When configuring ffmpeg] (#When configuring ffmpeg)  
+1.    [Ffmpeg] (#ffmpeg)  
       * [libx264 not found] (#libx264 not found)  
       * [New ffmpeg text] (#New ffmpeg)  
-1.    [When using fits] (#When using fits)   
+1.    [Fits] (#Using fits)   
       * [command not found] (#command not found)  
       * [New fits text] (#New fits)   
-1.    [When navigating to the HydraDam Homepage] (#When navigating to the HydraDAM Homepage)  
+1.    [Navigating to the HydraDam Homepage] (#Navigating to the HydraDAM Homepage)  
       * [You see the default Apache Welcome Page] (#default Apache Welcome Page)  
       * [You see 'Found token that cannot start any token while scanning for the next token'] (#found token that cannot start any token while scanning for the next token)  
       * [New navigation text] (#New navigation)   
-1.    [When installing Fedora] (#When installing Fedora)  
+1.    [Fedora] (#When installing Fedora)  
       * [Installation failed: (localhost): Name or service not know] (#Installation failed (localhost) Name or service not known)  
       * [New fedora text] (#New fedora)   
 1.    [Ruby or Ruby Gems] (#Ruby or Ruby Gems)  
@@ -32,7 +32,7 @@
 ***
 
 
-<h2 id="When configuring ffmpeg">When configuring ffmpeg</h2>   
+<h2 id="ffmpeg">Ffmpeg</h2>   
 <h4 id="libx264 not found">libx264 not found</h4>   
   1. Double-check that you ran the x264 section with the following configure line `./configure --enable-static --disable-opencl`  
   1. Try running `cd ~/ffmpeg-sources/x264 | sudo ldconfig`  
@@ -41,7 +41,7 @@
 <h4 id="New ffmpeg">Newffmpeg</h4>   
 [Troubleshooting text goes here.]  
 
-<h2 id ="When using fits">When using fits</h2>
+<h2 id ="Fits">Fits</h2>
 <h4 id="command not found">command not found</h4>
   Type `echo $PATH` – if /usr/local/bin is not included, add it to the relevant user’s bash_profile. 
   For more info, see [the fits documentation](http://code.google.com/p/fits/)  
@@ -49,7 +49,7 @@
 <h4 id="New fits">New fits</h4>   
 [Troubleshooting text goes here.]  
 
-<h2 id="When navigating to the HydraDam Homepage">When navigating to the HydraDam Homepage</h2>
+<h2 id="Navigating to the HydraDam Homepage">Navigating to the HydraDam Homepage</h2>
 <h4 id="default Apache Welcome Page">You see the default Apache Welcome Page</h4>
   Look in /etc/httpd/conf.d/ or /etc/apache/conf.d/ - if you see a file there called welcome.conf, remove it. Passenger should then pick up the slack and serve up the hydradam home page.  
 
@@ -59,7 +59,7 @@
 <h4 id="New navigation">New navigation text</h4>   
 [Troubleshooting text goes here.]  
 
-<h2 id="When installing Fedora">When installing Fedora</h2>  
+<h2 id="Fedora">Fedora</h2>  
 <h4 id= "Installation failed (localhost) Name or service not known">Installation failed: (localhost): Name or service not known</h4>  
   Something is wrong with your hostname. On one centos image the /etc/hosts file had an extra tab between "127.0.0.1" and "localhost.localdomain localhost", which caused this error.  
 
