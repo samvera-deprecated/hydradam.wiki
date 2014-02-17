@@ -1,6 +1,7 @@
 Welcome to the HydraDAM wiki!
 
-* [[Production Installation Guide|https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview]]
+* [[Developer Environment Setup|https://github.com/curationexperts/hydradam/blob/master/README.md]]
+* [[Production Installation Guide|Production-Installation:-Overview]]
 * [[Operations Guide]]
 * [[Troubleshooting Guide]]
-* [[Building a VM]]
+* [[Building a VM for HydraDAM]]
