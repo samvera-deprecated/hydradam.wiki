@@ -3,10 +3,9 @@ Ruby is the language of HydraDAM. Rubygems gives you access to the gems (depende
 
 # Steps
 Ruby:  
-Especially on Ubuntu machines, ruby 2.0 may be preinstalled. To test your ruby version:
-`which ruby` should return "/usr/local/bin/ruby" and `ruby -v` should return "ruby 2.0.0-p353"
+Especially on Ubuntu machines, Ruby 2.0 may be preinstalled. To verify which is installed, enter the command `which ruby` in the bash shell. This should return _/usr/local/bin/ruby_. Additionally, entering `ruby -v` should return _ruby 2.0.0-p353_.  
 
-If you don't have ruby 2.0 installed, install it from source, by copying and pasting the block of text below:  
+If you don't have Ruby 2.0 installed, install it from source by copying and pasting the block of text below:  
 ```bash
 cd /opt/install
 wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.gz  
@@ -16,10 +15,10 @@ cd ruby-2.0.0-p353
 make  
 sudo make install  
 cd /opt
-```
+```  
 
 # Verification Steps
-You must have Ruby version 2.0.x and Rubygems version 2.x installed to complete the rest of the instructions. To verify that the correct versions are installed, use the following commands.
+You must have Ruby version 2.0.x and Rubygems version 2.x installed to complete the rest of the instructions. To verify that the correct versions are installed, use the following commands.  
 1. `which ruby`  
     The system should return _/usr/local/bin/ruby_  
 
@@ -35,4 +34,4 @@ You must have Ruby version 2.0.x and Rubygems version 2.x installed to complete 
 If you get an error message or a version older than 2.x, go to the [[Troubleshooting Guide|Troubleshooting Guide]].  
 
 # Next Step
-Proceed to [Install Java 7|Installation-Java-7] or return to the [[Overview|Production-Installation:-Overview]] page.
+Proceed to [[Install Java 7|Installation-Java-7]] or return to the [[Overview|Production-Installation:-Overview]] page.
