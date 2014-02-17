@@ -1,7 +1,6 @@
-Welcome to the bawstun wiki!
+Welcome to the HydraDAM wiki!
 
-* [[Building a VM]]
-* [[Production Installation Guide]]
+* [[Production Installation Guide|https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview]]
 * [[Operations Guide]]
 * [[Troubleshooting Guide]]
-
+* [[Building a VM]]
