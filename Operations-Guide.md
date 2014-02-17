@@ -5,3 +5,8 @@ In addition to the common operations outlined below, this documentation includes
 1. [[Deploying New Code|Operations Guide:-Deploying-New-Code]]  
 1. [[Finding an Object in the File System|Operations Guide:-Finding-an-Object-in-the-File-System]]  
 1. [[Deleting an Object from Fedora and Solr|Operations Guide:-Deleting-an-Object-from-Fedora-and-Solr]]  
+
+Other Resources
+---------------
+* [[Production Installation Guide|Production-Installation:-Overview]]
+* [[Troubleshooting Guide]]
