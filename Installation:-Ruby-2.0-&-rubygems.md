@@ -3,7 +3,7 @@ Ruby is the language of HydraDAM. Rubygems gives you access to the gems (depende
 
 # Steps
 Ruby:  
-Especially on Ubuntu machines, Ruby 2.0 may be preinstalled. To verify which is installed, enter the command `which ruby` in the bash shell. This should return _/usr/local/bin/ruby_. Additionally, entering `ruby -v` should return _ruby 2.0.0-p353_.  
+Especially on Ubuntu machines, Ruby 2.0 may be preinstalled. To verify which is installed, enter the command `which ruby` in the terminal window. This should return _/usr/local/bin/ruby_. Additionally, entering `ruby -v` should return _ruby 2.0.0-p353_.  
 
 If you don't have Ruby 2.0 installed, install it from source by copying and pasting the block of text below:  
 ```bash
