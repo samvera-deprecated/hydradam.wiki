@@ -4,4 +4,4 @@ Welcome to the HydraDAM wiki!
 * [[Production Installation Guide|Production-Installation:-Overview]]
 * [[Operations Guide]]
 * [[Troubleshooting Guide]]
-* [[Building a VM for HydraDAM]]
+* [[Building a VM for HydraDAM|Building-a-VM]]
