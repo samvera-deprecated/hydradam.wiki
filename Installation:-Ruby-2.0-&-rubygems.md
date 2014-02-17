@@ -34,4 +34,4 @@ You must have Ruby version 2.0.x and Rubygems version 2.x installed to complete 
 If you get an error message or a version older than 2.x, go to the [[Troubleshooting Guide|Troubleshooting Guide]].  
 
 # Next Step
-Proceed to [[Install Java 7|Installation-Java-7]] or return to the [[Overview|Production-Installation:-Overview]] page.
+Proceed to [[Install Java 7|Installation:-Java-7]] or return to the [[Overview|Production-Installation:-Overview]] page.
