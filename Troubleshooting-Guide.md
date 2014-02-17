@@ -28,9 +28,13 @@
       * [New Subsection] (#New Subsection)  
 1.    [New Section1] (#New Section1)  
       * [New Subsection1] (#New Subsection1)  
+1.  Other Resources
+    * [[Production Installation Guide|Production-Installation:-Overview]]
+    * [[Operations Guide]]
+    * [[Wiki Home|Home]]
 
-***
 
+===============
 
 <h2 id="ffmpeg">Ffmpeg</h2>   
 <h4 id="libx264 not found">libx264 not found</h4>   
