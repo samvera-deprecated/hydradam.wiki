@@ -1,5 +1,5 @@
 # Notes
-The Fedora database stores information about the content in Fedora. The database must be installed before installing the database.
+The Fedora database stores information about the content in Fedora. A SQL database must be installed prior to installing Fedora.
 
 # Steps
 These instructions reflect the use of the MySQL database.
