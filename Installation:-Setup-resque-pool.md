@@ -16,7 +16,7 @@ CentOS: `sudo chmod 0755 /etc/init.d/pool_q`
 1. (CentOS Only) Add pool_q to chkconfig so it will start automatically on reboot  
 `sudo chkconfig --add pool_q`  
 
-# Verification/Validation Steps
+# Verification Steps
 1. Start a pool of resque workers:  
 `sudo service pool_q start`  
 1. Wait 30 seconds for the pool master to spawn workers, then check the pool:  
