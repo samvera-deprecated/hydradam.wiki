@@ -49,26 +49,59 @@ Ubuntu: `sudo service tomcat7 restart`
 CentOS: `sudo service tomcat6 restart`  
 
 The final output for step 3 and on above should look like this:  
-*[your_username@ip install]$ mkdir /opt/solr /opt/solr/$HYDRA_NAME /opt/solr/$HYDRA_NAME/lib*  
-*[your_username@ip install]$ cp ./solr-4.2.0/dist/solr-4.2.0.war /opt/solr/$HYDRA_NAME*  
-*[your_username@ip install]$ sudo cp ./solr-4.2.0/dist/*.jar /opt/solr/$HYDRA_NAME/lib*  
-*[your_username@ip install]$ sudo cp -r ./solr-4.2.0/contrib /opt/solr/$HYDRA_NAME/lib*  
-*[your_username@ip install]$ sudo cp -r ./solr-4.2.0/example/solr/collection1 /opt/solr/$HYDRA_NAME/collection1*  
-*[your_username@ip install]$ sudo cp /opt/solr/$HYDRA_NAME/collection1/conf/lang/stopwords_en.txt /opt/solr/$HYDRA_NAME/collection1/conf/*  
-*[your_username@ip install]$ cat > /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml <<EOF*  
-*> <?xml version="1.0" encoding="utf-8"?>*  
-*> <Context docBase="/opt/solr/hydradam/solr-4.2.0.war" debug="0" crossContext="true">*  
-*>     <Environment name="solr/home" type="java.lang.String" value="/opt/solr/hydradam" override="true"/>*  
-*> </Context>*  
-*> EOF*  
+```text  
+[your_username@ip install]$ mkdir /opt/solr /opt/solr/$HYDRA_NAME /opt/solr/$HYDRA_NAME/lib  
+[your_username@ip install]$ cp ./solr-4.2.0/dist/solr-4.2.0.war /opt/solr/$HYDRA_NAME  
+[your_username@ip install]$ sudo cp ./solr-4.2.0/dist/*.jar /opt/solr/$HYDRA_NAME/lib  
+[your_username@ip install]$ sudo cp -r ./solr-4.2.0/contrib /opt/solr/$HYDRA_NAME/lib  
+[your_username@ip install]$ sudo cp -r ./solr-4.2.0/example/solr/collection1 /opt/solr/$HYDRA_NAME/collection1  
+[your_username@ip install]$ sudo cp /opt/solr/$HYDRA_NAME/collection1/conf/lang/stopwords_en.txt /opt/solr/$HYDRA_NAME/collection1/conf/  
+[your_username@ip install]$ cat > /opt/solr/$HYDRA_NAME/$HYDRA_NAME.xml <<EOF  
+> <?xml version="1.0" encoding="utf-8"?>  
+> <Context docBase="/opt/solr/hydradam/solr-4.2.0.war" debug="0" crossContext="true">  
+>     <Environment name="solr/home" type="java.lang.String" value="/opt/solr/hydradam" override="true"/>  
+> </Context>  
+> EOF  
 
-*[your_username@ip install]$ sudo chown -R tomcat:tomcat /opt/solr*  
-*[your_username@ip install]$ sudo service tomcat6 restart*  
-*Stopping tomcat6:                                          [  OK  ]*  
-*Starting tomcat6:                                          [  OK  ]*  
-
+[your_username@ip install]$ sudo chown -R tomcat:tomcat /opt/solr  
+[your_username@ip install]$ sudo service tomcat6 restart  
+Stopping tomcat6:                                          [  OK  ]  
+Starting tomcat6:                                          [  OK  ]  
+```  
 # Verification Steps
-1. Check the solr admin page `curl localhost:8080/$HYDRA_NAME/` - you should see html of the solr home page.
+1. Enter the command `curl localhost:8080/$HYDRA_NAME/` to check the solr admin page. The output should show the html of the solr home page, an excerpt of which is shown below.
+```text   
+</head>  
+<body>  
+
+  <div id="wrapper">
+
+    <div id="header">
+
+      <a href="./" id="solr"><span>Apache SOLR</span></a>
+
+      <p id="environment">&nbsp;</p>
+
+    </div>
+
+    <div id="main" class="clearfix">
+
+      <div id="init-failures">
+
+          <h2>SolrCore Initialization Failures</h2>
+          <ul></ul>
+          <p>Please check your logs for more information</p>
+
+      </div>
+
+      <div id="content-wrapper">
+        <div id="content">
+
+          &nbsp;
+
+        </div>
+      </div>
+```
 
 # Next Step
-Proceed to [Install Redis](https://github.com/curationexperts/hydradam/wiki/Installation%3A-Redis) or return to the [Overview](https://github.com/curationexperts/hydradam/wiki/Production-Installation:-Overview) page.
+Proceed to [[Install Redis|Installation: Redis]] or return to the [[Overview|Production-Installation:-Overview]] page.
