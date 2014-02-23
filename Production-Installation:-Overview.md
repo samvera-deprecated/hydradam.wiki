@@ -17,11 +17,11 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Install [[Fits|Installation:-fits]].
 1. Clone the [[Git repository & install Gems|Installation:-Clone-the-git-repo-&-install-gems]].
 1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]].
-1. Create the [[production sql database|Installation:-Create-the-production-database]]. 
-1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]].
-1. Configure the [[rails application|Installation:-Configure-the-Rails-Application]].
+1. Create the [[production SQL database|Installation:-Create-the-production-database]]. 
+1. Create and configure the [[YML files|Installation:-Create-and-configure-the-yml-files]].
+1. Configure the [[Rails application|Installation:-Configure-the-Rails-Application]].
 1. Create an [[admin user|Installation:-Create-an-admin-user]].
-1. Set up [[resque pool|Installation:-Setup-resque-pool]].
+1. Set up [[Resque pool|Installation:-Setup-resque-pool]].
 1. [[Validate|Installation:-Validate-your-installation]] your installation.  
 
 # Optional Configuration Steps
