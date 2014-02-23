@@ -9,11 +9,11 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Install [[Ruby 2.0 and Rubygems 2.0|Installation:-Ruby-2.0-&-rubygems]].
 1. Install [[Java 7|Installation:-Java-7]].
 1. Install [[Tomcat|Installation:-Tomcat]]. 
-1. Install a [[sql db for Fedora|Installation:-sql-db-for-Fedora]].
+1. Install a [[SQL database for Fedora|Installation:-sql-db-for-Fedora]].
 1. Install [[Fedora|Installation:-Fedora]].
-1. Install [[solr 4.2|Installation:-solr-4.2]].
+1. Install [[Solr 4.2|Installation:-solr-4.2]].
 1. Install [[Redis|Installation:-Redis]].
-1. Install [[ffmpeg|Installation:-ffmpeg]].
+1. Install [[FFmpeg|Installation:-ffmpeg]].
 1. Install [[fits|Installation:-fits]].
 1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]].
 1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]].
