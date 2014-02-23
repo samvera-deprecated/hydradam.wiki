@@ -17,7 +17,7 @@ Configure the Rails Application to make sure that all the parts of the system ar
     sudo ln -sf /opt/$HYDRA_NAME/solr_conf/conf/solrconfig.xml /opt/solr/$HYDRA_NAME/collection1/conf/solrconfig.xml  
     ```  
 
-1. Set the fits path: Edit /opt/$HYDRA_NAME/config/initializers/sufia.rb and configure the path to Fits by entering the command `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh" `  
+1. Set the Fits path _edit /opt/$HYDRA_NAME/config/initializers/sufia.rb_ and configure the path to Fits by entering the command `config.fits_path = Rails.env.production? ? '/usr/local/bin/fits.sh' : "fits.sh" `  
 
 1. Create and configure the temporary directory for transcoding to use the default directory by entering the command `mkdir /opt/hydradam_tmp`.  
   To use a different directory name, edit /opt/$HYDRA_NAME/config/initializers/sufia.rb and change the config.temp_file_base setting to your preferred name, then create your directory. The temporary transcoding directory should be owned by $USER.  
