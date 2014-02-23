@@ -92,7 +92,7 @@ CentOS:
 
 1. Create the MySQL databases for Fedora. 
    1. Log in to MySQL by entering the command `mysql -u root -p`.  
-   1. Enter the MySQL root password, which you set when you configured MySQL-server.  
+   1. Enter the MySQL root password, which you set when you configured MySQL-server in Step 4 above.  
    1. Create the database using the commands below.  
       ```shell  
       CREATE DATABASE fedora3;  
