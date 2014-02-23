@@ -15,7 +15,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Install [[Redis|Installation:-Redis]].
 1. Install [[FFmpeg|Installation:-ffmpeg]].
 1. Install [[fits|Installation:-fits]].
-1. Clone the [[git repo & install gems|Installation:-Clone-the-git-repo-&-install-gems]].
+1. Clone the [[Git repository & install Gems|Installation:-Clone-the-git-repo-&-install-gems]].
 1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]].
 1. Create the [[production sql database|Installation:-Create-the-production-database]]. 
 1. Create and configure the [[yml files|Installation:-Create-and-configure-the-yml-files]].
