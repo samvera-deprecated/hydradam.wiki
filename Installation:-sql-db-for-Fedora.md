@@ -98,8 +98,7 @@ CentOS:
       CREATE DATABASE fedora3;  
       GRANT ALL ON fedora3.* TO fedoraDBAdmin@localhost IDENTIFIED BY 'fedoraAdmin';  
       GRANT ALL ON fedora3.* TO fedoraDBAdmin@'%' IDENTIFIED BY 'fedoraAdmin';  
-      exit  
-      _Bye_  
+      exit   
       ```   
 
      The final output should look like this:  
