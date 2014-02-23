@@ -12,7 +12,7 @@ export LD_LIBRARY_PATH=/usr/local/lib/
 echo $LD_LIBRARY_PATH | sudo tee /etc/ld.so.conf.d/custom-libs.conf
 sudo ldconfig
     ```
-1. Follow the steps in the 'Compilation and Installation' section of the installation guide linked below.   exactly  
+1. Follow the steps in the 'Compilation and Installation' section of the installation guide linked below.    
 CentOS: https://trac.ffmpeg.org/wiki/CentosCompilationGuide?version=28  
 Ubuntu: https://trac.ffmpeg.org/wiki/UbuntuCompilationGuide?version=90  
 
