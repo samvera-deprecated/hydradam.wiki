@@ -5,7 +5,7 @@ FITS retrieves xml metadata from the files you upload to HydraDAM, which allows 
 1. Change to the install directory by entering the command `mkdir -p /opt/install && cd /opt/install` in the terminal window.   
 1. Get FITS by entering the command `wget http://fits.googlecode.com/files/fits-0.6.2.zip`.  
 1. Install fits.sh by entering the commands below.  	 
-`  ``shell  
+   ``shell  
    unzip fits-0.6.2.zip  
    sudo chmod +x fits-0.6.2/fits.sh  
    sudo cp -r fits-0.6.2/* /usr/local/bin/  
