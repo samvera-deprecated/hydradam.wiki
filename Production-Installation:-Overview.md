@@ -14,7 +14,7 @@ Follow the instructions in the order listed below. We recommend using rvm in sin
 1. Install [[Solr 4.2|Installation:-solr-4.2]].
 1. Install [[Redis|Installation:-Redis]].
 1. Install [[FFmpeg|Installation:-ffmpeg]].
-1. Install [[fits|Installation:-fits]].
+1. Install [[Fits|Installation:-fits]].
 1. Clone the [[Git repository & install Gems|Installation:-Clone-the-git-repo-&-install-gems]].
 1. Install & configure [[Apache & Passenger|Installation:-Apache-&-Passenger]].
 1. Create the [[production sql database|Installation:-Create-the-production-database]]. 
