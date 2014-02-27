@@ -7,7 +7,6 @@ A Virtual Server (VM) or Machine with at least:
 
 # Software Requirements
   1. CentOS, Version 6.5 minimal install from any mirror [CentOS-6.5-x86_64-minimal.iso](http://isoredirect.centos.org/centos/6/isos/x86_64/) **OR** Ubuntu, Version 12.04 Its (Precise Pangolin)[ubuntu-12.04.3-server-amd64.iso](http://releases.ubuntu.com/precise/).
-  1. Native installation of Ruby
 
 # Steps
 1. Use bash as your shell.  
