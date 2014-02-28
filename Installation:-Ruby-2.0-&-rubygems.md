@@ -19,6 +19,7 @@ cd /opt
 
 # Verification Steps
 You must have Ruby version 2.0.x and Rubygems version 2.x installed to complete the rest of the instructions. To verify that the correct versions are installed, use the following commands.  
+
 1. `which ruby`  
     The system should return _/usr/local/bin/ruby_  
 
