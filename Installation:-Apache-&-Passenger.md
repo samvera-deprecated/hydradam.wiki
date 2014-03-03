@@ -82,7 +82,7 @@ Apache and Passenger work together to serve up the HydraDAM web pages. Apache is
      <IfModule mod_passenger.c>  
         PassengerRoot /usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.37  
         PassengerDefaultRuby /usr/local/bin/ruby  
-        PassengerTempDire /opt/passenger_temp
+        PassengerTempDir /opt/passenger_temp
      </IfModule>
      ```
 
