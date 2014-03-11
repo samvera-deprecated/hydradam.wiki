@@ -23,9 +23,7 @@ Configure the Rails Application to make sure that all the parts of the system ar
 1. Create and configure the temporary directory for transcoding to use the default directory by entering the command `mkdir /opt/hydradam_tmp`.  
   To use a different directory name, edit /opt/$HYDRA_NAME/config/initializers/sufia.rb and change the config.temp_file_base setting to your preferred name, then create your directory. The temporary transcoding directory should be owned by $USER.  
 
-1. To set the storage manager for your application edit /opt/$HYDRA_NAME/config/application.rb and configure the storage manager as follows.    
-   1. If you're using an HSM, use the command `config.storage_manager = 'SamfsStorageManager'`.  
-   1. If you're using the local filesystem, use the command `config.storage_manager = 'NullStorageManager'`.  
+1. The storage manager setting determines what kind of storage hydra expects for your fedora objects. The default setting is "NullStorageManager", which means you're using the local filesystem. If you are using an HSM to store your fedora objects, you must edit /opt/$HYDRA_NAME/config/application.rb and change the config.storage_manager line to `config.storage_manager = 'SamfsStorageManager'`.  
 
 1. Prepare the databases & assets by entering the commands:  
    ```shell  
