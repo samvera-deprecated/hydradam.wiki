@@ -99,6 +99,7 @@ Apache and Passenger work together to serve up the HydraDAM web pages. Apache is
       ``` 
 
       1. Add the rest of the configuration information:  
+
          ```shell  
          # !!! Be sure to point DocumentRoot to 'public'!  
          DocumentRoot /opt/hydradam/public  
