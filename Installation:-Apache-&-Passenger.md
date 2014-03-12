@@ -89,7 +89,7 @@ Apache and Passenger work together to serve up the HydraDAM web pages. Apache is
    1. Add `EOF` on its own line and hit enter to create the file. For reference, see the [[sample passenger.conf file|Sample-passenger.conf]]  
 
 1. Create the project configuration file using the steps below.  
-   1. Begin the command to create the file by entering `sudo tee -a /etc/httpd/conf.d/$PROJECT_NAME.conf <<EOF` in the terminal window. The computer is waiting for more input and will respond with the prompt `>`
+   1. Begin the command to create the file by entering `sudo tee -a /etc/httpd/conf.d/$HYDRA_NAME.conf <<EOF` in the terminal window. The computer is waiting for more input and will respond with the prompt `>`
 
    1. Copy these two lines to begin your configuration file:
       Note: You will need to change www.yourhoust.com to your server's name. For example, www.dcehydradam.com or hydradam.publictvstation.org and then hit Enter. You will see the `>` prompt again.
