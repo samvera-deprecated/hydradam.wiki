@@ -9,7 +9,7 @@ Apache and Passenger work together to serve up the HydraDAM web pages. Apache is
 1. (Ubuntu only) Install the passenger gem by entering the command `gem install passenger`. On CentOS you installed passenger as root when you [[cloned the Git repository & installed the Gems|Installation:-Clone-the-git-repo-&-install-gems]].  
 
 1. Install passenger’s Apache module by entering the command `passenger-install-apache2-module`.    
-   NOTE: if you see a "command not found" error, find the passenger Gem and include the path in your command `/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.2/bin/passenger-install-apache2-module`. The passenger version and/or other parts of this path may be different depending on the configuration of your system.  
+   NOTE: if you see a "command not found" error, find the passenger Gem and include the path in your command `/usr/local/lib/ruby/gems/2.0.0/gems/passenger-4.0.37/bin/passenger-install-apache2-module`. Parts of this path may be different depending on the configuration of your system.  
 
 1. Follow the installer prompts - you'll need two sections of the final output for the next two steps. The final output should look similar to this.
 
