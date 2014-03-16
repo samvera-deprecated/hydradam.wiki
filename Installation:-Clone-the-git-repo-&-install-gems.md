@@ -19,7 +19,6 @@ The Git repository contains the HydraDAM-specific code. The Gems contain other p
 rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
 Overwrite the executable? [yN]  y```
    1. Open a root session by entering the command `sudo su`.  
-   1. Enter the command `gem -v` again. If you see an older Gem version or the message "bash: gem: command not found", add /usr/local/bin to the beginning of the root user's path: `export PATH=/usr/local/bin:$PATH`
    1. Install bundler by entering the command `gem install bundler --no-rdoc --no-ri`.  
    1. Install rails by entering the command `gem install rails --no-rdoc --no-ri`.  
    1. Install rake by entering the command `gem install rake --no-rdoc --no-ri`.  
