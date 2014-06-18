@@ -23,6 +23,7 @@ Overwrite the executable? [yN]  y```
    1. Install rails by entering the command `gem install rails --no-rdoc --no-ri`.  
    1. Install rake by entering the command `gem install rake --no-rdoc --no-ri`.  
    1. Install passenger & dependencies by entering the commands:
+      
       ```shell 
       gem install daemon_controller  
       gem install passenger  
