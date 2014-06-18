@@ -9,7 +9,7 @@ Note: You must have completed the installation of the SQL database before you ca
 1. Set the environment variables for Fedora by entering the commands below in the terminal window.
    ```shell  
    grep -q '^FEDORA_HOME=' /etc/environment || echo "FEDORA_HOME=/opt/fedora" | sudo tee -a /etc/environment  
-   echo 'PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin' | sudo tee -a /etc/profile.d/fedora.sh  
+   echo "PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin" | sudo tee -a /etc/profile.d/fedora.sh  
    ```
   
 1. Log out and log back in to reload environment.  
