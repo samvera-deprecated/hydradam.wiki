@@ -14,14 +14,17 @@ FITS retrieves xml metadata from the files you upload to HydraDAM, which allows 
   wget http://fits.googlecode.com/files/fits-0.6.2.zip
   ```
 
-1. Install fits.sh by entering the commands below.  	 
+1. Install `fits.sh`.
    ```shell  
    unzip fits-0.6.2.zip  
    sudo chmod +x fits-0.6.2/fits.sh  
    sudo cp -r fits-0.6.2/* /usr/local/bin/  
    ```
 
-1. Simlink FITS to fits.sh by entering the command `sudo ln -s /usr/local/bin/fits.sh /usr/local/bin/fits`.  
+1. Simlink FITS to fits.sh
+  ```shell
+  sudo ln -s /usr/local/bin/fits.sh /usr/local/bin/fits
+  ```
 
   The final output for the steps above should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):   
   *[your_username@ip ~]$ mkdir -p /opt/install && cd /opt/install*  
