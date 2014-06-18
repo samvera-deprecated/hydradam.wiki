@@ -6,7 +6,7 @@ We recommend installing all the components of the project in the directory /opt 
 
 1. Change the directory to the install directory by entering the command `mkdir -p /opt/install && cd /opt/install` in the terminal window.  
 
-1. Download solr 4.2 by entering the command `wget http://www.globalish.com/am/lucene/solr/4.2.0/solr-4.2.0.tgz` or `wget http://archive.apache.org/dist/lucene/solr/4.2.0/solr-4.2.0.tgz`.  
+1. Download solr 4.2 by typing the following command: `wget http://archive.apache.org/dist/lucene/solr/4.2.0/solr-4.2.0.tgz`.  
 
 1. Unpack the tarball using the command `tar xvzf solr-4.2.0.tgz`.  
 
