@@ -19,8 +19,12 @@ Ubuntu: https://trac.ffmpeg.org/wiki/UbuntuCompilationGuide?version=90
 # Verification Steps
 1. Confirm that you have installed FFmpeg correctly by:  
     1.  Copy an mpeg or mp4 video onto the system.  
-    1.  Use FFmpeg to render a screenshot from your video into a jpeg file by entering the command below in the terminal window. Substitue the actual name of your file for 'videofile.name' in the line below. The resulting jpeg image will be stored in the file named 'test.jpg'.  
-`ffmpeg  -itsoffset -4  -i videofile.name -vcodec mjpeg -vframes 1 -an -f rawvideo -s 320x240 test.jpg`  
+    1.  Use FFmpeg to render a screenshot from your video into a jpeg file by entering the command below in the terminal window. Substitue the actual name of your file for 'videofile.name' in the line below. The resulting jpeg image will be stored in the file named 'test.jpg'.
+    
+      ```shell
+      ffmpeg  -itsoffset -4  -i videofile.name -vcodec mjpeg -vframes 1 -an -f rawvideo -s 320x240 test.jpg
+      ```
+
     1.  Open test.jpg and you should see a screen capture from the beginning of your video.  
 
 # Next Step
