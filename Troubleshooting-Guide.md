@@ -11,6 +11,7 @@
 1.    [Navigating to the HydraDam Homepage] (#Navigating to the HydraDAM Homepage)  
       * [You see the default Apache Welcome Page] (#default Apache Welcome Page)  
       * [You see 'Found token that cannot start any token while scanning for the next token'] (#found token that cannot start any token while scanning for the next token)  
+      * [You see '403 Forbidden You don't have permission to access / on this server'] (#403 Forbidden)  
       * [New navigation text] (#New navigation)   
 1.    [Fedora] (#Fedora)  
       * [Installation failed: (localhost): Name or service not know] (#Installation failed (localhost) Name or service not known)  
@@ -59,6 +60,9 @@
 
 <h4 id="found token that cannot start any token while scanning for the next token">You see 'Found token that cannot start any token while scanning for the next token'</h4>  
   Check your yml files - you have a tab or another illegal character in one of your yml files. Use only the spacebar to create indentation in your yml files - tabs are not allowed in yml syntax.  
+
+<h4 id="403 Forbidden">You see '403 Forbidden You don't have permissions to access / on this server."</h4>   
+[You are using a newer version of apache than these instructions assumed - type "apache2 -v" to check the version. If it's 2.4.x, you need to use the newer configuration commands to allow access. See [apache documentation](http://httpd.apache.org/docs/2.4/upgrading.html).]  
 
 <h4 id="New navigation">New navigation text</h4>   
 [Troubleshooting text goes here.]  
