@@ -14,7 +14,7 @@ The Git repository contains the HydraDAM-specific code. The Gems contain other p
    1. Enter the command `gem -v`. This should return 2.0.0 or above.  
    If not, see the [[troubleshooting tips|Troubleshooting Guide]] for instructions on how to update your RubyGems version and/or uninstall the old Ruby version.  
 
-1. (CentOS only) Install bundler, rails, rake, and passenger as root. Note: you may see messages about rdoc or ri or other conflicts, which prompt you to overwrite - answer yes. For example:  
+1. Install bundler, rails, rake, and passenger as root. Note: you may see messages about rdoc or ri or other conflicts, which prompt you to overwrite - answer yes. For example:  
      ```Fetching: rdoc-3.12.2.gem (100%)
 rdoc's executable "rdoc" conflicts with /usr/bin/rdoc
 Overwrite the executable? [yN]  y```
