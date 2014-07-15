@@ -20,8 +20,7 @@ CentOS:
 
 1. Install the CentOS Development Tools package, which includes zlib-devel, apr-devel, git, etc.):  
 
-  1. At your terminal prompt, enter `sudo yum groupinstall "Development Tools"`
-  1. Type `Y` when asked *"Is this ok [y/N]"*.  
+  1. At your terminal prompt, enter `sudo yum group install -y "Development Tools"`
 
      The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
            _..._  
@@ -29,15 +28,13 @@ CentOS:
            _Install: 108 Package(s)_  
            _Total download size: 104 M_  
            _Installed size: 308 M_  
-           _Is this ok [y/N]: Y_  
            _..._  
            _Complete!_  
 1. Install the remaining tools and libraries with:
 ```shell
-sudo yum install screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
+sudo yum install -y screen wget curl-devel httpd-devel openssl-devel readline-devel ruby-devel \
 sqlite-devel mysql-devel tcl ImageMagick-devel nasm libxml2-devel libxslt-devel libyaml-devel
 ```  
-Note: Type `Y` when asked *"Is this ok [y/N]"*. This will happen twice during the installation.
      
 The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
           _..._  
@@ -45,7 +42,6 @@ The final output should look similar to this (with the ... indicating system gen
           _Install: 77 Package(s)_  
           _Total download size: 38 M_  
           _Installed size: 131 M_  
-          _Is this ok [y/N]: Y_  
           _..._  
           _Importing GPG key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6_  
           _Userid : EPEL (6) <epel@fedoraproject.org>_  
