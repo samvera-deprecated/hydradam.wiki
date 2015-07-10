@@ -20,7 +20,7 @@ CentOS:
 
 1. Install the CentOS Development Tools package, which includes zlib-devel, apr-devel, git, etc.):  
 
-  1. At your terminal prompt, enter `sudo yum group install -y "Development Tools"`
+  1. At your terminal prompt, enter `sudo yum groupinstall -y "Development Tools"`
 
      The final output should look similar to this (with the ... indicating system generated code that has been intentionally left out of these instructions):  
            _..._  
